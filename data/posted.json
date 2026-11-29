@@ -146,5 +146,8 @@
  "ejbills/DockDoor",
  "LibreOffice/core",
  "darkreader/darkreader",
- "CelestiaProject/Celestia"
+ "CelestiaProject/Celestia",
+ "ActivityWatch/activitywatch",
+ "marcinz606/NegPy",
+ "lingdojo/kana-dojo"
 ]

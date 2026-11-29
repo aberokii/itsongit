@@ -1,0 +1,123 @@
+{
+  "repo": "ActivityWatch/activitywatch",
+  "name": "ActivityWatch",
+  "title": "ActivityWatch: free RescueTime alternative",
+  "slot": 0,
+  "keyword": "HOURS",
+  "topic_arm": "utility",
+  "format": "story",
+  "paid": {
+    "name": "RescueTime",
+    "price": "$84",
+    "per": "/year",
+    "anchor": "eighty",
+    "source": "https://www.rescuetime.com/pricing"
+  },
+  "icon": "https://raw.githubusercontent.com/ActivityWatch/media/master/logo/logo.png",
+  "job": "Shows where your hours go",
+  "platforms": [
+    "Mac",
+    "Windows",
+    "Linux",
+    "Android"
+  ],
+  "install": "Download from GitHub Releases",
+  "install_url": "https://activitywatch.net/",
+  "demo": {
+    "images": [
+      "assets/dashboard.png",
+      "assets/timeline.png"
+    ]
+  },
+  "caption": "RescueTime charges $84/year to track where your hours go. ActivityWatch does it for free ⏱️\n\n✅ Tracks your active app and window automatically\n✅ Shows time per app, site and category\n✅ Spots when you're away from your keyboard\n✅ Your data stays on your own computer\n\n💻 Mac · Windows · Linux · Android\nℹ️ To see which websites you visit, you add the free browser extension\n\nComment \"HOURS\" and I'll DM you the link 🔗\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #productivity #timetracking #focus #freeapps #techtips #privacy",
+  "dm_pitch": "ActivityWatch, the free open-source RescueTime alternative ⏱️",
+  "thumb": {
+    "big": "FREE",
+    "line1": "RescueTime",
+    "line2": "alternative"
+  },
+  "beats": [
+    {
+      "say": "There's a free app that shows exactly where your hours go, and nobody talks about it.",
+      "scene": "slam",
+      "text": "Where did today go?",
+      "accent": "free",
+      "tone": "neg",
+      "mood": "shock"
+    },
+    {
+      "say": "Okay, I need this.",
+      "scene": "character",
+      "text": "I need this 😳",
+      "mood": "excited"
+    },
+    {
+      "say": "RescueTime charges eighty four bucks a year. ActivityWatch costs nothing.",
+      "scene": "versus",
+      "mood": "point",
+      "select": "nothing"
+    },
+    {
+      "say": "It tracks every app you use, and adds up the minutes for you.",
+      "scene": "app",
+      "image": "assets/dashboard.png",
+      "text": "Time per app",
+      "mood": "excited",
+      "accent": "every",
+      "select": "minutes"
+    },
+    {
+      "say": "Yes, even the YouTube breaks.",
+      "scene": "character",
+      "text": "Even YouTube?! 👀",
+      "mood": "shock"
+    },
+    {
+      "say": "A timeline shows your whole day, even when you stepped away.",
+      "scene": "app",
+      "image": "assets/timeline.png",
+      "text": "Your whole day",
+      "mood": "point",
+      "accent": "whole",
+      "select": "away"
+    },
+    {
+      "say": "And your data never leaves your computer. No account, no cloud.",
+      "scene": "list",
+      "text": "Private by default",
+      "items": [
+        {
+          "label": "💻 Stays on your computer",
+          "anchor": "computer"
+        },
+        {
+          "label": "🚫 No account",
+          "anchor": "account"
+        },
+        {
+          "label": "☁️ No cloud",
+          "anchor": "cloud"
+        }
+      ],
+      "select": "never"
+    },
+    {
+      "say": "It's screen time for your whole computer, for free.",
+      "scene": "slam",
+      "text": "Price: $0",
+      "accent": "free",
+      "mood": "smug"
+    },
+    {
+      "say": "Comment Hours, and I'll send you the link.",
+      "scene": "cta",
+      "mood": "point"
+    }
+  ],
+  "hook_style": "story",
+  "window": "midday",
+  "publish": {
+    "date": "2026-11-29",
+    "time": "11:41"
+  }
+}

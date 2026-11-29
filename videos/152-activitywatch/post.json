@@ -1,0 +1,29 @@
+{
+  "title": "ActivityWatch: free RescueTime alternative",
+  "video": "FINAL.mp4",
+  "thumbnail": "FINAL_thumbnail.png",
+  "repo_url": "https://github.com/ActivityWatch/activitywatch",
+  "keyword": "HOURS",
+  "caption": "RescueTime charges $84/year to track where your hours go. ActivityWatch does it for free \u23f1\ufe0f\n\n\u2705 Tracks your active app and window automatically\n\u2705 Shows time per app, site and category\n\u2705 Spots when you're away from your keyboard\n\u2705 Your data stays on your own computer\n\n\ud83d\udcbb Mac \u00b7 Windows \u00b7 Linux \u00b7 Android\n\u2139\ufe0f To see which websites you visit, you add the free browser extension\n\nComment \"HOURS\" and I'll DM you the link \ud83d\udd17\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #productivity #timetracking #focus #freeapps #techtips #privacy",
+  "dm_pitch": "ActivityWatch, the free open-source RescueTime alternative \u23f1\ufe0f",
+  "install": "Download from GitHub Releases",
+  "dm_on_any_comment": true,
+  "follow_gate": true,
+  "slot": 0,
+  "price_source": "https://www.rescuetime.com/pricing",
+  "experiment": {
+    "format": "story",
+    "hook": "story",
+    "topic": "utility",
+    "window": "midday"
+  },
+  "idempotencyKey": "80512c55-ec13-4754-9b09-cea1aa80db15",
+  "zernio": {
+    "postId": "6b0bea37accbe04755f4a940",
+    "status": "scheduled",
+    "scheduledFor": "2026-11-29T10:41:00.000Z",
+    "url": null,
+    "automationId": "6b0bea3954e776a3a69c886b",
+    "slot": 0
+  }
+}

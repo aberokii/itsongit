@@ -1,0 +1,29 @@
+{
+  "title": "KanaDojo: free Duolingo alternative for Japanese",
+  "video": "FINAL.mp4",
+  "thumbnail": "FINAL_thumbnail.png",
+  "repo_url": "https://github.com/lingdojo/kana-dojo",
+  "keyword": "JAPAN",
+  "caption": "Duolingo Super costs $12.99/month. KanaDojo teaches you Japanese for free \ud83c\uddef\ud83c\uddf5\n\n\u2705 Hiragana, Katakana, Kanji and vocabulary, all in one place\n\u2705 Kanji and words sorted by JLPT level, N5 to N1\n\u2705 4 practice modes, plus streaks and 80+ achievements\n\u2705 No account needed, and over 100 themes to make it yours\n\n\ud83d\udcbb Any browser\n\u2139\ufe0f Free to use, with a few ads and an optional donate link. It's still in alpha, so expect the odd rough edge\n\nComment \"JAPAN\" and I'll DM you the link \ud83d\udd17\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #learnjapanese #japanese #duolingo #languagelearning #freeapps #jlpt",
+  "dm_pitch": "KanaDojo, the free open-source way to learn Japanese in your browser \ud83c\uddef\ud83c\uddf5",
+  "install": "Open kanadojo.com in any browser",
+  "dm_on_any_comment": true,
+  "follow_gate": true,
+  "slot": 2,
+  "price_source": "https://apps.apple.com/us/app/duolingo-language-lessons/id570060128",
+  "experiment": {
+    "format": "story",
+    "hook": "story",
+    "topic": "subscription",
+    "window": "night"
+  },
+  "idempotencyKey": "7737c176-abf1-49c9-91f8-afe3e3f2df98",
+  "zernio": {
+    "postId": "6b0bed96accbe04755f4b114",
+    "status": "scheduled",
+    "scheduledFor": "2026-11-29T21:10:00.000Z",
+    "url": null,
+    "automationId": "6b0bed97a96a8ce4c3ec80ce",
+    "slot": 2
+  }
+}

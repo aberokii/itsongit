@@ -1,0 +1,120 @@
+{
+  "repo": "lingdojo/kana-dojo",
+  "name": "KanaDojo",
+  "title": "KanaDojo: free Duolingo alternative for Japanese",
+  "slot": 2,
+  "keyword": "JAPAN",
+  "topic_arm": "subscription",
+  "format": "story",
+  "paid": {
+    "name": "Duolingo Super",
+    "price": "$12.99",
+    "per": "/month",
+    "anchor": "thirteen",
+    "source": "https://apps.apple.com/us/app/duolingo-language-lessons/id570060128"
+  },
+  "icon": "https://raw.githubusercontent.com/lingdojo/kana-dojo/main/public/icons/icon-512.png",
+  "job": "Teaches you Japanese",
+  "platforms": [
+    "any browser"
+  ],
+  "install": "Open kanadojo.com in any browser",
+  "install_url": "https://kanadojo.com",
+  "demo": {
+    "images": [
+      "assets/kana-quiz.png",
+      "assets/vocab-quiz.png"
+    ]
+  },
+  "caption": "Duolingo Super costs $12.99/month. KanaDojo teaches you Japanese for free 🇯🇵\n\n✅ Hiragana, Katakana, Kanji and vocabulary, all in one place\n✅ Kanji and words sorted by JLPT level, N5 to N1\n✅ 4 practice modes, plus streaks and 80+ achievements\n✅ No account needed, and over 100 themes to make it yours\n\n💻 Any browser\nℹ️ Free to use, with a few ads and an optional donate link. It's still in alpha, so expect the odd rough edge\n\nComment \"JAPAN\" and I'll DM you the link 🔗\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #learnjapanese #japanese #duolingo #languagelearning #freeapps #jlpt",
+  "dm_pitch": "KanaDojo, the free open-source way to learn Japanese in your browser 🇯🇵",
+  "thumb": {
+    "big": "FREE",
+    "line1": "Duolingo",
+    "line2": "alternative"
+  },
+  "beats": [
+    {
+      "say": "Why is anyone still paying Duolingo to learn Japanese?",
+      "scene": "slam",
+      "text": "Still paying Duolingo?",
+      "accent": "paying",
+      "tone": "neg",
+      "mood": "shock"
+    },
+    {
+      "say": "Wait, there's a free one?",
+      "scene": "character",
+      "text": "Wait, free?! 👀",
+      "mood": "excited"
+    },
+    {
+      "say": "Duolingo Super is about thirteen bucks a month. KanaDojo costs nothing.",
+      "scene": "versus",
+      "mood": "point",
+      "select": "nothing"
+    },
+    {
+      "say": "It drills hiragana and katakana like a game, and keeps your streak going.",
+      "scene": "app",
+      "image": "assets/kana-quiz.png",
+      "text": "Kana drills",
+      "mood": "excited",
+      "accent": "game",
+      "select": "streak"
+    },
+    {
+      "say": "And it gets better.",
+      "scene": "character",
+      "text": "It gets better 🔥",
+      "mood": "excited"
+    },
+    {
+      "say": "Kanji and vocab are sorted by test level, from total beginner to advanced.",
+      "scene": "app",
+      "image": "assets/kanji-levels.png",
+      "text": "JLPT N5 → N1",
+      "mood": "point",
+      "accent": "beginner",
+      "select": "kanji"
+    },
+    {
+      "say": "No download, no account. It runs right in your browser.",
+      "scene": "list",
+      "text": "Just open it",
+      "items": [
+        {
+          "label": "🚫 No download",
+          "anchor": "download"
+        },
+        {
+          "label": "👤 No account",
+          "anchor": "account"
+        },
+        {
+          "label": "🌐 Any browser",
+          "anchor": "browser"
+        }
+      ],
+      "select": "runs"
+    },
+    {
+      "say": "It's Duolingo for Japanese, minus the subscription.",
+      "scene": "slam",
+      "text": "Price: $0",
+      "accent": "subscription",
+      "mood": "smug"
+    },
+    {
+      "say": "Comment Japan, and I'll send you the link.",
+      "scene": "cta",
+      "mood": "point"
+    }
+  ],
+  "hook_style": "story",
+  "window": "night",
+  "publish": {
+    "date": "2026-11-29",
+    "time": "22:10"
+  }
+}

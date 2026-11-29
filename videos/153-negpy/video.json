@@ -1,0 +1,94 @@
+{
+  "repo": "marcinz606/NegPy",
+  "name": "NegPy",
+  "title": "NegPy: free Negative Lab Pro alternative",
+  "slot": 1,
+  "keyword": "FILM",
+  "topic_arm": "hobby",
+  "paid": {
+    "name": "Negative Lab Pro",
+    "price": "$99",
+    "per": "",
+    "anchor": "ninety",
+    "source": "https://www.negativelabpro.com/pricing"
+  },
+  "icon": "assets/icon.png",
+  "hook": "Negative Lab Pro charges you ninety nine dollars to turn your film negatives into photos. This app does it for free.",
+  "job": "Turns film scans into photos",
+  "platforms": [
+    "Mac",
+    "Windows",
+    "Linux"
+  ],
+  "demo": {
+    "images": [
+      "assets/window.png",
+      "assets/photo.png"
+    ]
+  },
+  "features": [
+    {
+      "intro": "It does the darkroom work for you.",
+      "say": "It removes the orange mask from color negatives, and handles black and white film and slides too.",
+      "images": [
+        "assets/window.png",
+        "assets/panel.png"
+      ],
+      "swap_anchor": "slides",
+      "chips": [
+        {
+          "label": "🟠 Orange mask gone",
+          "anchor": "orange"
+        },
+        {
+          "label": "🎞 B&W + slides",
+          "anchor": "slides"
+        }
+      ]
+    },
+    {
+      "say": "Pick a paper from Ilford, Kodak or Fuji, and it sets brightness and contrast automatically.",
+      "images": [
+        "assets/panel.png"
+      ],
+      "chips": [
+        {
+          "label": "📄 Real paper profiles",
+          "anchor": "paper"
+        },
+        {
+          "label": "✨ Auto contrast",
+          "anchor": "contrast"
+        }
+      ]
+    }
+  ],
+  "nolist": [
+    {
+      "say": "No subscription.",
+      "label": "Subscription"
+    },
+    {
+      "say": "No Lightroom.",
+      "label": "Lightroom"
+    },
+    {
+      "say": "No account.",
+      "label": "Account"
+    }
+  ],
+  "install": "Download from GitHub Releases",
+  "caption": "Negative Lab Pro charges $99 to turn film negatives into photos. NegPy does it for free 🎞️\n\n✅ Removes the orange mask from color negatives\n✅ Color negative, black and white and slide modes\n✅ Paper profiles from Ilford, Kodak, Foma and Fuji with auto density and grade\n✅ Works on whole rolls, with film scanner support built in\n\n💻 Mac · Windows · Linux\nℹ️ The downloads aren't signed, so your computer will show a warning on first launch (on Mac, run xattr -cr on the app, as the README explains)\n\nComment \"FILM\" and I'll DM you the link 🔗\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #filmphotography #analogphotography #35mm #photography #freeapps #techtips",
+  "dm_pitch": "NegPy, the free open-source Negative Lab Pro alternative for scanned film 🎞️",
+  "thumb": {
+    "big": "FREE",
+    "line1": "Negative Lab Pro",
+    "line2": "alternative"
+  },
+  "hook_style": "demo",
+  "window": "evening",
+  "publish": {
+    "date": "2026-11-29",
+    "time": "19:18"
+  }
+}

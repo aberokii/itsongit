@@ -51,9 +51,9 @@ The scout (`pipeline/scout.py`) skips these automatically via `data/posted.json`
 | 44 | [ankitects/anki](https://github.com/ankitects/anki) | 044-anki | STUDY | scheduled | 2026-10-27T10:38 |  |
 | 45 | [KDE/krita](https://github.com/KDE/krita) | 045-krita | PAINT | scheduled | 2026-10-27T12:04 |  |
 | 46 | [exelban/stats](https://github.com/exelban/stats) | 046-stats | STATS | scheduled | 2026-10-27T13:31 |  |
-| 47 | [espanso/espanso](https://github.com/espanso/espanso) | 047-espanso | SNIPPET | published | 2026-10-27T20:29 | https://www.instagram.com/reel/DfAt1_nCZBf/ |
-| 48 | [musescore/MuseScore](https://github.com/musescore/MuseScore) | 048-musescore | MUSIC | published | 2026-10-27T21:48 | https://www.instagram.com/reel/DfA26jgGmoI/ |
-| 49 | [xevrion/hatchzip](https://github.com/xevrion/hatchzip) | 049-hatchzip | UNZIP | published | 2026-10-28T11:23 | https://www.instagram.com/reel/DfCUK8tgiEF/ |
+| 47 | [espanso/espanso](https://github.com/espanso/espanso) | 047-espanso | SNIPPET | scheduled | 2026-10-27T20:27 |  |
+| 48 | [musescore/MuseScore](https://github.com/musescore/MuseScore) | 048-musescore | MUSIC | scheduled | 2026-10-27T21:47 |  |
+| 49 | [xevrion/hatchzip](https://github.com/xevrion/hatchzip) | 049-hatchzip | UNZIP | scheduled | 2026-10-28T11:22 |  |
 | 50 | [ooolabdev/ooosplat](https://github.com/ooolabdev/ooosplat) | 050-ooosplat | SCAN | published | 2026-10-28T12:53 | https://www.instagram.com/reel/DfCeeidD1df/ |
 | 51 | [reactive-resume/reactive-resume](https://github.com/reactive-resume/reactive-resume) | 051-reactiveresume | RESUME | published | 2026-10-28T18:30 | https://www.instagram.com/reel/DfDFDUTgZxI/ |
 | 52 | [f/textream](https://github.com/f/textream) | 052-textream | PROMPT | published | 2026-10-28T21:14 | https://www.instagram.com/reel/DfDX43RDe7Y/ |
@@ -150,6 +150,9 @@ The scout (`pipeline/scout.py`) skips these automatically via `data/posted.json`
 | 143 | [simpsoka/zigzag](https://github.com/simpsoka/zigzag) | 146-zigzag | STITCH | published | 2026-11-27T11:23 | https://www.instagram.com/reel/DgPkB1thM14/ |
 | 144 | [CapSoftware/Cap](https://github.com/CapSoftware/Cap) | 147-cap | RECORD | published | 2026-11-27T17:19 | https://www.instagram.com/reel/DgQMxkTBSf1/ |
 | 145 | [ejbills/DockDoor](https://github.com/ejbills/DockDoor) | 148-dockdoor | DOCK | published | 2026-11-27T20:10 | https://www.instagram.com/reel/DgQgVicx0_h/ |
-| 146 | [LibreOffice/core](https://github.com/LibreOffice/core) | 149-libreoffice | OFFICE | scheduled | 2026-11-28T10:40 |  |
-| 147 | [darkreader/darkreader](https://github.com/darkreader/darkreader) | 150-darkreader | DARK | scheduled | 2026-11-28T17:05 |  |
-| 148 | [CelestiaProject/Celestia](https://github.com/CelestiaProject/Celestia) | 151-celestia | GALAXY | scheduled | 2026-11-28T20:44 |  |
+| 146 | [LibreOffice/core](https://github.com/LibreOffice/core) | 149-libreoffice | OFFICE | published | 2026-11-28T10:41 | https://www.instagram.com/reel/DgSEBWjBCxF/ |
+| 147 | [darkreader/darkreader](https://github.com/darkreader/darkreader) | 150-darkreader | DARK | published | 2026-11-28T17:07 | https://www.instagram.com/reel/DgSwHkbCqg1/ |
+| 148 | [CelestiaProject/Celestia](https://github.com/CelestiaProject/Celestia) | 151-celestia | GALAXY | published | 2026-11-28T20:45 | https://www.instagram.com/reel/DgTJIuwhPg7/ |
+| 149 | [ActivityWatch/activitywatch](https://github.com/ActivityWatch/activitywatch) | 152-activitywatch | HOURS | scheduled | 2026-11-29T10:41 |  |
+| 150 | [marcinz606/NegPy](https://github.com/marcinz606/NegPy) | 153-negpy | FILM | scheduled | 2026-11-29T18:18 |  |
+| 151 | [lingdojo/kana-dojo](https://github.com/lingdojo/kana-dojo) | 154-kanadojo | JAPAN | scheduled | 2026-11-29T21:10 |  |
