@@ -1,0 +1,101 @@
+{
+  "repo": "gelenmedya/rustyfiles",
+  "name": "rustyfiles",
+  "title": "rustyfiles: free Directory Opus alternative",
+  "slot": 2,
+  "keyword": "FILES",
+  "topic_arm": "utility",
+  "paid": {
+    "name": "Directory Opus",
+    "price": "A$89",
+    "per": "",
+    "anchor": "eighty",
+    "source": "https://www.gpsoft.com.au/"
+  },
+  "icon": "https://raw.githubusercontent.com/gelenmedya/rustyfiles/main/crates/rf-app/assets/rustyfiles.png",
+  "hook": "Directory Opus charges you eighty nine Australian dollars to open your folders faster than Explorer. This app does it for free.",
+  "job": "Opens huge folders instantly",
+  "platforms": [
+    "Windows",
+    "Mac"
+  ],
+  "demo": {
+    "images": [
+      "https://raw.githubusercontent.com/gelenmedya/rustyfiles/main/docs/readme/grid.png",
+      "https://raw.githubusercontent.com/gelenmedya/rustyfiles/main/docs/readme/projects-light.png"
+    ]
+  },
+  "features": [
+    {
+      "intro": "It never freezes.",
+      "say": "A folder of a hundred thousand files opens in under a third of a second. File Explorer takes over two seconds.",
+      "images": [
+        "https://raw.githubusercontent.com/gelenmedya/rustyfiles/main/docs/readme/projects-light.png",
+        "https://raw.githubusercontent.com/gelenmedya/rustyfiles/main/docs/readme/grid.png"
+      ],
+      "swap_anchor": "explorer",
+      "chips": [
+        {
+          "label": "⚡ 281 ms",
+          "anchor": "third"
+        },
+        {
+          "label": "Explorer 2.3 s",
+          "anchor": "explorer"
+        }
+      ]
+    },
+    {
+      "say": "Tabs, dual panes, and zip files that open like folders. Hit Space for a preview.",
+      "images": [
+        "https://raw.githubusercontent.com/gelenmedya/rustyfiles/main/docs/readme/grid.png"
+      ],
+      "chips": [
+        {
+          "label": "🗂 Tabs",
+          "anchor": "tabs"
+        },
+        {
+          "label": "◧ Dual panes",
+          "anchor": "dual"
+        },
+        {
+          "label": "📦 Zips as folders",
+          "anchor": "zip"
+        },
+        {
+          "label": "👁 Space preview",
+          "anchor": "space"
+        }
+      ]
+    }
+  ],
+  "nolist": [
+    {
+      "say": "No account.",
+      "label": "Account"
+    },
+    {
+      "say": "No ads.",
+      "label": "Ads"
+    },
+    {
+      "say": "No tracking.",
+      "label": "Tracking"
+    }
+  ],
+  "install": "Download from GitHub Releases",
+  "caption": "Directory Opus costs A$89. rustyfiles opens huge folders instantly, for free 📂\n\n✅ A folder of 100,000 files opens in 281 ms (File Explorer: 2.3 s)\n✅ Tabs, dual panes and zip files that open like folders\n✅ Instant search, bulk rename and a preview on Space\n✅ No account, no ads, nothing sent anywhere\n\n💻 Windows · Mac\nℹ️ The Mac version is still in beta\n\nComment \"FILES\" and I'll DM you the link 🔗\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #windows #windows11 #macos #filemanager #productivity #freeapps",
+  "dm_pitch": "rustyfiles, the free open-source fast file manager for Windows and Mac 📂",
+  "thumb": {
+    "big": "FREE",
+    "line1": "Directory Opus",
+    "line2": "alternative"
+  },
+  "hook_style": "demo",
+  "window": "night",
+  "publish": {
+    "date": "2026-11-30",
+    "time": "21:24"
+  }
+}

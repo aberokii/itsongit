@@ -54,9 +54,9 @@ The scout (`pipeline/scout.py`) skips these automatically via `data/posted.json`
 | 47 | [espanso/espanso](https://github.com/espanso/espanso) | 047-espanso | SNIPPET | scheduled | 2026-10-27T20:27 |  |
 | 48 | [musescore/MuseScore](https://github.com/musescore/MuseScore) | 048-musescore | MUSIC | scheduled | 2026-10-27T21:47 |  |
 | 49 | [xevrion/hatchzip](https://github.com/xevrion/hatchzip) | 049-hatchzip | UNZIP | scheduled | 2026-10-28T11:22 |  |
-| 50 | [ooolabdev/ooosplat](https://github.com/ooolabdev/ooosplat) | 050-ooosplat | SCAN | published | 2026-10-28T12:53 | https://www.instagram.com/reel/DfCeeidD1df/ |
-| 51 | [reactive-resume/reactive-resume](https://github.com/reactive-resume/reactive-resume) | 051-reactiveresume | RESUME | published | 2026-10-28T18:30 | https://www.instagram.com/reel/DfDFDUTgZxI/ |
-| 52 | [f/textream](https://github.com/f/textream) | 052-textream | PROMPT | published | 2026-10-28T21:14 | https://www.instagram.com/reel/DfDX43RDe7Y/ |
+| 50 | [ooolabdev/ooosplat](https://github.com/ooolabdev/ooosplat) | 050-ooosplat | SCAN | scheduled | 2026-10-28T12:52 |  |
+| 51 | [reactive-resume/reactive-resume](https://github.com/reactive-resume/reactive-resume) | 051-reactiveresume | RESUME | scheduled | 2026-10-28T18:29 |  |
+| 52 | [f/textream](https://github.com/f/textream) | 052-textream | PROMPT | scheduled | 2026-10-28T21:13 |  |
 | 53 | [penpot/penpot](https://github.com/penpot/penpot) | 053-penpot | MOCKUP | published | 2026-10-29T11:44 | https://www.instagram.com/reel/DfE7YY9jUnK/ |
 | 54 | [jitsi/jitsi-meet](https://github.com/jitsi/jitsi-meet) | 054-jitsi | CALL | published | 2026-10-29T13:20 | https://www.instagram.com/reel/DfFGXbbkjHt/ |
 | 55 | [thaw-app/Thaw](https://github.com/thaw-app/Thaw) | 055-thaw | ICONS | built, not scheduled |  |  |
@@ -153,6 +153,9 @@ The scout (`pipeline/scout.py`) skips these automatically via `data/posted.json`
 | 146 | [LibreOffice/core](https://github.com/LibreOffice/core) | 149-libreoffice | OFFICE | published | 2026-11-28T10:41 | https://www.instagram.com/reel/DgSEBWjBCxF/ |
 | 147 | [darkreader/darkreader](https://github.com/darkreader/darkreader) | 150-darkreader | DARK | published | 2026-11-28T17:07 | https://www.instagram.com/reel/DgSwHkbCqg1/ |
 | 148 | [CelestiaProject/Celestia](https://github.com/CelestiaProject/Celestia) | 151-celestia | GALAXY | published | 2026-11-28T20:45 | https://www.instagram.com/reel/DgTJIuwhPg7/ |
-| 149 | [ActivityWatch/activitywatch](https://github.com/ActivityWatch/activitywatch) | 152-activitywatch | HOURS | scheduled | 2026-11-29T10:41 |  |
-| 150 | [marcinz606/NegPy](https://github.com/marcinz606/NegPy) | 153-negpy | FILM | scheduled | 2026-11-29T18:18 |  |
-| 151 | [lingdojo/kana-dojo](https://github.com/lingdojo/kana-dojo) | 154-kanadojo | JAPAN | scheduled | 2026-11-29T21:10 |  |
+| 149 | [ActivityWatch/activitywatch](https://github.com/ActivityWatch/activitywatch) | 152-activitywatch | HOURS | published | 2026-11-29T10:42 | https://www.instagram.com/reel/DgUo7A6BDv8/ |
+| 150 | [marcinz606/NegPy](https://github.com/marcinz606/NegPy) | 153-negpy | FILM | published | 2026-11-29T18:20 | https://www.instagram.com/reel/DgVdUvIAonP/ |
+| 151 | [lingdojo/kana-dojo](https://github.com/lingdojo/kana-dojo) | 154-kanadojo | JAPAN | published | 2026-11-29T21:11 | https://www.instagram.com/reel/DgVw5P-J-bp/ |
+| 152 | [ColinGPT9/clips-studio](https://github.com/ColinGPT9/clips-studio) | 155-clipskitty | CLIPS | scheduled | 2026-11-30T11:28 |  |
+| 153 | [mir-ashiq/canvix](https://github.com/mir-ashiq/canvix) | 156-canvix | DESIGN | scheduled | 2026-11-30T18:24 |  |
+| 154 | [gelenmedya/rustyfiles](https://github.com/gelenmedya/rustyfiles) | 157-rustyfiles | FILES | scheduled | 2026-11-30T20:24 |  |

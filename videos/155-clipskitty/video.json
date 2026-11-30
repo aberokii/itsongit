@@ -1,0 +1,94 @@
+{
+  "repo": "ColinGPT9/clips-studio",
+  "name": "Clips Kitty",
+  "title": "Clips Kitty: free Opus Clip alternative",
+  "slot": 0,
+  "keyword": "CLIPS",
+  "topic_arm": "hobby",
+  "paid": {
+    "name": "Opus Clip",
+    "price": "$15",
+    "per": "/month",
+    "anchor": "fifteen",
+    "source": "https://www.opus.pro/pricing"
+  },
+  "icon": "https://raw.githubusercontent.com/ColinGPT9/clips-studio/main/docs/whop-store/app-icon-512.png",
+  "hook": "Opus Clip charges you fifteen bucks a month to turn long videos into Shorts. This app does it for free.",
+  "job": "Turns long videos into Shorts",
+  "platforms": [
+    "Windows"
+  ],
+  "demo": {
+    "images": [
+      "assets/dashboard.png",
+      "https://raw.githubusercontent.com/ColinGPT9/clips-studio/main/docs/store-screenshots/gaming-layout.png"
+    ]
+  },
+  "features": [
+    {
+      "intro": "Paste a stream link.",
+      "say": "It finds the best moments, crops them vertical, and burns in captions.",
+      "images": [
+        "assets/dashboard.png"
+      ],
+      "chips": [
+        {
+          "label": "⭐ Best moments",
+          "anchor": "moments"
+        },
+        {
+          "label": "9:16 vertical",
+          "anchor": "vertical"
+        },
+        {
+          "label": "💬 Captions",
+          "anchor": "captions"
+        }
+      ]
+    },
+    {
+      "say": "Gaming stream? Put your webcam on top and the game below.",
+      "images": [
+        "https://raw.githubusercontent.com/ColinGPT9/clips-studio/main/docs/store-screenshots/gaming-layout.png"
+      ],
+      "chips": [
+        {
+          "label": "🎥 Webcam",
+          "anchor": "webcam"
+        },
+        {
+          "label": "🎮 Game",
+          "anchor": "game"
+        }
+      ]
+    }
+  ],
+  "nolist": [
+    {
+      "say": "No subscription.",
+      "label": "Subscription"
+    },
+    {
+      "say": "No per-clip fees.",
+      "label": "Per-clip fees"
+    },
+    {
+      "say": "No uploads.",
+      "label": "Uploads"
+    }
+  ],
+  "install": "winget install ColinGPT9.ClipsKitty",
+  "caption": "Opus Clip charges $15/month. Clips Kitty turns long videos into captioned Shorts for free 🎬\n\n✅ Finds the best moments in a stream or video\n✅ Crops to vertical 9:16 with burned-in, editable captions\n✅ Gaming layout: webcam on top, game below\n✅ No subscription, no per-clip fees, 100% free\n\n💻 Windows\nℹ️ The AI runs on your own PC (16 GB RAM, ideally an NVIDIA graphics card). If your PC is too old, a cloud provider can run it instead, billed to your own account.\n\nComment \"CLIPS\" and I'll DM you the link 🔗\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #contentcreator #youtubeshorts #twitch #videoediting #freeapps #techtips",
+  "dm_pitch": "Clips Kitty, the free open-source Opus Clip alternative 🎬",
+  "thumb": {
+    "big": "FREE",
+    "line1": "Opus Clip",
+    "line2": "alternative"
+  },
+  "hook_style": "price",
+  "window": "midday",
+  "publish": {
+    "date": "2026-11-30",
+    "time": "12:28"
+  }
+}

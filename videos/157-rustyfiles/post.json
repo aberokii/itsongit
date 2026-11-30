@@ -1,0 +1,29 @@
+{
+  "title": "rustyfiles: free Directory Opus alternative",
+  "video": "FINAL.mp4",
+  "thumbnail": "FINAL_thumbnail.png",
+  "repo_url": "https://github.com/gelenmedya/rustyfiles",
+  "keyword": "FILES",
+  "caption": "Directory Opus costs A$89. rustyfiles opens huge folders instantly, for free \ud83d\udcc2\n\n\u2705 A folder of 100,000 files opens in 281 ms (File Explorer: 2.3 s)\n\u2705 Tabs, dual panes and zip files that open like folders\n\u2705 Instant search, bulk rename and a preview on Space\n\u2705 No account, no ads, nothing sent anywhere\n\n\ud83d\udcbb Windows \u00b7 Mac\n\u2139\ufe0f The Mac version is still in beta\n\nComment \"FILES\" and I'll DM you the link \ud83d\udd17\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #windows #windows11 #macos #filemanager #productivity #freeapps",
+  "dm_pitch": "rustyfiles, the free open-source fast file manager for Windows and Mac \ud83d\udcc2",
+  "install": "Download from GitHub Releases",
+  "dm_on_any_comment": true,
+  "follow_gate": true,
+  "slot": 2,
+  "price_source": "https://www.gpsoft.com.au/",
+  "experiment": {
+    "format": "classic",
+    "hook": "demo",
+    "topic": "utility",
+    "window": "night"
+  },
+  "idempotencyKey": "d42a62f1-8fe2-4d2b-b4ba-21dc2f3f80e1",
+  "zernio": {
+    "postId": "6b0d3e594c99baf77411c7b7",
+    "status": "scheduled",
+    "scheduledFor": "2026-11-30T20:24:00.000Z",
+    "url": null,
+    "automationId": "6b0d3e5c5c49f7c10570cd3a",
+    "slot": 2
+  }
+}

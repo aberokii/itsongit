@@ -1,0 +1,29 @@
+{
+  "title": "Canvix: free Canva alternative",
+  "video": "FINAL.mp4",
+  "thumbnail": "FINAL_thumbnail.png",
+  "repo_url": "https://github.com/mir-ashiq/canvix",
+  "keyword": "DESIGN",
+  "caption": "Canva Pro costs $144/year. Canvix lets you design posts, slides and logos for free \ud83c\udfa8\n\n\u2705 366 templates, all free, no locked premium ones\n\u2705 Drag-and-drop editor with 369 fonts, stickers and icons\n\u2705 Export to PNG, JPG, PDF, PPTX, even GIF and video, no watermark\n\u2705 Design live with friends using just a link\n\n\ud83d\udcbb Any browser\n\u2139\ufe0f Some AI tools (like background removal) need your own API key, and it's a young one-person project, so expect rough edges\n\nComment \"DESIGN\" and I'll DM you the link \ud83d\udd17\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #canva #canvaalternative #graphicdesign #designtools #freeapps #socialmedia",
+  "dm_pitch": "Canvix, the free open-source Canva alternative that runs in your browser \ud83c\udfa8",
+  "install": "Open canvix.app in any browser",
+  "dm_on_any_comment": true,
+  "follow_gate": true,
+  "slot": 1,
+  "price_source": "https://www.canva.com/pricing/",
+  "experiment": {
+    "format": "story",
+    "hook": "story",
+    "topic": "subscription",
+    "window": "evening"
+  },
+  "idempotencyKey": "17d60763-1aa8-468f-97d0-c28f9a8cb948",
+  "zernio": {
+    "postId": "6b0d3bc3887e079b3e2a3ffb",
+    "status": "scheduled",
+    "scheduledFor": "2026-11-30T18:24:00.000Z",
+    "url": null,
+    "automationId": "6b0d3bc5eef2af59cc661975",
+    "slot": 1
+  }
+}

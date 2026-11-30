@@ -1,0 +1,120 @@
+{
+  "repo": "mir-ashiq/canvix",
+  "name": "Canvix",
+  "title": "Canvix: free Canva alternative",
+  "slot": 1,
+  "keyword": "DESIGN",
+  "topic_arm": "subscription",
+  "format": "story",
+  "paid": {
+    "name": "Canva Pro",
+    "price": "$144",
+    "per": "/year",
+    "anchor": "hundred",
+    "source": "https://www.canva.com/pricing/"
+  },
+  "icon": "assets/icon.png",
+  "job": "Designs posts in your browser",
+  "platforms": [
+    "any browser"
+  ],
+  "install": "Open canvix.app in any browser",
+  "install_url": "https://canvix.app",
+  "demo": {
+    "images": [
+      "assets/editor1.png",
+      "assets/editor3.png"
+    ]
+  },
+  "caption": "Canva Pro costs $144/year. Canvix lets you design posts, slides and logos for free 🎨\n\n✅ 366 templates, all free, no locked premium ones\n✅ Drag-and-drop editor with 369 fonts, stickers and icons\n✅ Export to PNG, JPG, PDF, PPTX, even GIF and video, no watermark\n✅ Design live with friends using just a link\n\n💻 Any browser\nℹ️ Some AI tools (like background removal) need your own API key, and it's a young one-person project, so expect rough edges\n\nComment \"DESIGN\" and I'll DM you the link 🔗\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #canva #canvaalternative #graphicdesign #designtools #freeapps #socialmedia",
+  "dm_pitch": "Canvix, the free open-source Canva alternative that runs in your browser 🎨",
+  "thumb": {
+    "big": "FREE",
+    "line1": "Canva",
+    "line2": "alternative"
+  },
+  "beats": [
+    {
+      "say": "You're paying a hundred and forty four dollars a year for Canva, and there's a free one.",
+      "scene": "slam",
+      "text": "$144 a year",
+      "accent": "free",
+      "tone": "neg",
+      "mood": "shock"
+    },
+    {
+      "say": "Wait, a free Canva?",
+      "scene": "character",
+      "text": "Wait, free Canva?! 👀",
+      "mood": "excited"
+    },
+    {
+      "say": "Canva Pro is a hundred and forty four a year. Canvix costs nothing.",
+      "scene": "versus",
+      "mood": "point",
+      "select": "nothing"
+    },
+    {
+      "say": "Pick a template, drag things around, and your post is done.",
+      "scene": "app",
+      "image": "assets/editor1.png",
+      "text": "Drag, drop, done",
+      "mood": "excited",
+      "accent": "done",
+      "select": "template"
+    },
+    {
+      "say": "And here's the crazy part.",
+      "scene": "character",
+      "text": "Here's the crazy part 🤯",
+      "mood": "shock"
+    },
+    {
+      "say": "All three hundred sixty six templates are free, even the premium ones.",
+      "scene": "app",
+      "image": "assets/editor3.png",
+      "text": "366 templates, all free",
+      "mood": "point",
+      "accent": "premium",
+      "select": "free"
+    },
+    {
+      "say": "Export pictures, PDFs, even video, with no watermark.",
+      "scene": "list",
+      "text": "Export anything",
+      "items": [
+        {
+          "label": "🖼 Images",
+          "anchor": "pictures"
+        },
+        {
+          "label": "📄 PDF",
+          "anchor": "pdfs"
+        },
+        {
+          "label": "🎬 Video",
+          "anchor": "video"
+        }
+      ],
+      "select": "watermark"
+    },
+    {
+      "say": "It's Canva, minus the subscription, right in your browser.",
+      "scene": "slam",
+      "text": "Price: $0",
+      "accent": "subscription",
+      "mood": "smug"
+    },
+    {
+      "say": "Comment Design, and I'll send you the link.",
+      "scene": "cta",
+      "mood": "point"
+    }
+  ],
+  "hook_style": "story",
+  "window": "evening",
+  "publish": {
+    "date": "2026-11-30",
+    "time": "19:24"
+  }
+}

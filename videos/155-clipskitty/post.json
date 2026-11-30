@@ -1,0 +1,29 @@
+{
+  "title": "Clips Kitty: free Opus Clip alternative",
+  "video": "FINAL.mp4",
+  "thumbnail": "FINAL_thumbnail.png",
+  "repo_url": "https://github.com/ColinGPT9/clips-studio",
+  "keyword": "CLIPS",
+  "caption": "Opus Clip charges $15/month. Clips Kitty turns long videos into captioned Shorts for free \ud83c\udfac\n\n\u2705 Finds the best moments in a stream or video\n\u2705 Crops to vertical 9:16 with burned-in, editable captions\n\u2705 Gaming layout: webcam on top, game below\n\u2705 No subscription, no per-clip fees, 100% free\n\n\ud83d\udcbb Windows\n\u2139\ufe0f The AI runs on your own PC (16 GB RAM, ideally an NVIDIA graphics card). If your PC is too old, a cloud provider can run it instead, billed to your own account.\n\nComment \"CLIPS\" and I'll DM you the link \ud83d\udd17\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #contentcreator #youtubeshorts #twitch #videoediting #freeapps #techtips",
+  "dm_pitch": "Clips Kitty, the free open-source Opus Clip alternative \ud83c\udfac",
+  "install": "winget install ColinGPT9.ClipsKitty",
+  "dm_on_any_comment": true,
+  "follow_gate": true,
+  "slot": 0,
+  "price_source": "https://www.opus.pro/pricing",
+  "experiment": {
+    "format": "classic",
+    "hook": "price",
+    "topic": "hobby",
+    "window": "midday"
+  },
+  "idempotencyKey": "7c735e8c-77e8-4c53-8c69-db52ace99c0d",
+  "zernio": {
+    "postId": "6b0d3c724c4063cae894ac34",
+    "status": "scheduled",
+    "scheduledFor": "2026-11-30T11:28:00.000Z",
+    "url": null,
+    "automationId": "6b0d3c748b49bb87c30ea79e",
+    "slot": 0
+  }
+}
