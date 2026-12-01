@@ -1,0 +1,29 @@
+{
+  "title": "En Croissant: free Chess.com Game Review alternative",
+  "video": "FINAL.mp4",
+  "thumbnail": "FINAL_thumbnail.png",
+  "repo_url": "https://github.com/franciscoBSalgueiro/en-croissant",
+  "keyword": "CHESS",
+  "caption": "Chess.com charges $79.99/year for unlimited Game Review. En Croissant analyses your games for free \u265f\ufe0f\n\n\u2705 Pulls in your games from Chess.com and Lichess\n\u2705 Runs Stockfish and other engines on your own computer\n\u2705 Builds an opening repertoire and trains it with spaced repetition\n\u2705 Search any position across your game databases\n\n\ud83d\udcbb Mac \u00b7 Windows \u00b7 Linux\n\u2139\ufe0f Chess.com's $79.99/year is Platinum, the cheapest tier with unlimited Game Review (Gold doesn't include it; Platinum is $10.99 if you pay monthly). En Croissant is an analysis app, so you play your games on Chess.com or Lichess and bring them in\n\nComment \"CHESS\" and I'll DM you the link \ud83d\udd17\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #chess #chesscom #lichess #chessopenings #freeapps #techtips",
+  "dm_pitch": "En Croissant, the free open-source chess analysis app \u265f\ufe0f",
+  "install": "Download from GitHub Releases",
+  "dm_on_any_comment": true,
+  "follow_gate": true,
+  "slot": 2,
+  "price_source": "https://www.chess.com/membership",
+  "experiment": {
+    "format": "story",
+    "hook": "story",
+    "topic": "hobby",
+    "window": "night"
+  },
+  "idempotencyKey": "0f86755e-f668-4155-aa9e-149c92a76732",
+  "zernio": {
+    "postId": "6b0e8f429203a771881c4172",
+    "status": "scheduled",
+    "scheduledFor": "2026-12-01T21:33:00.000Z",
+    "url": null,
+    "automationId": "6b0e8f45d325ae6e5711b448",
+    "slot": 2
+  }
+}

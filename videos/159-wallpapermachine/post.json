@@ -1,0 +1,29 @@
+{
+  "title": "WallpaperMachine: free Backdrop alternative",
+  "video": "FINAL.mp4",
+  "thumbnail": "FINAL_thumbnail.png",
+  "repo_url": "https://github.com/MMFoundation/WallpaperMachine",
+  "keyword": "SETUP",
+  "caption": "Backdrop charges $14.99/year for live wallpapers. WallpaperMachine puts them on your Mac for free \ud83d\udda5\ufe0f\n\n\u2705 Plays your own videos and pictures as a live desktop\n\u2705 A different wallpaper on each screen, with a battery saver\n\u2705 Plays your Wallpaper Engine Workshop wallpapers if you own it on Steam\n\u2705 No subscription, no paid features, 100% free\n\n\ud83d\udcbb Mac\n\u2139\ufe0f Backdrop is also $1.99/month or $29.99 once. Workshop downloads need a Steam account that owns Wallpaper Engine. Needs Apple silicon + macOS 15 or later\n\nComment \"SETUP\" and I'll DM you the link \ud83d\udd17\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #macos #macbook #livewallpaper #wallpaper #desktopsetup #freeapps",
+  "dm_pitch": "WallpaperMachine, the free open-source live wallpaper app for your Mac \ud83d\udda5\ufe0f",
+  "install": "brew install --cask wallpapermachine",
+  "dm_on_any_comment": true,
+  "follow_gate": true,
+  "slot": 1,
+  "price_source": "https://cindori.com/backdrop",
+  "experiment": {
+    "format": "classic",
+    "hook": "price",
+    "topic": "utility",
+    "window": "evening"
+  },
+  "idempotencyKey": "d2ac7e1d-a0c8-469b-b0ca-badf2a2a6800",
+  "zernio": {
+    "postId": "6b0e8f3c97f131c9601b6de2",
+    "status": "scheduled",
+    "scheduledFor": "2026-12-01T18:37:00.000Z",
+    "url": null,
+    "automationId": "6b0e8f3ed325ae6e5711b445",
+    "slot": 1
+  }
+}

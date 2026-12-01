@@ -57,10 +57,10 @@ The scout (`pipeline/scout.py`) skips these automatically via `data/posted.json`
 | 50 | [ooolabdev/ooosplat](https://github.com/ooolabdev/ooosplat) | 050-ooosplat | SCAN | scheduled | 2026-10-28T12:52 |  |
 | 51 | [reactive-resume/reactive-resume](https://github.com/reactive-resume/reactive-resume) | 051-reactiveresume | RESUME | scheduled | 2026-10-28T18:29 |  |
 | 52 | [f/textream](https://github.com/f/textream) | 052-textream | PROMPT | scheduled | 2026-10-28T21:13 |  |
-| 53 | [penpot/penpot](https://github.com/penpot/penpot) | 053-penpot | MOCKUP | published | 2026-10-29T11:44 | https://www.instagram.com/reel/DfE7YY9jUnK/ |
-| 54 | [jitsi/jitsi-meet](https://github.com/jitsi/jitsi-meet) | 054-jitsi | CALL | published | 2026-10-29T13:20 | https://www.instagram.com/reel/DfFGXbbkjHt/ |
+| 53 | [penpot/penpot](https://github.com/penpot/penpot) | 053-penpot | MOCKUP | scheduled | 2026-10-29T11:43 |  |
+| 54 | [jitsi/jitsi-meet](https://github.com/jitsi/jitsi-meet) | 054-jitsi | CALL | scheduled | 2026-10-29T13:19 |  |
 | 55 | [thaw-app/Thaw](https://github.com/thaw-app/Thaw) | 055-thaw | ICONS | built, not scheduled |  |  |
-| 56 | [MrKai77/Loop](https://github.com/MrKai77/Loop) | 056-loop | SNAP | published | 2026-10-29T18:25 | https://www.instagram.com/reel/DfFpRXXkvhT/ |
+| 56 | [MrKai77/Loop](https://github.com/MrKai77/Loop) | 056-loop | SNAP | scheduled | 2026-10-29T18:24 |  |
 | 57 | [super-productivity/super-productivity](https://github.com/super-productivity/super-productivity) | 057-superproductivity | TASKS | published | 2026-10-29T21:40 | https://www.instagram.com/reel/DfF_oKRiS2F/ |
 | 58 | [localsend/localsend](https://github.com/localsend/localsend) | 058-localsend | SEND | published | 2026-10-30T12:06 | https://www.instagram.com/reel/DfHiqYmEXnQ/ |
 | 59 | [documenso/documenso](https://github.com/documenso/documenso) | 059-documenso | SIGN | published | 2026-10-30T13:45 | https://www.instagram.com/reel/DfHuB4qm_8j/ |
@@ -156,6 +156,9 @@ The scout (`pipeline/scout.py`) skips these automatically via `data/posted.json`
 | 149 | [ActivityWatch/activitywatch](https://github.com/ActivityWatch/activitywatch) | 152-activitywatch | HOURS | published | 2026-11-29T10:42 | https://www.instagram.com/reel/DgUo7A6BDv8/ |
 | 150 | [marcinz606/NegPy](https://github.com/marcinz606/NegPy) | 153-negpy | FILM | published | 2026-11-29T18:20 | https://www.instagram.com/reel/DgVdUvIAonP/ |
 | 151 | [lingdojo/kana-dojo](https://github.com/lingdojo/kana-dojo) | 154-kanadojo | JAPAN | published | 2026-11-29T21:11 | https://www.instagram.com/reel/DgVw5P-J-bp/ |
-| 152 | [ColinGPT9/clips-studio](https://github.com/ColinGPT9/clips-studio) | 155-clipskitty | CLIPS | scheduled | 2026-11-30T11:28 |  |
-| 153 | [mir-ashiq/canvix](https://github.com/mir-ashiq/canvix) | 156-canvix | DESIGN | scheduled | 2026-11-30T18:24 |  |
-| 154 | [gelenmedya/rustyfiles](https://github.com/gelenmedya/rustyfiles) | 157-rustyfiles | FILES | scheduled | 2026-11-30T20:24 |  |
+| 152 | [ColinGPT9/clips-studio](https://github.com/ColinGPT9/clips-studio) | 155-clipskitty | CLIPS | published | 2026-11-30T11:30 | https://www.instagram.com/reel/DgXTM3HSUjQ/ |
+| 153 | [mir-ashiq/canvix](https://github.com/mir-ashiq/canvix) | 156-canvix | DESIGN | published | 2026-11-30T18:25 | https://www.instagram.com/reel/DgYCtkopQ7-/ |
+| 154 | [gelenmedya/rustyfiles](https://github.com/gelenmedya/rustyfiles) | 157-rustyfiles | FILES | published | 2026-11-30T20:25 | https://www.instagram.com/reel/DgYQc0EhxyM/ |
+| 155 | [EmmaTellblom/Mensinator](https://github.com/EmmaTellblom/Mensinator) | 158-mensinator | CYCLE | scheduled | 2026-12-01T11:24 |  |
+| 156 | [MMFoundation/WallpaperMachine](https://github.com/MMFoundation/WallpaperMachine) | 159-wallpapermachine | SETUP | scheduled | 2026-12-01T18:37 |  |
+| 157 | [franciscoBSalgueiro/en-croissant](https://github.com/franciscoBSalgueiro/en-croissant) | 160-encroissant | CHESS | scheduled | 2026-12-01T21:33 |  |

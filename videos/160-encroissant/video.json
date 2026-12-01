@@ -1,0 +1,154 @@
+{
+  "repo": "franciscoBSalgueiro/en-croissant",
+  "name": "En Croissant",
+  "title": "En Croissant: free Chess.com Game Review alternative",
+  "keyword": "CHESS",
+  "slot": 2,
+  "paid": {
+    "name": "Chess.com Platinum",
+    "price": "$79.99",
+    "per": "/year",
+    "anchor": "eighty",
+    "source": "https://www.chess.com/membership"
+  },
+  "icon": "https://raw.githubusercontent.com/franciscoBSalgueiro/en-croissant/master/src-tauri/icons/icon.png",
+  "job": "Analyses your chess games free",
+  "platforms": [
+    "Mac",
+    "Windows",
+    "Linux"
+  ],
+  "install": "Download from GitHub Releases",
+  "install_url": "https://www.encroissant.org/download",
+  "caption": "Chess.com charges $79.99/year for unlimited Game Review. En Croissant analyses your games for free ♟️\n\n✅ Pulls in your games from Chess.com and Lichess\n✅ Runs Stockfish and other engines on your own computer\n✅ Builds an opening repertoire and trains it with spaced repetition\n✅ Search any position across your game databases\n\n💻 Mac · Windows · Linux\nℹ️ Chess.com's $79.99/year is Platinum, the cheapest tier with unlimited Game Review (Gold doesn't include it; Platinum is $10.99 if you pay monthly). En Croissant is an analysis app, so you play your games on Chess.com or Lichess and bring them in\n\nComment \"CHESS\" and I'll DM you the link 🔗\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #chess #chesscom #lichess #chessopenings #freeapps #techtips",
+  "dm_pitch": "En Croissant, the free open-source chess analysis app ♟️",
+  "thumb": {
+    "big": "FREE",
+    "line1": "Chess.com",
+    "line2": "alternative"
+  },
+  "topic_arm": "hobby",
+  "format": "story",
+  "demo": {
+    "images": [
+      "https://raw.githubusercontent.com/franciscoBSalgueiro/encroisssant-site/master/public/showcase.webp",
+      "https://raw.githubusercontent.com/franciscoBSalgueiro/encroisssant-site/master/docs/guides/coverage.png"
+    ]
+  },
+  "research": {
+    "screenshots": [
+      {
+        "url": "https://raw.githubusercontent.com/franciscoBSalgueiro/encroisssant-site/master/public/showcase.webp",
+        "desc": "Analysis board: Stockfish, LCZ and Komodo lines side by side with an annotated move list (2879x1703 WEBP, README showcase image; convert to PNG with ffmpeg if the renderer balks)"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/franciscoBSalgueiro/encroisssant-site/master/docs/guides/coverage.png",
+        "desc": "Repertoire builder on the Italian Game: opponent replies with game counts, win/draw/loss bars and your coverage (1857x921 PNG)"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/franciscoBSalgueiro/encroisssant-site/master/docs/guides/training-panel.png",
+        "desc": "Repertoire training: progress, practiced/due/unseen counts and Again/Hard/Good/Easy spaced-repetition buttons (891x478 PNG)"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/franciscoBSalgueiro/encroisssant-site/master/docs/guides/coverage-panel.png",
+        "desc": "Opening explorer table: opponent moves, % played, 97,342 games, results bars, your coverage (897x335 PNG, crop-only)"
+      }
+    ],
+    "facts": [
+      "Open-source, cross-platform chess GUI described as powerful, customizable and easy to use (README)",
+      "Stores and analyses your games from lichess.org and chess.com (README)",
+      "Multi-engine analysis; supports all UCI engines (README); showcase shows Stockfish, LCZ and Komodo at once",
+      "Prepare an opening repertoire and train it with spaced repetition (README)",
+      "Simple engine and database installation and management (README)",
+      "Absolute or partial position search in the database (README)",
+      "Built with Tauri; installers for Windows (.exe), macOS (Intel + Apple Silicon .dmg), Linux (.deb, .rpm, AppImage) (v0.16.1 release)",
+      "Free and open source, GPL-3.0; about 2,075 stars, 98 contributors, last push 2026-11-29, latest release v0.16.1 on 2026-11-10 (gh api)",
+      "Windows installer has about 18.9k downloads on the latest release alone (gh api)",
+      "Chess.com Platinum $79.99/yr or $10.99/mo is the cheapest tier with Analysis; Gold ($49.99/yr, $6.99/mo) lacks it; Diamond $119.99/yr, $16.99/mo (chess.com/membership page data)"
+    ],
+    "doubts": "No Homebrew cask or winget found; site has no demo video, so demo uses images. Free Chess.com accounts get limited Game Review, which the page lists as 'Unlimited Game Review' under Premium. Default branch is master (not main)."
+  },
+  "beats": [
+    {
+      "say": "Chess.com: eighty bucks a year to review your games. This: zero.",
+      "scene": "slam",
+      "text": "$80 a year",
+      "accent": "zero",
+      "tone": "neg",
+      "mood": "smug"
+    },
+    {
+      "say": "Wait, unlimited reviews for free?",
+      "scene": "character",
+      "text": "Unlimited?! ♟️",
+      "mood": "shock"
+    },
+    {
+      "say": "Unlimited Game Review needs Platinum, about eighty a year. En Croissant costs nothing.",
+      "scene": "versus",
+      "mood": "point",
+      "select": "nothing"
+    },
+    {
+      "say": "Pull in your games from Chess.com or Lichess, and Stockfish breaks down every move.",
+      "scene": "app",
+      "image": "assets/analysis.png",
+      "text": "Stockfish on every move",
+      "mood": "excited",
+      "accent": "every",
+      "select": "Stockfish"
+    },
+    {
+      "say": "And it gets better.",
+      "scene": "character",
+      "text": "It gets better 🔥",
+      "mood": "excited"
+    },
+    {
+      "say": "Build your opening repertoire, then it drills you until the moves stick.",
+      "scene": "app",
+      "image": "assets/repertoire.png",
+      "text": "Train your openings",
+      "mood": "point",
+      "select": "drills"
+    },
+    {
+      "say": "It all runs on your own computer, on Mac, Windows and Linux.",
+      "scene": "list",
+      "text": "Runs anywhere",
+      "accent": "own",
+      "items": [
+        {
+          "label": "Mac",
+          "anchor": "mac"
+        },
+        {
+          "label": "Windows",
+          "anchor": "windows"
+        },
+        {
+          "label": "Linux",
+          "anchor": "linux"
+        }
+      ]
+    },
+    {
+      "say": "It's Chess.com Game Review, minus the subscription.",
+      "scene": "slam",
+      "text": "Price: $0",
+      "mood": "smug",
+      "select": "subscription"
+    },
+    {
+      "say": "Comment Chess, and I'll send you the link.",
+      "scene": "cta",
+      "mood": "point"
+    }
+  ],
+  "hook_style": "story",
+  "window": "night",
+  "publish": {
+    "date": "2026-12-01",
+    "time": "22:33"
+  }
+}

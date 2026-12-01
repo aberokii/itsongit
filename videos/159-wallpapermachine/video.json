@@ -1,0 +1,98 @@
+{
+ "repo": "MMFoundation/WallpaperMachine",
+ "name": "WallpaperMachine",
+ "title": "WallpaperMachine: free Backdrop alternative",
+ "slot": 1,
+ "keyword": "SETUP",
+ "topic_arm": "utility",
+ "paid": {
+  "name": "Backdrop",
+  "price": "$14.99",
+  "per": "/year",
+  "anchor": "fifteen",
+  "source": "https://cindori.com/backdrop"
+ },
+ "icon": "https://www.wallpapermachine.app/icon-512.png",
+ "hook": "Backdrop charges you fifteen bucks a year to put live wallpapers on your Mac. This app does it for free.",
+ "job": "Plays live wallpapers on Mac",
+ "platforms": [
+  "Mac"
+ ],
+ "demo": {
+  "images": [
+   "assets/desk-f1.png",
+   "assets/app.png"
+  ]
+ },
+ "features": [
+  {
+   "intro": "Your desktop, but alive.",
+   "say": "Drop in your own videos or pictures, and they play on your desktop.",
+   "images": [
+    "assets/desk-f1.png"
+   ],
+   "chips": [
+    {
+     "label": "🎬 Your videos",
+     "anchor": "videos"
+    },
+    {
+     "label": "🖼 Pictures",
+     "anchor": "pictures"
+    }
+   ]
+  },
+  {
+   "say": "Each screen gets its own wallpaper, with a battery saver.",
+   "images": [
+    "assets/app.png"
+   ],
+   "chips": [
+    {
+     "label": "🖥 Each screen",
+     "anchor": "screen"
+    },
+    {
+     "label": "🔋 Battery saver",
+     "anchor": "battery"
+    }
+   ]
+  },
+  {
+   "say": "Own Wallpaper Engine on Steam? It plays your Workshop wallpapers too.",
+   "images": [
+    "assets/desk-rain.png"
+   ],
+   "chips": []
+  }
+ ],
+ "nolist": [
+  {
+   "say": "No subscription.",
+   "label": "Subscription"
+  },
+  {
+   "say": "No paid features.",
+   "label": "Paid features"
+  },
+  {
+   "say": "No sign-up.",
+   "label": "Sign-up"
+  }
+ ],
+ "install": "brew install --cask wallpapermachine",
+ "install_url": "https://www.wallpapermachine.app/",
+ "caption": "Backdrop charges $14.99/year for live wallpapers. WallpaperMachine puts them on your Mac for free 🖥️\n\n✅ Plays your own videos and pictures as a live desktop\n✅ A different wallpaper on each screen, with a battery saver\n✅ Plays your Wallpaper Engine Workshop wallpapers if you own it on Steam\n✅ No subscription, no paid features, 100% free\n\n💻 Mac\nℹ️ Backdrop is also $1.99/month or $29.99 once. Workshop downloads need a Steam account that owns Wallpaper Engine. Needs Apple silicon + macOS 15 or later\n\nComment \"SETUP\" and I'll DM you the link 🔗\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #macos #macbook #livewallpaper #wallpaper #desktopsetup #freeapps",
+ "dm_pitch": "WallpaperMachine, the free open-source live wallpaper app for your Mac 🖥️",
+ "thumb": {
+  "big": "FREE",
+  "line1": "Backdrop",
+  "line2": "alternative"
+ },
+ "hook_style": "price",
+ "window": "evening",
+ "publish": {
+  "date": "2026-12-01",
+  "time": "19:37"
+ }
+}

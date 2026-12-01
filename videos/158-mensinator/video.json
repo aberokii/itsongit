@@ -1,0 +1,151 @@
+{
+  "repo": "EmmaTellblom/Mensinator",
+  "name": "Mensinator",
+  "title": "Mensinator: free Flo alternative",
+  "keyword": "CYCLE",
+  "slot": 0,
+  "paid": {
+    "name": "Flo Premium",
+    "price": "$59.99",
+    "per": "/year",
+    "anchor": "sixty",
+    "source": "https://apps.apple.com/us/app/flo-period-cycle-tracker/id1038369065"
+  },
+  "icon": "https://raw.githubusercontent.com/EmmaTellblom/Mensinator/main/fastlane/metadata/android/en-US/images/icon.png",
+  "job": "Tracks your period, privately",
+  "platforms": [
+    "Android"
+  ],
+  "install": "Download from GitHub Releases",
+  "install_url": "https://play.google.com/store/apps/details?id=com.mensinator.app",
+  "caption": "Flo Premium charges $59.99/year to track your period. Mensinator does it for free, and never sees your data 🩸\n\n✅ Predicts your next period and ovulation\n✅ Custom colour-coded symptoms\n✅ No sign-up, no tracking, no data sent anywhere\n✅ Export and import your data, 14 languages\n\n📱 Android\nℹ️ Android only, there's no iPhone version. Flo Premium is listed at $59.99 on the US App Store (prices vary by region and plan); Flo's basic tracking is free\n\nComment \"CYCLE\" and I'll DM you the link 🔗\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #android #periodtracker #privacy #womenshealth #freeapps #techtips",
+  "dm_pitch": "Mensinator, the free open-source private period tracker 🩸",
+  "thumb": {
+    "big": "FREE",
+    "line1": "Flo",
+    "line2": "alternative"
+  },
+  "format": "story",
+  "topic_arm": "subscription",
+  "demo": {
+    "images": [
+      "https://raw.githubusercontent.com/EmmaTellblom/Mensinator/main/fastlane/metadata/android/en-US/images/phoneScreenshots/1.png",
+      "https://raw.githubusercontent.com/EmmaTellblom/Mensinator/main/fastlane/metadata/android/en-US/images/phoneScreenshots/2.png"
+    ]
+  },
+  "research": {
+    "screenshots": [
+      {
+        "url": "https://raw.githubusercontent.com/EmmaTellblom/Mensinator/main/fastlane/metadata/android/en-US/images/phoneScreenshots/1.png",
+        "desc": "Calendar view (Sept 2024): period days 2-7 as pink circles, symptom dots under days, ovulation days blue, predicted ovulation purple; Period/Symptoms/ovulation buttons"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/EmmaTellblom/Mensinator/main/fastlane/metadata/android/en-US/images/phoneScreenshots/2.png",
+        "desc": "Statistics: periods tracked, average cycle 30.75 days, next predicted period, average ovulation day, luteal phase length"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/EmmaTellblom/Mensinator/main/fastlane/metadata/android/en-US/images/phoneScreenshots/3.png",
+        "desc": "Symptoms list: Cramps, Discharge, Headache, Heavy/Light/Medium Flow, each with its own colour and toggle, plus add button"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/EmmaTellblom/Mensinator/main/fastlane/metadata/android/en-US/images/phoneScreenshots/5.png",
+        "desc": "Dark-mode calendar, same data as screenshot 1"
+      }
+    ],
+    "facts": [
+      "Private period tracking with custom symptoms: 'We don't track your data - you do.'",
+      "Period and ovulation tracking plus statistics",
+      "Customizable, colour-coded symptoms",
+      "Predicts your next period from your average cycle; optional luteal-phase calculation for irregular cycles",
+      "Customisable period reminder text",
+      "Available in 14 languages (community translations)",
+      "Data export and import for backups or moving to a new phone",
+      "No tracking, no sign-up, no emails, no data sent anywhere",
+      "On Google Play, F-Droid and IzzyOnDroid, or the GitHub release (no auto-updates)",
+      "Started by Emma for a friend who wanted symptom tracking with privacy; MIT licence, 21 contributors, ~150 stars"
+    ]
+  },
+  "beats": [
+    {
+      "say": "There's a free period tracker that never sees your data, and nobody talks about it.",
+      "scene": "slam",
+      "text": "Free. Private.",
+      "accent": "free",
+      "tone": "neg",
+      "mood": "shock"
+    },
+    {
+      "say": "Hold on, no sign-up at all?",
+      "scene": "character",
+      "text": "No sign-up?! 👀",
+      "mood": "shock"
+    },
+    {
+      "say": "Flo Premium is about sixty bucks a year. Mensinator costs nothing.",
+      "scene": "versus",
+      "mood": "point",
+      "select": "nothing"
+    },
+    {
+      "say": "Tap your period days, and it predicts your next one and your ovulation.",
+      "scene": "app",
+      "image": "assets/calendar.png",
+      "text": "Predicts your next period",
+      "mood": "excited",
+      "accent": "predicts",
+      "select": "ovulation"
+    },
+    {
+      "say": "But here's the best part.",
+      "scene": "character",
+      "text": "Best part 🔒",
+      "mood": "excited"
+    },
+    {
+      "say": "No account, no tracking, and your data never leaves your phone.",
+      "scene": "list",
+      "text": "Yours only",
+      "accent": "never",
+      "items": [
+        {
+          "label": "No account",
+          "anchor": "account"
+        },
+        {
+          "label": "No tracking",
+          "anchor": "tracking"
+        },
+        {
+          "label": "Stays on your phone",
+          "anchor": "phone"
+        }
+      ]
+    },
+    {
+      "say": "Log your own symptoms, each with its own colour.",
+      "scene": "app",
+      "image": "assets/symptoms.png",
+      "text": "Custom symptoms",
+      "mood": "point",
+      "select": "colour"
+    },
+    {
+      "say": "It's Flo, minus the subscription, free on Android.",
+      "scene": "slam",
+      "text": "Price: $0",
+      "mood": "smug",
+      "select": "Android"
+    },
+    {
+      "say": "Comment Cycle, and I'll send you the link.",
+      "scene": "cta",
+      "mood": "point"
+    }
+  ],
+  "hook_style": "story",
+  "window": "midday",
+  "publish": {
+    "date": "2026-12-01",
+    "time": "12:24"
+  }
+}

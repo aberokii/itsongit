@@ -1,0 +1,29 @@
+{
+  "title": "Mensinator: free Flo alternative",
+  "video": "FINAL.mp4",
+  "thumbnail": "FINAL_thumbnail.png",
+  "repo_url": "https://github.com/EmmaTellblom/Mensinator",
+  "keyword": "CYCLE",
+  "caption": "Flo Premium charges $59.99/year to track your period. Mensinator does it for free, and never sees your data \ud83e\ude78\n\n\u2705 Predicts your next period and ovulation\n\u2705 Custom colour-coded symptoms\n\u2705 No sign-up, no tracking, no data sent anywhere\n\u2705 Export and import your data, 14 languages\n\n\ud83d\udcf1 Android\n\u2139\ufe0f Android only, there's no iPhone version. Flo Premium is listed at $59.99 on the US App Store (prices vary by region and plan); Flo's basic tracking is free\n\nComment \"CYCLE\" and I'll DM you the link \ud83d\udd17\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #android #periodtracker #privacy #womenshealth #freeapps #techtips",
+  "dm_pitch": "Mensinator, the free open-source private period tracker \ud83e\ude78",
+  "install": "Download from GitHub Releases",
+  "dm_on_any_comment": true,
+  "follow_gate": true,
+  "slot": 0,
+  "price_source": "https://apps.apple.com/us/app/flo-period-cycle-tracker/id1038369065",
+  "experiment": {
+    "format": "story",
+    "hook": "story",
+    "topic": "subscription",
+    "window": "midday"
+  },
+  "idempotencyKey": "d8940abe-1e7b-44c8-8a89-5dd49ed3072c",
+  "zernio": {
+    "postId": "6b0e8f361bd8e441518029ca",
+    "status": "scheduled",
+    "scheduledFor": "2026-12-01T11:24:00.000Z",
+    "url": null,
+    "automationId": "6b0e8f38f8951e0632d19aea",
+    "slot": 0
+  }
+}
