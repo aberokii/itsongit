@@ -1,0 +1,112 @@
+{
+  "repo": "SteveTheKiller/KillerPDF",
+  "name": "KillerPDF",
+  "title": "KillerPDF: free Adobe Acrobat alternative",
+  "slot": 2,
+  "keyword": "EDIT",
+  "topic_arm": "subscription",
+  "format": "classic",
+  "paid": {
+    "name": "Adobe Acrobat Standard",
+    "price": "$14.99",
+    "per": "/month",
+    "anchor": "fifteen",
+    "source": "https://www.adobe.com/acrobat/plans.html"
+  },
+  "icon": "assets/icon.png",
+  "hook": "Adobe Acrobat Standard charges you fifteen dollars a month to edit your PDFs. This app does it for free.",
+  "job": "Edits any PDF on Windows",
+  "platforms": [
+    "Windows"
+  ],
+  "demo": {
+    "images": [
+      "https://raw.githubusercontent.com/SteveTheKiller/KillerPDF/main/docs/readme-markup.png",
+      "https://raw.githubusercontent.com/SteveTheKiller/KillerPDF/main/docs/readme-compare.png"
+    ]
+  },
+  "features": [
+    {
+      "intro": "Change the text right on the page.",
+      "say": "Edit a line or a whole paragraph, or find and replace it everywhere.",
+      "images": [
+        "https://raw.githubusercontent.com/SteveTheKiller/KillerPDF/main/docs/readme-markup.png"
+      ],
+      "chips": [
+        {
+          "label": "✏️ Edit paragraph",
+          "anchor": "paragraph"
+        },
+        {
+          "label": "Find and replace",
+          "anchor": "replace"
+        }
+      ]
+    },
+    {
+      "say": "Merge, split and reorder pages, then compare two versions side by side.",
+      "images": [
+        "https://raw.githubusercontent.com/SteveTheKiller/KillerPDF/main/docs/readme-compare.png"
+      ],
+      "chips": [
+        {
+          "label": "Merge PDFs",
+          "anchor": "merge"
+        },
+        {
+          "label": "🔍 Compare",
+          "anchor": "compare"
+        }
+      ]
+    },
+    {
+      "say": "It even reads the text in scans, and lets you sign and redact.",
+      "images": [
+        "https://raw.githubusercontent.com/SteveTheKiller/KillerPDF/main/pdf-landing/screenshots/02.png"
+      ],
+      "chips": [
+        {
+          "label": "🔎 Reads scans",
+          "anchor": "scans"
+        },
+        {
+          "label": "✍️ Sign",
+          "anchor": "sign"
+        },
+        {
+          "label": "⬛ Redact",
+          "anchor": "redact"
+        }
+      ]
+    }
+  ],
+  "nolist": [
+    {
+      "say": "No account.",
+      "label": "Account"
+    },
+    {
+      "say": "No subscription.",
+      "label": "Subscription"
+    },
+    {
+      "say": "No uploads.",
+      "label": "Uploads"
+    }
+  ],
+  "install": "Download from GitHub Releases",
+  "install_url": "https://killerpdf.net",
+  "caption": "Adobe Acrobat Standard charges $14.99/month to edit PDFs. KillerPDF does it for free 📄\n\n✅ Edit a line or a whole paragraph, plus find and replace\n✅ Merge, split, reorder and compare PDFs side by side\n✅ OCR for scans, plus signing and redaction\n✅ Works locally: no account, no uploads, no subscription\n\n💻 Windows\nℹ️ Needs Windows 10 or later. Text editing works on supported layouts and fonts, and scanned pages need OCR first\n\nComment \"EDIT\" and I'll DM you the link 🔗\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #pdf #adobeacrobat #windows #productivity #freeapps #techtips",
+  "dm_pitch": "KillerPDF, the free open-source Adobe Acrobat alternative 📄",
+  "thumb": {
+    "big": "FREE",
+    "line1": "Adobe Acrobat",
+    "line2": "alternative"
+  },
+  "hook_style": "price",
+  "window": "night",
+  "publish": {
+    "date": "2026-12-02",
+    "time": "22:10"
+  }
+}

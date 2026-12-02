@@ -1,0 +1,29 @@
+{
+  "title": "Gramps: free Family Tree Maker alternative",
+  "video": "FINAL.mp4",
+  "thumbnail": "FINAL_thumbnail.png",
+  "repo_url": "https://github.com/gramps-project/gramps",
+  "keyword": "ROOTS",
+  "caption": "Family Tree Maker costs $80 to build your family tree on your own computer. Gramps does it for free \ud83c\udf33\n\n\u2705 Build a family tree with photos, dates, places and sources\n\u2705 Pedigree and fan charts you can print\n\u2705 Shows where your relatives lived on a map\n\u2705 Imports and exports GEDCOM, the standard file from sites like Ancestry\n\n\ud83d\udcbb Windows \u00b7 Mac \u00b7 Linux\n\u2139\ufe0f Gramps takes an evening to learn, and it doesn't search historical records for you (that's what Ancestry's subscription is for). Family Tree Maker's $80 is the one-time price of the 2024 download\n\nComment \"ROOTS\" and I'll DM you the link \ud83d\udd17\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #genealogy #familytree #ancestry #familyhistory #freeapps #techtips",
+  "dm_pitch": "Gramps, the free open-source family tree app \ud83c\udf33",
+  "install": "Download from GitHub Releases",
+  "dm_on_any_comment": true,
+  "follow_gate": true,
+  "slot": 1,
+  "price_source": "https://www.mackiev.com/store_us.html?productTab=ftmbutton",
+  "experiment": {
+    "format": "story",
+    "hook": "story",
+    "topic": "hobby",
+    "window": "evening"
+  },
+  "idempotencyKey": "6ff8968c-3478-4f3a-8aa6-6313d8c4852e",
+  "zernio": {
+    "postId": "6b0f6b971dcb9e7afcd5ba82",
+    "status": "scheduled",
+    "scheduledFor": "2026-12-02T18:33:00.000Z",
+    "url": null,
+    "automationId": "6b0f6b99c73d0f919c3edcd9",
+    "slot": 1
+  }
+}

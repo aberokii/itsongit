@@ -1,0 +1,106 @@
+{
+  "repo": "sw33tLie/macshot",
+  "name": "macshot",
+  "title": "macshot: free CleanShot X alternative",
+  "slot": 0,
+  "keyword": "SHOTS",
+  "paid": {
+    "name": "CleanShot X",
+    "price": "$35",
+    "per": " one-time",
+    "anchor": "thirty",
+    "source": "https://cleanshot.com/pricing"
+  },
+  "icon": "https://raw.githubusercontent.com/sw33tLie/macshot/main/macshot/Assets.xcassets/AppIcon.appiconset/icon_512x512@2x.png",
+  "hook": "CleanShot X charges you thirty five bucks to capture and mark up your screen. This app does it for free.",
+  "job": "Screenshots and records your Mac",
+  "platforms": [
+    "Mac"
+  ],
+  "features": [
+    {
+      "say": "Press one hotkey, drag to select, then draw arrows, text and numbers right on it.",
+      "images": [
+        "https://raw.githubusercontent.com/sw33tLie/macshot/main/assets/preview.png"
+      ],
+      "chips": [
+        {
+          "label": "➜ Arrows",
+          "anchor": "arrows"
+        },
+        {
+          "label": "① Numbers",
+          "anchor": "numbers"
+        }
+      ]
+    },
+    {
+      "say": "It blurs emails, phone numbers and credit cards automatically.",
+      "images": [
+        "https://raw.githubusercontent.com/sw33tLie/macshot/main/website/assets/auto-redact-screenshot-mac.png"
+      ],
+      "chips": [
+        {
+          "label": "🔒 Blur",
+          "anchor": "blurs"
+        },
+        {
+          "label": "✨ Auto",
+          "anchor": "automatically"
+        }
+      ]
+    },
+    {
+      "say": "It records video or GIFs, with a built-in editor.",
+      "images": [
+        "https://raw.githubusercontent.com/sw33tLie/macshot/main/assets/preview-studio.png"
+      ],
+      "chips": [
+        {
+          "label": "GIF",
+          "anchor": "gifs"
+        },
+        {
+          "label": "✂️ Editor",
+          "anchor": "editor"
+        }
+      ]
+    }
+  ],
+  "nolist": [
+    {
+      "say": "No subscription.",
+      "label": "Subscription"
+    },
+    {
+      "say": "No paywall.",
+      "label": "Paywall"
+    },
+    {
+      "say": "No license key.",
+      "label": "License key"
+    }
+  ],
+  "install": "brew install --cask macshot",
+  "install_url": "https://macshot.io",
+  "demo": {
+    "images": [
+      "https://raw.githubusercontent.com/sw33tLie/macshot/main/assets/preview.png",
+      "https://raw.githubusercontent.com/sw33tLie/macshot/main/website/assets/auto-redact-screenshot-mac.png"
+    ]
+  },
+  "caption": "CleanShot X charges $35 to capture and mark up your screen. macshot screenshots and records your Mac for free 📸\n\n✅ Annotate with arrows, text and numbers\n✅ Auto-blur emails, phone numbers and cards\n✅ Records video or GIFs with a built-in editor\n✅ No subscription, 100% free\n\n💻 Mac\nℹ️ Needs macOS 12.3 or later and Screen Recording permission. CleanShot X Basic lists at $35 one-time (it's on a 30% sale right now)\n\nComment \"SHOTS\" and I'll DM you the link 🔗\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #macos #macbook #screenshot #productivity #freeapps #techtips",
+  "dm_pitch": "macshot, the free open-source CleanShot X alternative 📸",
+  "thumb": {
+    "big": "FREE",
+    "line1": "CleanShot X",
+    "line2": "alternative"
+  },
+  "topic_arm": "utility",
+  "hook_style": "demo",
+  "window": "midday",
+  "publish": {
+    "date": "2026-12-02",
+    "time": "12:43"
+  }
+}

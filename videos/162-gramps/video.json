@@ -1,0 +1,112 @@
+{
+  "repo": "gramps-project/gramps",
+  "name": "Gramps",
+  "title": "Gramps: free Family Tree Maker alternative",
+  "keyword": "ROOTS",
+  "slot": 1,
+  "paid": {
+    "name": "Family Tree Maker",
+    "price": "$80",
+    "per": " one-time",
+    "anchor": "eighty",
+    "source": "https://www.mackiev.com/store_us.html?productTab=ftmbutton"
+  },
+  "icon": "https://raw.githubusercontent.com/gramps-project/gramps/maintenance/gramps61/images/hicolor/256x256/apps/org.gramps_project.Gramps.png",
+  "job": "Builds your family tree",
+  "platforms": [
+    "Windows",
+    "Mac",
+    "Linux"
+  ],
+  "install": "Download from GitHub Releases",
+  "install_url": "https://gramps-project.org/blog/download/",
+  "caption": "Family Tree Maker costs $80 to build your family tree on your own computer. Gramps does it for free 🌳\n\n✅ Build a family tree with photos, dates, places and sources\n✅ Pedigree and fan charts you can print\n✅ Shows where your relatives lived on a map\n✅ Imports and exports GEDCOM, the standard file from sites like Ancestry\n\n💻 Windows · Mac · Linux\nℹ️ Gramps takes an evening to learn, and it doesn't search historical records for you (that's what Ancestry's subscription is for). Family Tree Maker's $80 is the one-time price of the 2024 download\n\nComment \"ROOTS\" and I'll DM you the link 🔗\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #genealogy #familytree #ancestry #familyhistory #freeapps #techtips",
+  "dm_pitch": "Gramps, the free open-source family tree app 🌳",
+  "thumb": {
+    "big": "FREE",
+    "line1": "Family Tree Maker",
+    "line2": "alternative"
+  },
+  "topic_arm": "hobby",
+  "format": "story",
+  "demo": {
+    "images": [
+      "assets/pedigree.png",
+      "assets/fan.png"
+    ]
+  },
+  "beats": [
+    {
+      "say": "Why pay eighty dollars to map out your family tree?",
+      "scene": "slam",
+      "text": "$80 for a tree?",
+      "accent": "tree",
+      "tone": "neg",
+      "mood": "shock"
+    },
+    {
+      "say": "Wait, there's a free one?",
+      "scene": "character",
+      "text": "Wait, free?! 🌳",
+      "mood": "shock"
+    },
+    {
+      "say": "Family Tree Maker costs eighty bucks. Gramps costs nothing.",
+      "scene": "versus",
+      "mood": "point",
+      "select": "nothing"
+    },
+    {
+      "say": "Add your parents, grandparents and great grandparents, with photos and dates.",
+      "scene": "app",
+      "image": "assets/pedigree.png",
+      "text": "Your whole family",
+      "mood": "excited",
+      "accent": "photos",
+      "select": "grandparents"
+    },
+    {
+      "say": "And it gets better.",
+      "scene": "character",
+      "text": "It gets better 🔥",
+      "mood": "excited"
+    },
+    {
+      "say": "Fan charts that fit whole generations, plus a map of where everyone lived.",
+      "scene": "app",
+      "image": "assets/fan.png",
+      "text": "Generations at a glance",
+      "mood": "point",
+      "accent": "whole",
+      "select": "map"
+    },
+    {
+      "say": "Volunteers have kept it free for twenty five years.",
+      "scene": "counter",
+      "from": 0,
+      "to": 25,
+      "suffix": " years",
+      "label": "free and open source",
+      "mood": "excited",
+      "select": "free"
+    },
+    {
+      "say": "It's Family Tree Maker, minus the price tag.",
+      "scene": "slam",
+      "text": "Price: $0",
+      "mood": "smug",
+      "select": "price"
+    },
+    {
+      "say": "Comment Roots, and I'll send you the link.",
+      "scene": "cta",
+      "mood": "point"
+    }
+  ],
+  "hook_style": "story",
+  "window": "evening",
+  "publish": {
+    "date": "2026-12-02",
+    "time": "19:33"
+  }
+}

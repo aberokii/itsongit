@@ -1,0 +1,29 @@
+{
+  "title": "macshot: free CleanShot X alternative",
+  "video": "FINAL.mp4",
+  "thumbnail": "FINAL_thumbnail.png",
+  "repo_url": "https://github.com/sw33tLie/macshot",
+  "keyword": "SHOTS",
+  "caption": "CleanShot X charges $35 to capture and mark up your screen. macshot screenshots and records your Mac for free \ud83d\udcf8\n\n\u2705 Annotate with arrows, text and numbers\n\u2705 Auto-blur emails, phone numbers and cards\n\u2705 Records video or GIFs with a built-in editor\n\u2705 No subscription, 100% free\n\n\ud83d\udcbb Mac\n\u2139\ufe0f Needs macOS 12.3 or later and Screen Recording permission. CleanShot X Basic lists at $35 one-time (it's on a 30% sale right now)\n\nComment \"SHOTS\" and I'll DM you the link \ud83d\udd17\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #macos #macbook #screenshot #productivity #freeapps #techtips",
+  "dm_pitch": "macshot, the free open-source CleanShot X alternative \ud83d\udcf8",
+  "install": "brew install --cask macshot",
+  "dm_on_any_comment": true,
+  "follow_gate": true,
+  "slot": 0,
+  "price_source": "https://cleanshot.com/pricing",
+  "experiment": {
+    "format": "classic",
+    "hook": "demo",
+    "topic": "utility",
+    "window": "midday"
+  },
+  "idempotencyKey": "4767f074-5251-403e-856d-014eb49b2fa5",
+  "zernio": {
+    "postId": "6b0f6b92a1cd4e93c1123c2a",
+    "status": "scheduled",
+    "scheduledFor": "2026-12-02T11:43:00.000Z",
+    "url": null,
+    "automationId": "6b0f6b945632f0e93c020245",
+    "slot": 0
+  }
+}

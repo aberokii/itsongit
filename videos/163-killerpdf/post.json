@@ -1,0 +1,29 @@
+{
+  "title": "KillerPDF: free Adobe Acrobat alternative",
+  "video": "FINAL.mp4",
+  "thumbnail": "FINAL_thumbnail.png",
+  "repo_url": "https://github.com/SteveTheKiller/KillerPDF",
+  "keyword": "EDIT",
+  "caption": "Adobe Acrobat Standard charges $14.99/month to edit PDFs. KillerPDF does it for free \ud83d\udcc4\n\n\u2705 Edit a line or a whole paragraph, plus find and replace\n\u2705 Merge, split, reorder and compare PDFs side by side\n\u2705 OCR for scans, plus signing and redaction\n\u2705 Works locally: no account, no uploads, no subscription\n\n\ud83d\udcbb Windows\n\u2139\ufe0f Needs Windows 10 or later. Text editing works on supported layouts and fonts, and scanned pages need OCR first\n\nComment \"EDIT\" and I'll DM you the link \ud83d\udd17\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #pdf #adobeacrobat #windows #productivity #freeapps #techtips",
+  "dm_pitch": "KillerPDF, the free open-source Adobe Acrobat alternative \ud83d\udcc4",
+  "install": "Download from GitHub Releases",
+  "dm_on_any_comment": true,
+  "follow_gate": true,
+  "slot": 2,
+  "price_source": "https://www.adobe.com/acrobat/plans.html",
+  "experiment": {
+    "format": "classic",
+    "hook": "price",
+    "topic": "subscription",
+    "window": "night"
+  },
+  "idempotencyKey": "2c58c76a-3d65-4a3a-b331-3e89b95516df",
+  "zernio": {
+    "postId": "6b0f6b9c1dcb9e7afcd5baa9",
+    "status": "scheduled",
+    "scheduledFor": "2026-12-02T21:10:00.000Z",
+    "url": null,
+    "automationId": "6b0f6b9e5632f0e93c020246",
+    "slot": 2
+  }
+}

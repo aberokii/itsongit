@@ -61,9 +61,9 @@ The scout (`pipeline/scout.py`) skips these automatically via `data/posted.json`
 | 54 | [jitsi/jitsi-meet](https://github.com/jitsi/jitsi-meet) | 054-jitsi | CALL | scheduled | 2026-10-29T13:19 |  |
 | 55 | [thaw-app/Thaw](https://github.com/thaw-app/Thaw) | 055-thaw | ICONS | built, not scheduled |  |  |
 | 56 | [MrKai77/Loop](https://github.com/MrKai77/Loop) | 056-loop | SNAP | scheduled | 2026-10-29T18:24 |  |
-| 57 | [super-productivity/super-productivity](https://github.com/super-productivity/super-productivity) | 057-superproductivity | TASKS | published | 2026-10-29T21:40 | https://www.instagram.com/reel/DfF_oKRiS2F/ |
-| 58 | [localsend/localsend](https://github.com/localsend/localsend) | 058-localsend | SEND | published | 2026-10-30T12:06 | https://www.instagram.com/reel/DfHiqYmEXnQ/ |
-| 59 | [documenso/documenso](https://github.com/documenso/documenso) | 059-documenso | SIGN | published | 2026-10-30T13:45 | https://www.instagram.com/reel/DfHuB4qm_8j/ |
+| 57 | [super-productivity/super-productivity](https://github.com/super-productivity/super-productivity) | 057-superproductivity | TASKS | scheduled | 2026-10-29T21:39 |  |
+| 58 | [localsend/localsend](https://github.com/localsend/localsend) | 058-localsend | SEND | scheduled | 2026-10-30T12:04 |  |
+| 59 | [documenso/documenso](https://github.com/documenso/documenso) | 059-documenso | SIGN | scheduled | 2026-10-30T13:44 |  |
 | 60 | [lukevella/rallly](https://github.com/lukevella/rallly) | 060-rallly | MEET | built, not scheduled |  |  |
 | 61 | [zotero/zotero](https://github.com/zotero/zotero) | 061-zotero | CITE | published | 2026-10-30T19:38 | https://www.instagram.com/reel/DfIWZ85kef0/ |
 | 62 | [mixxxdj/mixxx](https://github.com/mixxxdj/mixxx) | 062-mixxx | MIX | published | 2026-10-30T21:49 | https://www.instagram.com/reel/DfIladCkfvD/ |
@@ -159,6 +159,9 @@ The scout (`pipeline/scout.py`) skips these automatically via `data/posted.json`
 | 152 | [ColinGPT9/clips-studio](https://github.com/ColinGPT9/clips-studio) | 155-clipskitty | CLIPS | published | 2026-11-30T11:30 | https://www.instagram.com/reel/DgXTM3HSUjQ/ |
 | 153 | [mir-ashiq/canvix](https://github.com/mir-ashiq/canvix) | 156-canvix | DESIGN | published | 2026-11-30T18:25 | https://www.instagram.com/reel/DgYCtkopQ7-/ |
 | 154 | [gelenmedya/rustyfiles](https://github.com/gelenmedya/rustyfiles) | 157-rustyfiles | FILES | published | 2026-11-30T20:25 | https://www.instagram.com/reel/DgYQc0EhxyM/ |
-| 155 | [EmmaTellblom/Mensinator](https://github.com/EmmaTellblom/Mensinator) | 158-mensinator | CYCLE | scheduled | 2026-12-01T11:24 |  |
-| 156 | [MMFoundation/WallpaperMachine](https://github.com/MMFoundation/WallpaperMachine) | 159-wallpapermachine | SETUP | scheduled | 2026-12-01T18:37 |  |
-| 157 | [franciscoBSalgueiro/en-croissant](https://github.com/franciscoBSalgueiro/en-croissant) | 160-encroissant | CHESS | scheduled | 2026-12-01T21:33 |  |
+| 155 | [EmmaTellblom/Mensinator](https://github.com/EmmaTellblom/Mensinator) | 158-mensinator | CYCLE | published | 2026-12-01T11:25 | https://www.instagram.com/reel/DgZ3b8hiaFt/ |
+| 156 | [MMFoundation/WallpaperMachine](https://github.com/MMFoundation/WallpaperMachine) | 159-wallpapermachine | SETUP | published | 2026-12-01T18:38 | https://www.instagram.com/reel/Dgao9sShQVt/ |
+| 157 | [franciscoBSalgueiro/en-croissant](https://github.com/franciscoBSalgueiro/en-croissant) | 160-encroissant | CHESS | published | 2026-12-01T21:34 | https://www.instagram.com/reel/Dga9IooCY_Y/ |
+| 158 | [sw33tLie/macshot](https://github.com/sw33tLie/macshot) | 161-macshot | SHOTS | scheduled | 2026-12-02T11:43 |  |
+| 159 | [gramps-project/gramps](https://github.com/gramps-project/gramps) | 162-gramps | ROOTS | scheduled | 2026-12-02T18:33 |  |
+| 160 | [SteveTheKiller/KillerPDF](https://github.com/SteveTheKiller/KillerPDF) | 163-killerpdf | EDIT | scheduled | 2026-12-02T21:10 |  |
