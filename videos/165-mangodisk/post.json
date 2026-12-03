@@ -1,0 +1,29 @@
+{
+  "title": "MangoDisk: free DaisyDisk alternative",
+  "video": "FINAL.mp4",
+  "thumbnail": "FINAL_thumbnail.png",
+  "repo_url": "https://github.com/harry0703/MangoDisk",
+  "keyword": "MANGO",
+  "caption": "DaisyDisk charges $9.99 just to show you what's eating your storage. MangoDisk does it for free, and cleans it up too \ud83e\udd6d\n\n\u2705 Treemap + sunburst map of every folder and file\n\u2705 Deep Cleanup finds caches, Xcode, Docker and AI model leftovers\n\u2705 Finds exact duplicate files and huge forgotten ones\n\u2705 Compare two scans to see where your space went\n\n\ud83d\udcbb Mac \u00b7 Windows \u00b7 Linux\n\u2139\ufe0f Everything is free except the optional cloud AI explanations, which are for supporters. Deleting is permanent, so check what you tick before you clean\n\nComment \"MANGO\" and I'll DM you the link \ud83d\udd17\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #macos #windows #storage #diskcleaner #freeapps #techtips",
+  "dm_pitch": "MangoDisk, the free open-source DaisyDisk alternative \ud83e\udd6d",
+  "install": "brew install --cask harry0703/tap/mangodisk",
+  "dm_on_any_comment": true,
+  "follow_gate": true,
+  "slot": 2,
+  "price_source": "https://daisydiskapp.com/",
+  "experiment": {
+    "format": "story",
+    "hook": "story",
+    "topic": "utility",
+    "window": "night"
+  },
+  "idempotencyKey": "1d68081b-6c7c-4c1d-81e8-2f8ed0a74858",
+  "zernio": {
+    "postId": "6b10bbd73cf2fd1c2df7936a",
+    "status": "scheduled",
+    "scheduledFor": "2026-12-03T21:26:00.000Z",
+    "url": null,
+    "automationId": "6b10bbd908d204ffcb869b1a",
+    "slot": 2
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "repo": "harry0703/MangoDisk",
+  "name": "MangoDisk",
+  "title": "MangoDisk: free DaisyDisk alternative",
+  "slot": 2,
+  "keyword": "MANGO",
+  "paid": {
+    "name": "DaisyDisk",
+    "price": "$9.99",
+    "per": "",
+    "anchor": "ten",
+    "source": "https://daisydiskapp.com/"
+  },
+  "icon": "https://raw.githubusercontent.com/harry0703/MangoDisk/main/src-tauri/icons/icon.png",
+  "job": "Shows what eats your storage",
+  "platforms": [
+    "Mac",
+    "Windows",
+    "Linux"
+  ],
+  "install": "brew install --cask harry0703/tap/mangodisk",
+  "install_url": "https://mangodisk.app/",
+  "caption": "DaisyDisk charges $9.99 just to show you what's eating your storage. MangoDisk does it for free, and cleans it up too 🥭\n\n✅ Treemap + sunburst map of every folder and file\n✅ Deep Cleanup finds caches, Xcode, Docker and AI model leftovers\n✅ Finds exact duplicate files and huge forgotten ones\n✅ Compare two scans to see where your space went\n\n💻 Mac · Windows · Linux\nℹ️ Everything is free except the optional cloud AI explanations, which are for supporters. Deleting is permanent, so check what you tick before you clean\n\nComment \"MANGO\" and I'll DM you the link 🔗\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #macos #windows #storage #diskcleaner #freeapps #techtips",
+  "dm_pitch": "MangoDisk, the free open-source DaisyDisk alternative 🥭",
+  "thumb": {
+    "big": "FREE",
+    "line1": "DaisyDisk",
+    "line2": "alternative"
+  },
+  "format": "story",
+  "topic_arm": "utility",
+  "demo": {
+    "images": [
+      "https://assets.mangodisk.app/images/screenshots/en/light-05-disk-space-analysis.jpg?ver=2.1.1",
+      "https://assets.mangodisk.app/images/screenshots/en/light-01-deep-cleanup.jpg?ver=2.1.1"
+    ]
+  },
+  "beats": [
+    {
+      "say": "Why is your storage always full? This free app shows you exactly what's eating it.",
+      "scene": "slam",
+      "text": "Disk full?",
+      "accent": "full",
+      "tone": "neg",
+      "mood": "shock"
+    },
+    {
+      "say": "Wait, what's eating it?",
+      "scene": "character",
+      "text": "What's eating it?! 😳",
+      "mood": "worried"
+    },
+    {
+      "say": "DaisyDisk charges ten bucks for this. MangoDisk costs nothing.",
+      "scene": "versus",
+      "mood": "point",
+      "select": "nothing"
+    },
+    {
+      "say": "It maps every folder, so the giant ones jump right out.",
+      "scene": "app",
+      "image": "https://assets.mangodisk.app/images/screenshots/en/light-05-disk-space-analysis.jpg?ver=2.1.1",
+      "text": "Every folder, mapped",
+      "mood": "excited",
+      "accent": "giant",
+      "select": "folder"
+    },
+    {
+      "say": "But here's the crazy part.",
+      "scene": "character",
+      "text": "Here's the crazy part 👀",
+      "mood": "excited"
+    },
+    {
+      "say": "It digs up old caches, app leftovers and duplicate files you forgot about.",
+      "scene": "app",
+      "image": "https://assets.mangodisk.app/images/screenshots/en/light-01-deep-cleanup.jpg?ver=2.1.1",
+      "text": "Junk, found",
+      "mood": "point",
+      "accent": "forgot",
+      "select": "duplicate"
+    },
+    {
+      "say": "And it runs on Mac, Windows and Linux.",
+      "scene": "list",
+      "text": "Runs everywhere",
+      "items": [
+        {
+          "label": "🍎 Mac",
+          "anchor": "mac"
+        },
+        {
+          "label": "🪟 Windows",
+          "anchor": "windows"
+        },
+        {
+          "label": "🐧 Linux",
+          "anchor": "linux"
+        }
+      ],
+      "mood": "excited"
+    },
+    {
+      "say": "It's DaisyDisk plus a cleaner, minus the price tag.",
+      "scene": "slam",
+      "text": "Stop paying",
+      "accent": "paying",
+      "mood": "smug",
+      "select": "cleaner"
+    },
+    {
+      "say": "Comment Mango, and I'll send you the link.",
+      "scene": "cta",
+      "mood": "point"
+    }
+  ],
+  "hook_style": "story",
+  "window": "night",
+  "publish": {
+    "date": "2026-12-03",
+    "time": "22:26"
+  }
+}

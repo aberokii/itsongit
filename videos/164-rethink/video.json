@@ -1,0 +1,107 @@
+{
+ "repo": "celzero/rethink-app",
+ "name": "Rethink",
+ "title": "Rethink: free AdGuard alternative",
+ "slot": 1,
+ "keyword": "BLOCK",
+ "topic_arm": "subscription",
+ "paid": {
+  "name": "AdGuard",
+  "price": "$29.88",
+  "per": "/year",
+  "anchor": "thirty",
+  "source": "https://adguard.com/en/license.html"
+ },
+ "icon": "https://github.com/celzero.png?size=512",
+ "hook": "AdGuard charges you thirty bucks a year to block ads in your apps. This app does it for free.",
+ "job": "Blocks trackers in every app",
+ "platforms": [
+  "Android"
+ ],
+ "demo": {
+  "images": [
+   "https://raw.githubusercontent.com/celzero/rethink-app/HEAD/fastlane/metadata/android/en-US/phoneScreenshots/4.png",
+   "https://raw.githubusercontent.com/celzero/rethink-app/HEAD/fastlane/metadata/android/en-US/phoneScreenshots/8.png"
+  ]
+ },
+ "features": [
+  {
+   "say": "Ads, trackers and malware domains get blocked before they load, in every app.",
+   "images": [
+    "https://raw.githubusercontent.com/celzero/rethink-app/HEAD/fastlane/metadata/android/en-US/phoneScreenshots/3.png"
+   ],
+   "chips": [
+    {
+     "label": "🚫 Ads",
+     "anchor": "ads"
+    },
+    {
+     "label": "👁 Trackers",
+     "anchor": "trackers"
+    },
+    {
+     "label": "☠️ Malware",
+     "anchor": "malware"
+    }
+   ]
+  },
+  {
+   "say": "A built-in firewall lets you cut any app off from WiFi or mobile data.",
+   "images": [
+    "https://raw.githubusercontent.com/celzero/rethink-app/HEAD/fastlane/metadata/android/en-US/phoneScreenshots/8.png"
+   ],
+   "chips": [
+    {
+     "label": "🔥 App firewall",
+     "anchor": "firewall"
+    },
+    {
+     "label": "📶 WiFi or mobile",
+     "anchor": "wifi"
+    }
+   ]
+  },
+  {
+   "say": "The stats page shows how many requests got blocked, app by app.",
+   "images": [
+    "https://raw.githubusercontent.com/celzero/rethink-app/HEAD/fastlane/metadata/android/en-US/phoneScreenshots/4.png"
+   ],
+   "chips": [
+    {
+     "label": "📊 Blocked count",
+     "anchor": "blocked"
+    }
+   ]
+  }
+ ],
+ "nolist": [
+  {
+   "say": "No subscription.",
+   "label": "Subscription"
+  },
+  {
+   "say": "No root.",
+   "label": "Root"
+  },
+  {
+   "say": "No ads.",
+   "label": "Ads"
+  }
+ ],
+ "install": "Download from Google Play or F-Droid",
+ "install_url": "https://rethinkdns.com/download",
+ "install_line": "It's on Google Play and F-Droid. Just grab the free download for Android.",
+ "caption": "AdGuard charges $29.88/year to block ads in your apps. Rethink does it for free 🛡️\n\n✅ Blocks ads, trackers and malware domains in every app\n✅ Per-app firewall for WiFi and mobile data\n✅ Stats show what got blocked, app by app\n✅ No subscription, no root needed, 100% free\n\n💻 Android\nℹ️ Heads up: Rethink runs through Android's VPN slot, so it can't run alongside another VPN app. The DNS blocking and firewall are free; the optional Rethink Proxy Network relay is a paid extra. AdGuard's $29.88 is its regular yearly Personal price\n\nComment \"BLOCK\" and I'll DM you the link 🔗\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #android #adblock #privacy #firewall #freeapps #techtips",
+ "dm_pitch": "Rethink, the free open-source AdGuard alternative for Android 🛡️",
+ "thumb": {
+  "big": "FREE",
+  "line1": "AdGuard",
+  "line2": "alternative"
+ },
+ "hook_style": "demo",
+ "window": "evening",
+ "publish": {
+  "date": "2026-12-03",
+  "time": "18:17"
+ }
+}

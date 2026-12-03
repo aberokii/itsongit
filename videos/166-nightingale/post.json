@@ -1,0 +1,29 @@
+{
+  "title": "Nightingale: free KaraFun alternative",
+  "video": "FINAL.mp4",
+  "thumbnail": "FINAL_thumbnail.png",
+  "repo_url": "https://github.com/rzru/nightingale",
+  "keyword": "SING",
+  "caption": "KaraFun charges $9.99/month to sing karaoke. Nightingale does it for free \ud83c\udfa4\n\n\u2705 Turns songs you already own into karaoke, vocals removed\n\u2705 Word-by-word synced lyrics, with key and tempo controls\n\u2705 Pitch scoring with star ratings and a scoreboard\n\u2705 Up to 4 singers, each on their own mic\n\n\ud83d\udcbb Mac \u00b7 Windows \u00b7 Linux\n\u2139\ufe0f Nightingale works from your own music files (no song catalogue like KaraFun), and the first launch downloads several GB of AI models\n\nComment \"SING\" and I'll DM you the link \ud83d\udd17\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #karaoke #singing #music #freeapps #techtips",
+  "dm_pitch": "Nightingale, the free open-source KaraFun alternative \ud83c\udfa4",
+  "install": "Download from GitHub Releases",
+  "dm_on_any_comment": true,
+  "follow_gate": true,
+  "slot": 0,
+  "price_source": "https://www.karafun.com/subscribe.html",
+  "experiment": {
+    "format": "story",
+    "hook": "story",
+    "topic": "hobby",
+    "window": "midday"
+  },
+  "idempotencyKey": "06f9b070-08ed-4def-be97-b2a80da61bb4",
+  "zernio": {
+    "postId": "6b10bbcef662903d74999bc5",
+    "status": "scheduled",
+    "scheduledFor": "2026-12-03T11:28:00.000Z",
+    "url": null,
+    "automationId": "6b10bbcf33c3cd13b89ebf00",
+    "slot": 0
+  }
+}

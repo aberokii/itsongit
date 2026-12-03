@@ -1,0 +1,124 @@
+{
+  "repo": "rzru/nightingale",
+  "name": "Nightingale",
+  "title": "Nightingale: free KaraFun alternative",
+  "slot": 0,
+  "keyword": "SING",
+  "paid": {
+    "name": "KaraFun Premium",
+    "price": "$9.99",
+    "per": "/month",
+    "anchor": "ten",
+    "source": "https://www.karafun.com/subscribe.html"
+  },
+  "icon": "https://raw.githubusercontent.com/rzru/nightingale/master/client/src-tauri/icons/icon.png",
+  "job": "Turns any song into karaoke",
+  "platforms": [
+    "Mac",
+    "Windows",
+    "Linux"
+  ],
+  "install": "Download from GitHub Releases",
+  "install_url": "https://nightingale.cafe/",
+  "caption": "KaraFun charges $9.99/month to sing karaoke. Nightingale does it for free 🎤\n\n✅ Turns songs you already own into karaoke, vocals removed\n✅ Word-by-word synced lyrics, with key and tempo controls\n✅ Pitch scoring with star ratings and a scoreboard\n✅ Up to 4 singers, each on their own mic\n\n💻 Mac · Windows · Linux\nℹ️ Nightingale works from your own music files (no song catalogue like KaraFun), and the first launch downloads several GB of AI models\n\nComment \"SING\" and I'll DM you the link 🔗\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #karaoke #singing #music #freeapps #techtips",
+  "dm_pitch": "Nightingale, the free open-source KaraFun alternative 🎤",
+  "thumb": {
+    "big": "FREE",
+    "line1": "KaraFun",
+    "line2": "alternative"
+  },
+  "format": "story",
+  "topic_arm": "hobby",
+  "demo": {
+    "images": [
+      "https://raw.githubusercontent.com/rzru/nightingale/master/site/src/content/docs/docs/images/playback.png",
+      "https://raw.githubusercontent.com/rzru/nightingale/master/site/src/content/docs/docs/images/stars.png"
+    ]
+  },
+  "beats": [
+    {
+      "say": "There's a free app that turns any song you own into karaoke, and nobody talks about it.",
+      "scene": "slam",
+      "text": "Any song. Karaoke.",
+      "accent": "free",
+      "tone": "neg",
+      "mood": "shock"
+    },
+    {
+      "say": "Wait, any song?",
+      "scene": "character",
+      "text": "Wait, ANY song?! 🎤",
+      "mood": "shock"
+    },
+    {
+      "say": "KaraFun charges ten bucks a month. Nightingale costs nothing.",
+      "scene": "versus",
+      "mood": "point",
+      "select": "nothing"
+    },
+    {
+      "say": "AI strips out the vocals and lines up the lyrics, word by word.",
+      "scene": "app",
+      "image": "assets/sing.png",
+      "text": "Vocals out, lyrics in",
+      "mood": "excited",
+      "accent": "vocals",
+      "select": "lyrics"
+    },
+    {
+      "say": "And it gets better.",
+      "scene": "character",
+      "text": "It gets better 🔥",
+      "mood": "excited"
+    },
+    {
+      "say": "Grab a mic, and it scores your pitch with stars and a scoreboard.",
+      "scene": "app",
+      "image": "assets/score.png",
+      "text": "Pitch scoring",
+      "mood": "point",
+      "accent": "stars",
+      "select": "pitch"
+    },
+    {
+      "say": "Up to four singers, each on their own mic, plus key and tempo controls.",
+      "scene": "list",
+      "text": "Karaoke night",
+      "items": [
+        {
+          "label": "🎤 4 singers",
+          "anchor": "four"
+        },
+        {
+          "label": "🎹 Key",
+          "anchor": "key"
+        },
+        {
+          "label": "⏩ Tempo",
+          "anchor": "tempo"
+        }
+      ],
+      "mood": "excited",
+      "select": "singers"
+    },
+    {
+      "say": "It's KaraFun, minus the subscription.",
+      "scene": "slam",
+      "text": "Sing for $0",
+      "accent": "$0",
+      "mood": "smug",
+      "select": "subscription"
+    },
+    {
+      "say": "Comment Sing, and I'll send you the link.",
+      "scene": "cta",
+      "mood": "point"
+    }
+  ],
+  "hook_style": "story",
+  "window": "midday",
+  "publish": {
+    "date": "2026-12-03",
+    "time": "12:28"
+  }
+}

@@ -65,9 +65,9 @@ The scout (`pipeline/scout.py`) skips these automatically via `data/posted.json`
 | 58 | [localsend/localsend](https://github.com/localsend/localsend) | 058-localsend | SEND | scheduled | 2026-10-30T12:04 |  |
 | 59 | [documenso/documenso](https://github.com/documenso/documenso) | 059-documenso | SIGN | scheduled | 2026-10-30T13:44 |  |
 | 60 | [lukevella/rallly](https://github.com/lukevella/rallly) | 060-rallly | MEET | built, not scheduled |  |  |
-| 61 | [zotero/zotero](https://github.com/zotero/zotero) | 061-zotero | CITE | published | 2026-10-30T19:38 | https://www.instagram.com/reel/DfIWZ85kef0/ |
-| 62 | [mixxxdj/mixxx](https://github.com/mixxxdj/mixxx) | 062-mixxx | MIX | published | 2026-10-30T21:49 | https://www.instagram.com/reel/DfIladCkfvD/ |
-| 63 | [Oleafly/Oleafly](https://github.com/Oleafly/Oleafly) | 063-oleafly | PAPER | published | 2026-10-31T11:17 | https://www.instagram.com/reel/DfKB8ealbU9/ |
+| 61 | [zotero/zotero](https://github.com/zotero/zotero) | 061-zotero | CITE | scheduled | 2026-10-30T19:37 |  |
+| 62 | [mixxxdj/mixxx](https://github.com/mixxxdj/mixxx) | 062-mixxx | MIX | scheduled | 2026-10-30T21:48 |  |
+| 63 | [Oleafly/Oleafly](https://github.com/Oleafly/Oleafly) | 063-oleafly | PAPER | scheduled | 2026-10-31T11:16 |  |
 | 64 | [al1abb/invoify](https://github.com/al1abb/invoify) | 064-invoify | INVOICE | published | 2026-10-31T12:29 | https://www.instagram.com/reel/DfKKIpmAi0c/ |
 | 65 | [objective-see/LuLu](https://github.com/objective-see/LuLu) | 066-lulu | FIREWALL | published | 2026-10-31T13:42 | https://www.instagram.com/reel/DfKSe4DD9nB/ |
 | 66 | [organicmaps/organicmaps](https://github.com/organicmaps/organicmaps) | 067-organicmaps | MAPS | published | 2026-10-31T17:52 | https://www.instagram.com/reel/DfKvFe8EZKH/ |
@@ -162,6 +162,9 @@ The scout (`pipeline/scout.py`) skips these automatically via `data/posted.json`
 | 155 | [EmmaTellblom/Mensinator](https://github.com/EmmaTellblom/Mensinator) | 158-mensinator | CYCLE | published | 2026-12-01T11:25 | https://www.instagram.com/reel/DgZ3b8hiaFt/ |
 | 156 | [MMFoundation/WallpaperMachine](https://github.com/MMFoundation/WallpaperMachine) | 159-wallpapermachine | SETUP | published | 2026-12-01T18:38 | https://www.instagram.com/reel/Dgao9sShQVt/ |
 | 157 | [franciscoBSalgueiro/en-croissant](https://github.com/franciscoBSalgueiro/en-croissant) | 160-encroissant | CHESS | published | 2026-12-01T21:34 | https://www.instagram.com/reel/Dga9IooCY_Y/ |
-| 158 | [sw33tLie/macshot](https://github.com/sw33tLie/macshot) | 161-macshot | SHOTS | scheduled | 2026-12-02T11:43 |  |
-| 159 | [gramps-project/gramps](https://github.com/gramps-project/gramps) | 162-gramps | ROOTS | scheduled | 2026-12-02T18:33 |  |
-| 160 | [SteveTheKiller/KillerPDF](https://github.com/SteveTheKiller/KillerPDF) | 163-killerpdf | EDIT | scheduled | 2026-12-02T21:10 |  |
+| 158 | [sw33tLie/macshot](https://github.com/sw33tLie/macshot) | 161-macshot | SHOTS | published | 2026-12-02T11:44 | https://www.instagram.com/reel/DgceZzruH5x/ |
+| 159 | [gramps-project/gramps](https://github.com/gramps-project/gramps) | 162-gramps | ROOTS | published | 2026-12-02T18:34 | https://www.instagram.com/reel/DgdNVcYNn6V/ |
+| 160 | [SteveTheKiller/KillerPDF](https://github.com/SteveTheKiller/KillerPDF) | 163-killerpdf | EDIT | published | 2026-12-02T21:11 | https://www.instagram.com/reel/DgdfTpPPkqT/ |
+| 161 | [celzero/rethink-app](https://github.com/celzero/rethink-app) | 164-rethink | BLOCK | scheduled | 2026-12-03T17:17 |  |
+| 162 | [harry0703/MangoDisk](https://github.com/harry0703/MangoDisk) | 165-mangodisk | MANGO | scheduled | 2026-12-03T21:26 |  |
+| 163 | [rzru/nightingale](https://github.com/rzru/nightingale) | 166-nightingale | SING | scheduled | 2026-12-03T11:28 |  |

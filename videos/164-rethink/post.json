@@ -1,0 +1,29 @@
+{
+  "title": "Rethink: free AdGuard alternative",
+  "video": "FINAL.mp4",
+  "thumbnail": "FINAL_thumbnail.png",
+  "repo_url": "https://github.com/celzero/rethink-app",
+  "keyword": "BLOCK",
+  "caption": "AdGuard charges $29.88/year to block ads in your apps. Rethink does it for free \ud83d\udee1\ufe0f\n\n\u2705 Blocks ads, trackers and malware domains in every app\n\u2705 Per-app firewall for WiFi and mobile data\n\u2705 Stats show what got blocked, app by app\n\u2705 No subscription, no root needed, 100% free\n\n\ud83d\udcbb Android\n\u2139\ufe0f Heads up: Rethink runs through Android's VPN slot, so it can't run alongside another VPN app. The DNS blocking and firewall are free; the optional Rethink Proxy Network relay is a paid extra. AdGuard's $29.88 is its regular yearly Personal price\n\nComment \"BLOCK\" and I'll DM you the link \ud83d\udd17\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #android #adblock #privacy #firewall #freeapps #techtips",
+  "dm_pitch": "Rethink, the free open-source AdGuard alternative for Android \ud83d\udee1\ufe0f",
+  "install": "Download from Google Play or F-Droid",
+  "dm_on_any_comment": true,
+  "follow_gate": true,
+  "slot": 1,
+  "price_source": "https://adguard.com/en/license.html",
+  "experiment": {
+    "format": "classic",
+    "hook": "demo",
+    "topic": "subscription",
+    "window": "evening"
+  },
+  "idempotencyKey": "885557bd-a1c3-4871-8156-085c126c9229",
+  "zernio": {
+    "postId": "6b10bbd273a23a1ed775dc15",
+    "status": "scheduled",
+    "scheduledFor": "2026-12-03T17:17:00.000Z",
+    "url": null,
+    "automationId": "6b10bbd408d204ffcb869b19",
+    "slot": 1
+  }
+}
