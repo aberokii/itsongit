@@ -1,0 +1,92 @@
+{
+ "repo": "jamiepine/voicebox",
+ "name": "Voicebox",
+ "title": "Voicebox: free ElevenLabs alternative",
+ "slot": 0,
+ "keyword": "CLONE",
+ "paid": {
+  "name": "ElevenLabs Starter",
+  "price": "$6",
+  "per": "/month",
+  "anchor": "six",
+  "source": "https://elevenlabs.io/pricing"
+ },
+ "icon": "assets/icon.png",
+ "hook": "ElevenLabs charges you six dollars a month to clone your voice. This app does it for free.",
+ "job": "Clones your voice, locally",
+ "platforms": [
+  "Mac",
+  "Windows",
+  "Linux"
+ ],
+ "features": [
+  {
+   "say": "Record a few seconds of your own voice, type some text, and it reads it back in that voice.",
+   "images": [
+    "assets/app-clean.png"
+   ],
+   "chips": [
+    {
+     "label": "🎙 Few seconds",
+     "anchor": "seconds"
+    },
+    {
+     "label": "⌨️ Your text",
+     "anchor": "text"
+    }
+   ]
+  },
+  {
+   "say": "It speaks twenty three languages, and you can even dictate into any app.",
+   "images": [
+    "assets/app-left.png"
+   ],
+   "chips": [
+    {
+     "label": "🌍 23 languages",
+     "anchor": "languages"
+    },
+    {
+     "label": "🗣 Dictation",
+     "anchor": "dictate"
+    }
+   ]
+  }
+ ],
+ "nolist": [
+  {
+   "say": "No subscription.",
+   "label": "Subscription"
+  },
+  {
+   "say": "No credits.",
+   "label": "Credits"
+  },
+  {
+   "say": "No uploads.",
+   "label": "Uploads"
+  }
+ ],
+ "install": "Download from GitHub Releases",
+ "install_url": "https://voicebox.sh",
+ "demo": {
+  "images": [
+   "assets/app-clean.png",
+   "assets/app-left.png"
+  ]
+ },
+ "caption": "ElevenLabs charges $6/month to clone your voice. Voicebox does it for free 🎙️\n\n✅ Clone your own voice from a few seconds of audio\n✅ Type text and hear it back in that voice, 23 languages\n✅ Dictate into any app with a hotkey\n✅ Runs on your own computer, no subscription, 100% free\n\n💻 Mac · Windows · Linux\nℹ️ Everything runs locally, so the first time you generate it downloads a voice model (about 3.5 GB for the default one) and needs 8GB of RAM. A GPU speeds it up, but it works without one. Only clone your own voice, or one you have permission to use. ElevenLabs Starter is $6/month with Instant Voice Cloning\n\nComment \"CLONE\" and I'll DM you the link 🔗\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #ai #voiceai #voicecloning #texttospeech #elevenlabs #freeapps",
+ "dm_pitch": "Voicebox, the free open-source ElevenLabs alternative 🎙️",
+ "thumb": {
+  "big": "FREE",
+  "line1": "ElevenLabs",
+  "line2": "alternative"
+ },
+ "topic_arm": "subscription",
+ "hook_style": "price",
+ "window": "midday",
+ "publish": {
+  "date": "2026-12-04",
+  "time": "12:18"
+ }
+}

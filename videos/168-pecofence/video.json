@@ -1,0 +1,121 @@
+{
+  "repo": "DayuanJiang/PecoFence",
+  "name": "PecoFence",
+  "title": "PecoFence: free Stardock Fences alternative",
+  "slot": 1,
+  "keyword": "DESKTOP",
+  "paid": {
+    "name": "Stardock Fences",
+    "price": "$30",
+    "per": " one-time",
+    "anchor": "thirty",
+    "source": "https://www.stardock.com/products/fences/"
+  },
+  "icon": "assets/icon.png",
+  "job": "Tidies your messy desktop",
+  "platforms": [
+    "Windows"
+  ],
+  "install": "winget install DayuanJiang.PecoFence",
+  "install_url": "https://pecofence.jiang.jp/",
+  "caption": "Stardock Fences charges $30 to tidy your desktop. PecoFence does it for free 🗂️\n\n✅ Groups your desktop icons into glass panels called fences\n✅ Sorting rules file new downloads into the right fence by themselves\n✅ Smart fences show a live search, like downloads from the last 7 days\n✅ Press one shortcut and type to find any file in your fences\n\n💻 Windows 10 · Windows 11\nℹ️ Windows only. The portable ZIP and installer are unsigned, so SmartScreen may ask you to click More info → Run anyway (the winget and Microsoft Store versions skip that). Fences is $29.99 for a permanent license (Stardock also sells it as a yearly subscription), with a 30-day trial\n\nComment \"DESKTOP\" and I'll DM you the link 🔗\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #windows11 #windows #desktop #productivity #freeapps #techtips",
+  "dm_pitch": "PecoFence, the free open-source Stardock Fences alternative 🗂️",
+  "thumb": {
+    "big": "FREE",
+    "line1": "Fences",
+    "line2": "alternative"
+  },
+  "format": "story",
+  "topic_arm": "utility",
+  "demo": {
+    "images": [
+      "https://raw.githubusercontent.com/DayuanJiang/PecoFence/main/docs/assets/hero-en.png",
+      "https://raw.githubusercontent.com/DayuanJiang/PecoFence/main/site/assets/smart.jpg"
+    ]
+  },
+  "beats": [
+    {
+      "say": "If your desktop looks like a junk drawer, stop scrolling.",
+      "scene": "slam",
+      "text": "Messy desktop?",
+      "accent": "junk",
+      "tone": "neg",
+      "mood": "shock"
+    },
+    {
+      "say": "Yeah, I see those icons.",
+      "scene": "character",
+      "text": "I see those icons 👀",
+      "mood": "smug"
+    },
+    {
+      "say": "Stardock Fences charges thirty bucks to fix it. PecoFence does it for free.",
+      "scene": "versus",
+      "mood": "point",
+      "select": "free"
+    },
+    {
+      "say": "It sorts your icons into neat glass boxes, right on your desktop.",
+      "scene": "app",
+      "image": "https://raw.githubusercontent.com/DayuanJiang/PecoFence/main/site/assets/groups.jpg",
+      "text": "Glass fences",
+      "mood": "excited",
+      "accent": "neat",
+      "select": "boxes"
+    },
+    {
+      "say": "But here's the crazy part.",
+      "scene": "character",
+      "text": "Here's the crazy part 🤯",
+      "mood": "excited"
+    },
+    {
+      "say": "New downloads file themselves into the right box, automatically.",
+      "scene": "app",
+      "image": "https://raw.githubusercontent.com/DayuanJiang/PecoFence/main/site/assets/smart.jpg",
+      "text": "Auto-sorted downloads",
+      "mood": "point",
+      "accent": "automatically",
+      "select": "downloads"
+    },
+    {
+      "say": "Tabs, a quick search shortcut, and it barely uses any memory.",
+      "scene": "list",
+      "text": "And it's tiny",
+      "items": [
+        {
+          "label": "🗂 Tabs",
+          "anchor": "tabs"
+        },
+        {
+          "label": "🔍 Quick search",
+          "anchor": "search"
+        },
+        {
+          "label": "⚡ 2–5 MB RAM",
+          "anchor": "memory"
+        }
+      ],
+      "mood": "excited"
+    },
+    {
+      "say": "It's Fences, minus the price tag.",
+      "scene": "slam",
+      "text": "Stop paying",
+      "accent": "paying",
+      "mood": "smug",
+      "select": "minus"
+    },
+    {
+      "say": "Comment Desktop, and I'll send you the link.",
+      "scene": "cta",
+      "mood": "point"
+    }
+  ],
+  "hook_style": "story",
+  "window": "evening",
+  "publish": {
+    "date": "2026-12-04",
+    "time": "19:25"
+  }
+}

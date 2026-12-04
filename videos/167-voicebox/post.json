@@ -1,0 +1,29 @@
+{
+  "title": "Voicebox: free ElevenLabs alternative",
+  "video": "FINAL.mp4",
+  "thumbnail": "FINAL_thumbnail.png",
+  "repo_url": "https://github.com/jamiepine/voicebox",
+  "keyword": "CLONE",
+  "caption": "ElevenLabs charges $6/month to clone your voice. Voicebox does it for free \ud83c\udf99\ufe0f\n\n\u2705 Clone your own voice from a few seconds of audio\n\u2705 Type text and hear it back in that voice, 23 languages\n\u2705 Dictate into any app with a hotkey\n\u2705 Runs on your own computer, no subscription, 100% free\n\n\ud83d\udcbb Mac \u00b7 Windows \u00b7 Linux\n\u2139\ufe0f Everything runs locally, so the first time you generate it downloads a voice model (about 3.5 GB for the default one) and needs 8GB of RAM. A GPU speeds it up, but it works without one. Only clone your own voice, or one you have permission to use. ElevenLabs Starter is $6/month with Instant Voice Cloning\n\nComment \"CLONE\" and I'll DM you the link \ud83d\udd17\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #ai #voiceai #voicecloning #texttospeech #elevenlabs #freeapps",
+  "dm_pitch": "Voicebox, the free open-source ElevenLabs alternative \ud83c\udf99\ufe0f",
+  "install": "Download from GitHub Releases",
+  "dm_on_any_comment": true,
+  "follow_gate": true,
+  "slot": 0,
+  "price_source": "https://elevenlabs.io/pricing",
+  "experiment": {
+    "format": "classic",
+    "hook": "price",
+    "topic": "subscription",
+    "window": "midday"
+  },
+  "idempotencyKey": "9aa29c4f-b404-4777-8e84-b473a3552fab",
+  "zernio": {
+    "postId": "6b12354c717491c91b023c03",
+    "status": "scheduled",
+    "scheduledFor": "2026-12-04T11:18:00.000Z",
+    "url": null,
+    "automationId": "6b12354ee47c825433abaa3b",
+    "slot": 0
+  }
+}

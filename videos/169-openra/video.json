@@ -1,0 +1,104 @@
+{
+  "repo": "OpenRA/OpenRA",
+  "name": "OpenRA",
+  "title": "OpenRA: free Command & Conquer alternative",
+  "slot": 2,
+  "keyword": "GAME",
+  "topic_arm": "hobby",
+  "paid": {
+    "name": "C&C Remastered",
+    "price": "$19.99",
+    "per": "",
+    "anchor": "twenty",
+    "source": "https://store.steampowered.com/app/1213210/"
+  },
+  "icon": "https://raw.githubusercontent.com/OpenRA/OpenRA/bleed/packaging/artwork/cnc_512x512.png",
+  "hook": "EA charges you twenty bucks to play Red Alert and Command and Conquer. This app does it for free.",
+  "job": "Plays classic Red Alert",
+  "platforms": [
+    "Windows",
+    "Mac",
+    "Linux"
+  ],
+  "demo": {
+    "images": [
+      "https://www.openra.net/images/appdata/ingame-cnc.png",
+      "https://www.openra.net/images/appdata/ingame-ra.png"
+    ]
+  },
+  "features": [
+    {
+      "intro": "Three classics, rebuilt for today.",
+      "say": "You get Red Alert, Tiberian Dawn and Dune 2000, all reimagined in one free download.",
+      "images": [
+        "https://www.openra.net/images/appdata/ingame-ra.png",
+        "https://www.openra.net/images/appdata/ingame-d2k.png"
+      ],
+      "swap_anchor": "dune",
+      "chips": [
+        {
+          "label": "Red Alert",
+          "anchor": "alert"
+        },
+        {
+          "label": "Tiberian Dawn",
+          "anchor": "tiberian"
+        },
+        {
+          "label": "Dune 2000",
+          "anchor": "dune"
+        }
+      ]
+    },
+    {
+      "say": "Play online against other people, or build your own maps and mods.",
+      "images": [
+        "https://www.openra.net/images/appdata/multiplayer.png"
+      ],
+      "chips": [
+        {
+          "label": "🌐 Online play",
+          "anchor": "online"
+        },
+        {
+          "label": "🗺 Your own maps",
+          "anchor": "maps"
+        },
+        {
+          "label": "🔧 Mods",
+          "anchor": "mods"
+        }
+      ]
+    }
+  ],
+  "nolist": [
+    {
+      "say": "No subscription.",
+      "label": "Subscription"
+    },
+    {
+      "say": "No price tag.",
+      "label": "Price tag"
+    },
+    {
+      "say": "No disc.",
+      "label": "Disc"
+    }
+  ],
+  "install": "Download from GitHub Releases",
+  "install_url": "https://www.openra.net",
+  "caption": "EA charges $19.99 for Command & Conquer Remastered. OpenRA lets you play classic Red Alert and Command & Conquer for free 🎮\n\n✅ Red Alert, Tiberian Dawn and Dune 2000, reimagined\n✅ Online multiplayer with a built-in server browser\n✅ Make your own maps, scripted missions and mods\n✅ Free download, no subscription\n\n💻 Windows · Mac · Linux\nℹ️ On first launch OpenRA offers to download the original game files it needs (EA released Red Alert and Tiberian Dawn as freeware), so you don't have to buy anything. Music and videos are optional extras you can import from a disc or the Remastered Collection if you own it. It's a fan-made project, not endorsed by EA\n\nComment \"GAME\" and I'll DM you the link 🔗\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #gaming #redalert #commandandconquer #rts #retrogaming #freeapps",
+  "dm_pitch": "OpenRA, the free open-source Red Alert and Command & Conquer remake 🎮",
+  "thumb": {
+    "big": "FREE",
+    "line1": "C&C Remastered",
+    "line2": "alternative"
+  },
+  "name_line": "It's called Open RA.",
+  "hook_style": "demo",
+  "window": "night",
+  "publish": {
+    "date": "2026-12-04",
+    "time": "21:21"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "title": "PecoFence: free Stardock Fences alternative",
+  "video": "FINAL.mp4",
+  "thumbnail": "FINAL_thumbnail.png",
+  "repo_url": "https://github.com/DayuanJiang/PecoFence",
+  "keyword": "DESKTOP",
+  "caption": "Stardock Fences charges $30 to tidy your desktop. PecoFence does it for free \ud83d\uddc2\ufe0f\n\n\u2705 Groups your desktop icons into glass panels called fences\n\u2705 Sorting rules file new downloads into the right fence by themselves\n\u2705 Smart fences show a live search, like downloads from the last 7 days\n\u2705 Press one shortcut and type to find any file in your fences\n\n\ud83d\udcbb Windows 10 \u00b7 Windows 11\n\u2139\ufe0f Windows only. The portable ZIP and installer are unsigned, so SmartScreen may ask you to click More info \u2192 Run anyway (the winget and Microsoft Store versions skip that). Fences is $29.99 for a permanent license (Stardock also sells it as a yearly subscription), with a 30-day trial\n\nComment \"DESKTOP\" and I'll DM you the link \ud83d\udd17\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #windows11 #windows #desktop #productivity #freeapps #techtips",
+  "dm_pitch": "PecoFence, the free open-source Stardock Fences alternative \ud83d\uddc2\ufe0f",
+  "install": "winget install DayuanJiang.PecoFence",
+  "dm_on_any_comment": true,
+  "follow_gate": true,
+  "slot": 1,
+  "price_source": "https://www.stardock.com/products/fences/",
+  "experiment": {
+    "format": "story",
+    "hook": "story",
+    "topic": "utility",
+    "window": null
+  },
+  "idempotencyKey": "87e84413-4342-4929-a543-404d19abc4bd",
+  "zernio": {
+    "postId": "6b123551717491c91b023c16",
+    "status": "scheduled",
+    "scheduledFor": "2026-12-04T18:25:00.000Z",
+    "url": null,
+    "automationId": "6b123553baca711345180a19",
+    "slot": 1
+  }
+}
