@@ -1,0 +1,120 @@
+{
+  "repo": "aj3423/SpamBlocker",
+  "name": "SpamBlocker",
+  "title": "SpamBlocker: free Truecaller Premium alternative",
+  "slot": 0,
+  "keyword": "SPAM",
+  "paid": {
+    "name": "Truecaller Premium",
+    "price": "$75",
+    "per": "/year",
+    "anchor": "seventy",
+    "source": "https://www.truecaller.com/premium"
+  },
+  "icon": "assets/icon.png",
+  "job": "Blocks spam calls and texts",
+  "platforms": [
+    "Android"
+  ],
+  "install": "Download from GitHub Releases",
+  "install_url": "https://github.com/aj3423/SpamBlocker/releases/latest",
+  "caption": "Truecaller Premium charges $75/year to block spam calls. SpamBlocker does it for free 📵\n\n✅ Checks every call against your contacts, spam databases and a live online lookup\n✅ Blocks spam texts too\n✅ Write your own regex rules, plus STIR/SHAKEN, repeated-call and off-time filters\n✅ No subscription, no data collection for offline features, 100% free\n\n💻 Android 10+\nℹ️ Android only. It handles SMS by taking over notifications, so turn off notifications in your texting app to avoid duplicates. Its optional online lookup and reporting do send your IP and the number to the lookup server. Install from GitHub, F-Droid or the Google Play listing published under \"atvari\" (there are unofficial forks on Play). Truecaller Premium is $74.99/year and adds ad-free use and extra spam protection\n\nComment \"SPAM\" and I'll DM you the link 🔗\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #android #spamblocker #spamcalls #privacy #freeapps #techtips",
+  "dm_pitch": "SpamBlocker, the free open-source Truecaller Premium alternative 📵",
+  "thumb": {
+    "big": "FREE",
+    "line1": "Truecaller",
+    "line2": "alternative"
+  },
+  "format": "story",
+  "topic_arm": "utility",
+  "demo": {
+    "images": [
+      "assets/history.png",
+      "assets/notification.png"
+    ]
+  },
+  "beats": [
+    {
+      "say": "Stop paying Truecaller to block spam calls. Seriously.",
+      "scene": "slam",
+      "text": "Stop paying $75",
+      "accent": "Seriously",
+      "tone": "neg",
+      "mood": "shock"
+    },
+    {
+      "say": "Spam calls are the worst.",
+      "scene": "character",
+      "text": "Not another spam call 😩",
+      "mood": "worried"
+    },
+    {
+      "say": "Truecaller Premium is seventy five bucks a year. SpamBlocker costs nothing.",
+      "scene": "versus",
+      "mood": "point",
+      "select": "nothing"
+    },
+    {
+      "say": "It checks every call against spam databases and a live lookup, then blocks the junk.",
+      "scene": "app",
+      "image": "assets/history.png",
+      "text": "Spam blocked",
+      "mood": "excited",
+      "accent": "blocks",
+      "select": "lookup"
+    },
+    {
+      "say": "And it gets better.",
+      "scene": "character",
+      "text": "It gets better 😏",
+      "mood": "smug"
+    },
+    {
+      "say": "Spam texts get muted too, but your verification codes still come through.",
+      "scene": "app",
+      "image": "assets/notification.png",
+      "text": "Codes still arrive",
+      "mood": "point",
+      "accent": "muted",
+      "select": "codes"
+    },
+    {
+      "say": "Allow your contacts, block known scammers, or write your own rules.",
+      "scene": "list",
+      "text": "You make the rules",
+      "items": [
+        {
+          "label": "👤 Contacts",
+          "anchor": "contacts"
+        },
+        {
+          "label": "🚫 Scammers",
+          "anchor": "scammers"
+        },
+        {
+          "label": "✍️ Your rules",
+          "anchor": "rules"
+        }
+      ],
+      "mood": "excited"
+    },
+    {
+      "say": "It's Truecaller Premium, minus the subscription.",
+      "scene": "slam",
+      "text": "Free. Forever.",
+      "accent": "minus",
+      "mood": "smug"
+    },
+    {
+      "say": "Comment Spam, and I'll send you the link.",
+      "scene": "cta",
+      "mood": "point"
+    }
+  ],
+  "hook_style": "story",
+  "window": "midday",
+  "publish": {
+    "date": "2026-12-05",
+    "time": "12:29"
+  }
+}

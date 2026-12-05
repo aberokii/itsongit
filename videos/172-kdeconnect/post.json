@@ -1,0 +1,29 @@
+{
+  "title": "KDE Connect: free Pushbullet Pro alternative",
+  "video": "FINAL.mp4",
+  "thumbnail": "FINAL_thumbnail.png",
+  "repo_url": "https://github.com/KDE/kdeconnect-kde",
+  "keyword": "CONNECT",
+  "caption": "Pushbullet Pro charges $40/year to link your phone to your PC. KDE Connect does it for free \ud83d\udcf2\n\n\u2705 Phone notifications show up on your computer, and you can reply to texts\n\u2705 Send files and share your clipboard both ways\n\u2705 Pause music or use your phone as a mouse and slideshow remote\n\u2705 Ring your lost phone and check its battery from your desktop\n\n\ud83d\udcbb Android \u00b7 iPhone \u00b7 Windows \u00b7 Mac \u00b7 Linux\n\u2139\ufe0f Both devices need to be on the same Wi-Fi network. The iPhone app has fewer features than Android, and the Mac build is newer than the others. Pushbullet Pro is $39.99/year ($4.99/month)\n\nComment \"CONNECT\" and I'll DM you the link \ud83d\udd17\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #android #windows #linux #productivity #freeapps #techtips",
+  "dm_pitch": "KDE Connect, the free open-source Pushbullet Pro alternative \ud83d\udcf2",
+  "install": "winget install KDE.KDEConnect",
+  "dm_on_any_comment": true,
+  "follow_gate": true,
+  "slot": 2,
+  "price_source": "https://www.pushbullet.com/pro",
+  "experiment": {
+    "format": "story",
+    "hook": "story",
+    "topic": "subscription",
+    "window": "night"
+  },
+  "idempotencyKey": "51b2e9f0-ec7f-4f43-abca-1ae63bef349d",
+  "zernio": {
+    "postId": "6b13d5305ccbefa25ae656fc",
+    "status": "scheduled",
+    "scheduledFor": "2026-12-05T20:39:00.000Z",
+    "url": null,
+    "automationId": "6b13d532951c16c7a9b47b43",
+    "slot": 2
+  }
+}

@@ -71,9 +71,9 @@ The scout (`pipeline/scout.py`) skips these automatically via `data/posted.json`
 | 64 | [al1abb/invoify](https://github.com/al1abb/invoify) | 064-invoify | INVOICE | scheduled | 2026-10-31T12:28 |  |
 | 65 | [objective-see/LuLu](https://github.com/objective-see/LuLu) | 066-lulu | FIREWALL | scheduled | 2026-10-31T13:41 |  |
 | 66 | [organicmaps/organicmaps](https://github.com/organicmaps/organicmaps) | 067-organicmaps | MAPS | scheduled | 2026-10-31T17:50 |  |
-| 67 | [meditohq/medito-app](https://github.com/meditohq/medito-app) | 068-medito | RELAX | published | 2026-10-31T21:48 | https://www.instagram.com/reel/DfLKFrklNK7/ |
-| 68 | [gorhill/uBlock](https://github.com/gorhill/uBlock) | 069-ublock | BLOCK | published | 2026-11-01T17:04 | https://www.instagram.com/reel/DfNOX-AjELX/ |
-| 69 | [lichess-org/lila](https://github.com/lichess-org/lila) | 070-lichess | CHESS | published | 2026-11-01T20:54 | https://www.instagram.com/reel/DfNovRWj8nh/ |
+| 67 | [meditohq/medito-app](https://github.com/meditohq/medito-app) | 068-medito | RELAX | scheduled | 2026-10-31T21:47 |  |
+| 68 | [gorhill/uBlock](https://github.com/gorhill/uBlock) | 069-ublock | BLOCK | scheduled | 2026-11-01T17:02 |  |
+| 69 | [lichess-org/lila](https://github.com/lichess-org/lila) | 070-lichess | CHESS | scheduled | 2026-11-01T20:53 |  |
 | 70 | [simonoppowa/OpenNutriTracker](https://github.com/simonoppowa/OpenNutriTracker) | 071-opennutritracker | FOOD | published | 2026-11-01T22:09 | https://www.instagram.com/reel/DfNxTDnldeb/ |
 | 71 | [ossappscollective/OSS-DocumentScanner](https://github.com/ossappscollective/OSS-DocumentScanner) | 072-docscanner | SCANNER | published | 2026-11-02T21:43 | https://www.instagram.com/reel/DfQTH4WE5Vf/ |
 | 72 | [Anjok07/ultimatevocalremovergui](https://github.com/Anjok07/ultimatevocalremovergui) | 073-uvr | KARAOKE | published | 2026-11-02T17:51 | https://www.instagram.com/reel/DfP4joEjhsk/ |
@@ -168,6 +168,9 @@ The scout (`pipeline/scout.py`) skips these automatically via `data/posted.json`
 | 161 | [celzero/rethink-app](https://github.com/celzero/rethink-app) | 164-rethink | BLOCK | published | 2026-12-03T17:18 | https://www.instagram.com/reel/DgfpbpDh1UK/ |
 | 162 | [harry0703/MangoDisk](https://github.com/harry0703/MangoDisk) | 165-mangodisk | MANGO | published | 2026-12-03T21:27 | https://www.instagram.com/reel/DggF7PqTQnt/ |
 | 163 | [rzru/nightingale](https://github.com/rzru/nightingale) | 166-nightingale | SING | published | 2026-12-03T11:29 | https://www.instagram.com/reel/DgfBem_MxlF/ |
-| 164 | [jamiepine/voicebox](https://github.com/jamiepine/voicebox) | 167-voicebox | CLONE | scheduled | 2026-12-04T11:18 |  |
-| 165 | [DayuanJiang/PecoFence](https://github.com/DayuanJiang/PecoFence) | 168-pecofence | DESKTOP | scheduled | 2026-12-04T18:25 |  |
-| 166 | [OpenRA/OpenRA](https://github.com/OpenRA/OpenRA) | 169-openra | GAME | scheduled | 2026-12-04T20:21 |  |
+| 164 | [jamiepine/voicebox](https://github.com/jamiepine/voicebox) | 167-voicebox | CLONE | published | 2026-12-04T11:20 | https://www.instagram.com/reel/DghlPkfTiHq/ |
+| 165 | [DayuanJiang/PecoFence](https://github.com/DayuanJiang/PecoFence) | 168-pecofence | DESKTOP | published | 2026-12-04T18:26 | https://www.instagram.com/reel/DgiWAD8sxAa/ |
+| 166 | [OpenRA/OpenRA](https://github.com/OpenRA/OpenRA) | 169-openra | GAME | published | 2026-12-04T20:22 | https://www.instagram.com/reel/DgijRocNt9V/ |
+| 167 | [aj3423/SpamBlocker](https://github.com/aj3423/SpamBlocker) | 170-spamblocker | SPAM | scheduled | 2026-12-05T11:29 |  |
+| 168 | [pencil2d/pencil](https://github.com/pencil2d/pencil) | 171-pencil2d | ANIMATE | scheduled | 2026-12-05T17:41 |  |
+| 169 | [KDE/kdeconnect-kde](https://github.com/KDE/kdeconnect-kde) | 172-kdeconnect | CONNECT | scheduled | 2026-12-05T20:39 |  |

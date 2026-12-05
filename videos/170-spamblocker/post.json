@@ -1,0 +1,29 @@
+{
+  "title": "SpamBlocker: free Truecaller Premium alternative",
+  "video": "FINAL.mp4",
+  "thumbnail": "FINAL_thumbnail.png",
+  "repo_url": "https://github.com/aj3423/SpamBlocker",
+  "keyword": "SPAM",
+  "caption": "Truecaller Premium charges $75/year to block spam calls. SpamBlocker does it for free \ud83d\udcf5\n\n\u2705 Checks every call against your contacts, spam databases and a live online lookup\n\u2705 Blocks spam texts too\n\u2705 Write your own regex rules, plus STIR/SHAKEN, repeated-call and off-time filters\n\u2705 No subscription, no data collection for offline features, 100% free\n\n\ud83d\udcbb Android 10+\n\u2139\ufe0f Android only. It handles SMS by taking over notifications, so turn off notifications in your texting app to avoid duplicates. Its optional online lookup and reporting do send your IP and the number to the lookup server. Install from GitHub, F-Droid or the Google Play listing published under \"atvari\" (there are unofficial forks on Play). Truecaller Premium is $74.99/year and adds ad-free use and extra spam protection\n\nComment \"SPAM\" and I'll DM you the link \ud83d\udd17\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #android #spamblocker #spamcalls #privacy #freeapps #techtips",
+  "dm_pitch": "SpamBlocker, the free open-source Truecaller Premium alternative \ud83d\udcf5",
+  "install": "Download from GitHub Releases",
+  "dm_on_any_comment": true,
+  "follow_gate": true,
+  "slot": 0,
+  "price_source": "https://www.truecaller.com/premium",
+  "experiment": {
+    "format": "story",
+    "hook": "story",
+    "topic": "utility",
+    "window": "midday"
+  },
+  "idempotencyKey": "ecc4c90b-fcd2-47d6-9f50-f158f577e716",
+  "zernio": {
+    "postId": "6b13d2c342cd6dff12679eff",
+    "status": "scheduled",
+    "scheduledFor": "2026-12-05T11:29:00.000Z",
+    "url": null,
+    "automationId": "6b13d2c50e1418e6a588c702",
+    "slot": 0
+  }
+}

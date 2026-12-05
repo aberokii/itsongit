@@ -164,5 +164,8 @@
  "rzru/nightingale",
  "jamiepine/voicebox",
  "DayuanJiang/PecoFence",
- "OpenRA/OpenRA"
+ "OpenRA/OpenRA",
+ "aj3423/SpamBlocker",
+ "pencil2d/pencil",
+ "KDE/kdeconnect-kde"
 ]

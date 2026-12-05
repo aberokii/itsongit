@@ -1,0 +1,29 @@
+{
+  "title": "Pencil2D: free Adobe Animate alternative",
+  "video": "FINAL.mp4",
+  "thumbnail": "FINAL_thumbnail.png",
+  "repo_url": "https://github.com/pencil2d/pencil",
+  "keyword": "ANIMATE",
+  "caption": "Adobe Animate charges $22.99/month. Pencil2D lets you draw your own cartoons for free \u270f\ufe0f\n\n\u2705 Hand-drawn animation with bitmap and vector brushes\n\u2705 Onion skin: see your last and next drawing while you draw\n\u2705 Layers, a camera layer and sound import\n\u2705 Export as video or GIF, no subscription, 100% free\n\n\ud83d\udcbb Windows \u00b7 Mac \u00b7 Linux\n\u2139\ufe0f Pencil2D is a volunteer-run project: it's simpler than Animate (hand-drawn frame-by-frame, no code or interactive features), and the last release was v0.7.2 in March 2026. On Mac, the first launch may need \"Open anyway\" in System Settings. Adobe Animate is $22.99/month on an annual plan billed monthly\n\nComment \"ANIMATE\" and I'll DM you the link \ud83d\udd17\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #animation #2danimation #cartoon #drawing #freeapps #techtips",
+  "dm_pitch": "Pencil2D, the free open-source hand-drawn animation app \u270f\ufe0f",
+  "install": "brew install --cask pencil2d",
+  "dm_on_any_comment": true,
+  "follow_gate": true,
+  "slot": 1,
+  "price_source": "https://www.adobe.com/creativecloud/plans.html",
+  "experiment": {
+    "format": "classic",
+    "hook": "price",
+    "topic": "hobby",
+    "window": "evening"
+  },
+  "idempotencyKey": "90e23e1d-34f1-4bd2-829a-9405c9967e40",
+  "zernio": {
+    "postId": "6b13d3f415aa3dc7779d37b6",
+    "status": "scheduled",
+    "scheduledFor": "2026-12-05T17:41:00.000Z",
+    "url": null,
+    "automationId": "6b13d3f664d2c8c655bc3ce6",
+    "slot": 1
+  }
+}

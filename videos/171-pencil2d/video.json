@@ -1,0 +1,111 @@
+{
+  "repo": "pencil2d/pencil",
+  "name": "Pencil2D",
+  "title": "Pencil2D: free Adobe Animate alternative",
+  "slot": 1,
+  "keyword": "ANIMATE",
+  "topic_arm": "hobby",
+  "paid": {
+    "name": "Adobe Animate",
+    "price": "$22.99",
+    "per": "/month",
+    "anchor": "twenty",
+    "source": "https://www.adobe.com/creativecloud/plans.html"
+  },
+  "icon": "https://raw.githubusercontent.com/pencil2d/pencil/master/app/data/icons/icon.png",
+  "hook": "Adobe Animate charges you twenty three dollars a month to make cartoons. This app does it for free.",
+  "job": "Draws your own cartoons",
+  "platforms": [
+    "Windows",
+    "Mac",
+    "Linux"
+  ],
+  "demo": {
+    "images": [
+      "https://www.pencil2d.org/images/pencil2d-linux.png",
+      "https://www.pencil2d.org/images/pencil2d-linux-dark.png"
+    ]
+  },
+  "features": [
+    {
+      "intro": "Draw it frame by frame.",
+      "say": "Use bitmap or vector brushes, with as many layers as you like.",
+      "images": [
+        "https://www.pencil2d.org/images/pencil2d-linux.png",
+        "https://www.pencil2d.org/images/pencil2d-linux-dark.png"
+      ],
+      "swap_anchor": "vector",
+      "chips": [
+        {
+          "label": "🖌 Bitmap",
+          "anchor": "bitmap"
+        },
+        {
+          "label": "Vector",
+          "anchor": "vector"
+        },
+        {
+          "label": "Layers",
+          "anchor": "layers"
+        }
+      ]
+    },
+    {
+      "say": "Onion skin shows your last drawing in red, your next in blue.",
+      "images": [
+        "https://www.pencil2d.org/doc/images/onionskin_animation.png"
+      ],
+      "chips": [
+        {
+          "label": "🧅 Onion skin",
+          "anchor": "onion"
+        }
+      ]
+    },
+    {
+      "say": "Add sound, then export a video or GIF.",
+      "images": [
+        "https://www.pencil2d.org/images/pencil2d-linux-dark.png"
+      ],
+      "chips": [
+        {
+          "label": "🔊 Sound",
+          "anchor": "sound"
+        },
+        {
+          "label": "🎞 GIF",
+          "anchor": "gif"
+        }
+      ]
+    }
+  ],
+  "nolist": [
+    {
+      "say": "No subscription.",
+      "label": "Subscription"
+    },
+    {
+      "say": "No trial.",
+      "label": "Trial"
+    },
+    {
+      "say": "No sign-up.",
+      "label": "Sign-up"
+    }
+  ],
+  "install": "brew install --cask pencil2d",
+  "install_url": "https://www.pencil2d.org/",
+  "caption": "Adobe Animate charges $22.99/month. Pencil2D lets you draw your own cartoons for free ✏️\n\n✅ Hand-drawn animation with bitmap and vector brushes\n✅ Onion skin: see your last and next drawing while you draw\n✅ Layers, a camera layer and sound import\n✅ Export as video or GIF, no subscription, 100% free\n\n💻 Windows · Mac · Linux\nℹ️ Pencil2D is a volunteer-run project: it's simpler than Animate (hand-drawn frame-by-frame, no code or interactive features), and the last release was v0.7.2 in March 2026. On Mac, the first launch may need \"Open anyway\" in System Settings. Adobe Animate is $22.99/month on an annual plan billed monthly\n\nComment \"ANIMATE\" and I'll DM you the link 🔗\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #animation #2danimation #cartoon #drawing #freeapps #techtips",
+  "dm_pitch": "Pencil2D, the free open-source hand-drawn animation app ✏️",
+  "thumb": {
+    "big": "FREE",
+    "line1": "Adobe Animate",
+    "line2": "alternative"
+  },
+  "hook_style": "price",
+  "window": "evening",
+  "publish": {
+    "date": "2026-12-05",
+    "time": "18:41"
+  }
+}
