@@ -1,0 +1,110 @@
+{
+ "repo": "breezy-weather/breezy-weather",
+ "name": "Breezy Weather",
+ "title": "Breezy Weather: free ad-free Weather Channel alternative",
+ "slot": 2,
+ "keyword": "WEATHER",
+ "topic_arm": "utility",
+ "paid": {
+  "name": "Weather Channel",
+  "price": "$9.99",
+  "per": "/year",
+  "anchor": "ten",
+  "source": "https://apps.apple.com/us/app/the-weather-channel-radar/id295646461"
+ },
+ "icon": "assets/icon.png",
+ "hook": "The Weather Channel charges you ten bucks a year to check the weather without ads. This app does it for free.",
+ "job": "Shows the weather, no ads",
+ "platforms": [
+  "Android"
+ ],
+ "features": [
+  {
+   "say": "It pulls the forecast from more than fifty sources, like NWS and Open-Meteo.",
+   "images": [
+    "assets/sources.png"
+   ],
+   "chips": [
+    {
+     "label": "50+ sources",
+     "anchor": "fifty"
+    },
+    {
+     "label": "NWS",
+     "anchor": "NWS"
+    }
+   ]
+  },
+  {
+   "say": "Hourly and sixteen day forecasts, plus severe weather alerts.",
+   "images": [
+    "assets/forecast.png"
+   ],
+   "chips": [
+    {
+     "label": "16 days",
+     "anchor": "sixteen"
+    },
+    {
+     "label": "⚠ Alerts",
+     "anchor": "alerts"
+    }
+   ]
+  },
+  {
+   "say": "It even shows air quality and pollen, with widgets for your home screen.",
+   "images": [
+    "assets/details.png"
+   ],
+   "chips": [
+    {
+     "label": "Air quality",
+     "anchor": "air"
+    },
+    {
+     "label": "Pollen",
+     "anchor": "pollen"
+    },
+    {
+     "label": "Widgets",
+     "anchor": "widgets"
+    }
+   ]
+  }
+ ],
+ "demo": {
+  "images": [
+   "assets/forecast.png",
+   "assets/details.png"
+  ]
+ },
+ "nolist": [
+  {
+   "say": "No subscription.",
+   "label": "Subscription"
+  },
+  {
+   "say": "No trackers.",
+   "label": "Trackers"
+  },
+  {
+   "say": "No personal data collected.",
+   "label": "Data collection"
+  }
+ ],
+ "install": "Download from GitHub Releases",
+ "install_url": "https://github.com/breezy-weather/breezy-weather/releases/latest",
+ "caption": "The Weather Channel charges $9.99/year to check the weather without ads. Breezy Weather does it for free ☀️\n\n✅ Forecasts from more than 50 weather sources\n✅ Hourly and 16-day forecasts, severe weather alerts, rain in the next hour\n✅ Air quality, pollen, widgets and a live wallpaper\n✅ No subscription, no trackers, no personal data collected, 100% free\n\n💻 Android 5+\nℹ️ Android only, and it isn't on Google Play: get it from GitHub Releases, F-Droid or IzzyOnDroid. A few weather sources need setup before you can pick them. The Weather Channel's $9.99/year is its Ad Free plan (US App Store price)\n\nComment \"WEATHER\" and I'll DM you the link 🔗\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #android #weather #weatherapp #fdroid #freeapps #techtips",
+ "dm_pitch": "Breezy Weather, the free open-source weather app with no ads or trackers ☀️",
+ "thumb": {
+  "big": "FREE",
+  "line1": "Weather Channel",
+  "line2": "alternative"
+ },
+ "hook_style": "price",
+ "window": "night",
+ "publish": {
+  "date": "2026-12-06",
+  "time": "21:41"
+ }
+}

@@ -1,0 +1,29 @@
+{
+  "title": "Immich: free Google Photos and iCloud alternative",
+  "video": "FINAL.mp4",
+  "thumbnail": "FINAL_thumbnail.png",
+  "repo_url": "https://github.com/immich-app/immich",
+  "keyword": "PHOTOS",
+  "caption": "iCloud+ charges $9.99/month for 2 TB to keep your photos. Immich backs up your phone photos for free \ud83d\udcf8\n\n\u2705 Automatic backup from your iPhone or Android, in the background\n\u2705 Finds people by face, and search finds photos by what's in them\n\u2705 A map of where you took every photo, plus memories from past years\n\u2705 Shared albums for family and friends, no subscription\n\n\ud83d\udcbb iPhone \u00b7 Android \u00b7 any browser\n\u2139\ufe0f You run it yourself with Docker on a computer, NAS or home server, and your photos live on your own drive, so keep a second backup. iCloud+ 2 TB is $9.99/month in the US\n\nComment \"PHOTOS\" and I'll DM you the link \ud83d\udd17\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #selfhosted #googlephotos #icloud #iphone #android #techtips",
+  "dm_pitch": "Immich, the free open-source Google Photos alternative \ud83d\udcf8",
+  "install": "Install with Docker",
+  "dm_on_any_comment": true,
+  "follow_gate": true,
+  "slot": 1,
+  "price_source": "https://support.apple.com/en-us/108047",
+  "experiment": {
+    "format": "story",
+    "hook": "story",
+    "topic": "subscription",
+    "window": "evening"
+  },
+  "idempotencyKey": "8e02abe0-bf9d-42ad-97d5-e93511780450",
+  "zernio": {
+    "postId": "6b1526d2e2c40d5416eb56af",
+    "status": "scheduled",
+    "scheduledFor": "2026-12-06T17:32:00.000Z",
+    "url": null,
+    "automationId": "6b1526d4db9a6d57fa301082",
+    "slot": 1
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "repo": "fr3ts0n/AndrOBD",
+  "name": "AndrOBD",
+  "title": "AndrOBD: free Carly alternative",
+  "slot": 0,
+  "keyword": "CAR",
+  "paid": {
+    "name": "Carly Premium",
+    "price": "$69",
+    "per": "/year",
+    "anchor": "sixty",
+    "source": "https://www.mycarly.com/blog/carly/how-much-is-carly/"
+  },
+  "icon": "assets/icon.png",
+  "hook": "Carly charges you sixty nine dollars a year to diagnose your car. This app does it for free.",
+  "job": "Reads your car's error codes",
+  "platforms": [
+    "Android"
+  ],
+  "features": [
+    {
+      "intro": "Check engine light on?",
+      "say": "It reads your car's fault codes, and it can clear them too.",
+      "images": [
+        "assets/functions.png"
+      ],
+      "chips": [
+        {
+          "label": "🔎 Fault codes",
+          "anchor": "fault"
+        },
+        {
+          "label": "✓ Clear them",
+          "anchor": "clear"
+        }
+      ]
+    },
+    {
+      "say": "Watch live engine data as numbers or charts.",
+      "images": [
+        "assets/livedata.png",
+        "assets/chart.png"
+      ],
+      "swap_anchor": "charts",
+      "chips": [
+        {
+          "label": "📈 Live data",
+          "anchor": "live"
+        }
+      ]
+    },
+    {
+      "say": "It even has a dashboard and a head up display.",
+      "images": [
+        "assets/dashboard.png",
+        "assets/hud.png"
+      ],
+      "swap_anchor": "head",
+      "chips": [
+        {
+          "label": "Dashboard",
+          "anchor": "dashboard"
+        }
+      ]
+    }
+  ],
+  "nolist": [
+    {
+      "say": "No subscription.",
+      "label": "Subscription"
+    },
+    {
+      "say": "No paywall.",
+      "label": "Paywall"
+    },
+    {
+      "say": "No license fee.",
+      "label": "License fee"
+    }
+  ],
+  "install": "Download from F-Droid",
+  "install_url": "https://f-droid.org/packages/com.fr3ts0n.ecu.gui.androbd/",
+  "caption": "Carly charges $68.89/year to diagnose your car. AndrOBD does it for free 🚗\n\n✅ Reads and clears your car's fault codes\n✅ Live engine data as numbers or charts\n✅ Dashboard and head up display\n✅ No subscription, no paywall, 100% free\n\n💻 Android\nℹ️ You need a cheap ELM327 OBD2 adapter (Bluetooth, USB or Wi-Fi) plugged into your car. There's a demo mode to try it without one. Get it from F-Droid, there's no APK on GitHub Releases. Carly's paid plans (from $68.89/year, price depends on your car brand) add things like coding and service resets\n\nComment \"CAR\" and I'll DM you the link 🔗\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #android #cars #obd2 #diy #freeapps #techtips",
+  "dm_pitch": "AndrOBD, the free open-source Carly alternative 🚗",
+  "thumb": {
+    "big": "FREE",
+    "line1": "Carly",
+    "line2": "alternative"
+  },
+  "topic_arm": "hobby",
+  "demo": {
+    "images": [
+      "assets/livedata.png",
+      "assets/dashboard.png"
+    ]
+  },
+  "hook_style": "demo",
+  "window": "midday",
+  "publish": {
+    "date": "2026-12-06",
+    "time": "12:43"
+  }
+}

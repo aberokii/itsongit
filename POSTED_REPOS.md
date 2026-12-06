@@ -74,9 +74,9 @@ The scout (`pipeline/scout.py`) skips these automatically via `data/posted.json`
 | 67 | [meditohq/medito-app](https://github.com/meditohq/medito-app) | 068-medito | RELAX | scheduled | 2026-10-31T21:47 |  |
 | 68 | [gorhill/uBlock](https://github.com/gorhill/uBlock) | 069-ublock | BLOCK | scheduled | 2026-11-01T17:02 |  |
 | 69 | [lichess-org/lila](https://github.com/lichess-org/lila) | 070-lichess | CHESS | scheduled | 2026-11-01T20:53 |  |
-| 70 | [simonoppowa/OpenNutriTracker](https://github.com/simonoppowa/OpenNutriTracker) | 071-opennutritracker | FOOD | published | 2026-11-01T22:09 | https://www.instagram.com/reel/DfNxTDnldeb/ |
-| 71 | [ossappscollective/OSS-DocumentScanner](https://github.com/ossappscollective/OSS-DocumentScanner) | 072-docscanner | SCANNER | published | 2026-11-02T21:43 | https://www.instagram.com/reel/DfQTH4WE5Vf/ |
-| 72 | [Anjok07/ultimatevocalremovergui](https://github.com/Anjok07/ultimatevocalremovergui) | 073-uvr | KARAOKE | published | 2026-11-02T17:51 | https://www.instagram.com/reel/DfP4joEjhsk/ |
+| 70 | [simonoppowa/OpenNutriTracker](https://github.com/simonoppowa/OpenNutriTracker) | 071-opennutritracker | FOOD | publishing | 2026-11-01T22:07 |  |
+| 71 | [ossappscollective/OSS-DocumentScanner](https://github.com/ossappscollective/OSS-DocumentScanner) | 072-docscanner | SCANNER | scheduled | 2026-11-02T21:42 |  |
+| 72 | [Anjok07/ultimatevocalremovergui](https://github.com/Anjok07/ultimatevocalremovergui) | 073-uvr | KARAOKE | scheduled | 2026-11-02T17:50 |  |
 | 73 | [darktable-org/darktable](https://github.com/darktable-org/darktable) | 074-darktable | PHOTOS | published | 2026-11-03T18:49 | https://www.instagram.com/reel/DfSj_7FlAj0/ |
 | 74 | [JunkFood02/Seal](https://github.com/JunkFood02/Seal) | 075-seal | SAVE | published | 2026-11-03T20:09 | https://www.instagram.com/reel/DfStKKkiN7J/ |
 | 75 | [microsoft/PowerToys](https://github.com/microsoft/PowerToys) | 076-powertoys | TOOLS | published | 2026-11-04T18:04 | https://www.instagram.com/reel/DfVDqBqDPOa/ |
@@ -171,6 +171,9 @@ The scout (`pipeline/scout.py`) skips these automatically via `data/posted.json`
 | 164 | [jamiepine/voicebox](https://github.com/jamiepine/voicebox) | 167-voicebox | CLONE | published | 2026-12-04T11:20 | https://www.instagram.com/reel/DghlPkfTiHq/ |
 | 165 | [DayuanJiang/PecoFence](https://github.com/DayuanJiang/PecoFence) | 168-pecofence | DESKTOP | published | 2026-12-04T18:26 | https://www.instagram.com/reel/DgiWAD8sxAa/ |
 | 166 | [OpenRA/OpenRA](https://github.com/OpenRA/OpenRA) | 169-openra | GAME | published | 2026-12-04T20:22 | https://www.instagram.com/reel/DgijRocNt9V/ |
-| 167 | [aj3423/SpamBlocker](https://github.com/aj3423/SpamBlocker) | 170-spamblocker | SPAM | scheduled | 2026-12-05T11:29 |  |
-| 168 | [pencil2d/pencil](https://github.com/pencil2d/pencil) | 171-pencil2d | ANIMATE | scheduled | 2026-12-05T17:41 |  |
-| 169 | [KDE/kdeconnect-kde](https://github.com/KDE/kdeconnect-kde) | 172-kdeconnect | CONNECT | scheduled | 2026-12-05T20:39 |  |
+| 167 | [aj3423/SpamBlocker](https://github.com/aj3423/SpamBlocker) | 170-spamblocker | SPAM | published | 2026-12-05T11:30 | https://www.instagram.com/reel/DgkLQlyBIF9/ |
+| 168 | [pencil2d/pencil](https://github.com/pencil2d/pencil) | 171-pencil2d | ANIMATE | published | 2026-12-05T17:43 | https://www.instagram.com/reel/Dgk13hChr60/ |
+| 169 | [KDE/kdeconnect-kde](https://github.com/KDE/kdeconnect-kde) | 172-kdeconnect | CONNECT | published | 2026-12-05T20:41 | https://www.instagram.com/reel/DglKN2oPEN2/ |
+| 170 | [fr3ts0n/AndrOBD](https://github.com/fr3ts0n/AndrOBD) | 173-androbd | CAR | scheduled | 2026-12-06T11:43 |  |
+| 171 | [immich-app/immich](https://github.com/immich-app/immich) | 174-immich | PHOTOS | scheduled | 2026-12-06T17:32 |  |
+| 172 | [breezy-weather/breezy-weather](https://github.com/breezy-weather/breezy-weather) | 175-breezyweather | WEATHER | scheduled | 2026-12-06T20:41 |  |

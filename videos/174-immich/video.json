@@ -1,0 +1,123 @@
+{
+  "repo": "immich-app/immich",
+  "name": "Immich",
+  "title": "Immich: free Google Photos and iCloud alternative",
+  "slot": 1,
+  "keyword": "PHOTOS",
+  "paid": {
+    "name": "iCloud+ 2 TB",
+    "price": "$9.99",
+    "per": "/month",
+    "anchor": "ten",
+    "source": "https://support.apple.com/en-us/108047"
+  },
+  "icon": "assets/icon.png",
+  "job": "Backs up your photos for free",
+  "platforms": [
+    "iPhone",
+    "Android",
+    "any browser"
+  ],
+  "install": "Install with Docker",
+  "install_url": "https://immich.app",
+  "caption": "iCloud+ charges $9.99/month for 2 TB to keep your photos. Immich backs up your phone photos for free 📸\n\n✅ Automatic backup from your iPhone or Android, in the background\n✅ Finds people by face, and search finds photos by what's in them\n✅ A map of where you took every photo, plus memories from past years\n✅ Shared albums for family and friends, no subscription\n\n💻 iPhone · Android · any browser\nℹ️ You run it yourself with Docker on a computer, NAS or home server, and your photos live on your own drive, so keep a second backup. iCloud+ 2 TB is $9.99/month in the US\n\nComment \"PHOTOS\" and I'll DM you the link 🔗\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #selfhosted #googlephotos #icloud #iphone #android #techtips",
+  "dm_pitch": "Immich, the free open-source Google Photos alternative 📸",
+  "thumb": {
+    "big": "FREE",
+    "line1": "Google Photos",
+    "line2": "alternative"
+  },
+  "format": "story",
+  "topic_arm": "subscription",
+  "demo": {
+    "images": [
+      "assets/web-dark.png",
+      "assets/p2.png"
+    ]
+  },
+  "beats": [
+    {
+      "say": "You're paying a hundred and twenty dollars a year just to keep your own photos.",
+      "scene": "slam",
+      "text": "$120 a year",
+      "accent": "photos",
+      "tone": "neg",
+      "mood": "shock"
+    },
+    {
+      "say": "For your own pictures.",
+      "scene": "character",
+      "text": "For MY photos?! 😤",
+      "mood": "worried"
+    },
+    {
+      "say": "iCloud charges ten bucks a month for two terabytes. Immich costs nothing.",
+      "scene": "versus",
+      "mood": "point",
+      "select": "nothing"
+    },
+    {
+      "say": "It backs up every photo from your phone, automatically, to a computer you own.",
+      "scene": "app",
+      "image": "assets/web-dark.png",
+      "text": "Auto backup",
+      "mood": "excited",
+      "accent": "automatically",
+      "select": "own"
+    },
+    {
+      "say": "But here's the crazy part.",
+      "scene": "character",
+      "text": "Wait for it 👀",
+      "mood": "smug"
+    },
+    {
+      "say": "It finds people by their faces, and you can search for things like dog or beach.",
+      "scene": "list",
+      "text": "Just like Google Photos",
+      "items": [
+        {
+          "label": "👤 Faces",
+          "anchor": "faces"
+        },
+        {
+          "label": "🐶 Dog",
+          "anchor": "dog"
+        },
+        {
+          "label": "🏖 Beach",
+          "anchor": "beach"
+        }
+      ],
+      "mood": "excited",
+      "select": "search"
+    },
+    {
+      "say": "There's a map of every trip, plus memories from years ago.",
+      "scene": "app",
+      "image": "assets/design-screens.png",
+      "text": "Map · memories",
+      "mood": "excited",
+      "accent": "memories"
+    },
+    {
+      "say": "It's Google Photos, minus the monthly bill.",
+      "scene": "slam",
+      "text": "Your photos, $0",
+      "accent": "$0",
+      "mood": "smug",
+      "select": "bill"
+    },
+    {
+      "say": "Comment Photos, and I'll send you the link.",
+      "scene": "cta",
+      "mood": "point"
+    }
+  ],
+  "hook_style": "story",
+  "window": "evening",
+  "publish": {
+    "date": "2026-12-06",
+    "time": "18:32"
+  }
+}

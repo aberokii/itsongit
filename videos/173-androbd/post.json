@@ -1,0 +1,29 @@
+{
+  "title": "AndrOBD: free Carly alternative",
+  "video": "FINAL.mp4",
+  "thumbnail": "FINAL_thumbnail.png",
+  "repo_url": "https://github.com/fr3ts0n/AndrOBD",
+  "keyword": "CAR",
+  "caption": "Carly charges $68.89/year to diagnose your car. AndrOBD does it for free \ud83d\ude97\n\n\u2705 Reads and clears your car's fault codes\n\u2705 Live engine data as numbers or charts\n\u2705 Dashboard and head up display\n\u2705 No subscription, no paywall, 100% free\n\n\ud83d\udcbb Android\n\u2139\ufe0f You need a cheap ELM327 OBD2 adapter (Bluetooth, USB or Wi-Fi) plugged into your car. There's a demo mode to try it without one. Get it from F-Droid, there's no APK on GitHub Releases. Carly's paid plans (from $68.89/year, price depends on your car brand) add things like coding and service resets\n\nComment \"CAR\" and I'll DM you the link \ud83d\udd17\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #android #cars #obd2 #diy #freeapps #techtips",
+  "dm_pitch": "AndrOBD, the free open-source Carly alternative \ud83d\ude97",
+  "install": "Download from F-Droid",
+  "dm_on_any_comment": true,
+  "follow_gate": true,
+  "slot": 0,
+  "price_source": "https://www.mycarly.com/blog/carly/how-much-is-carly/",
+  "experiment": {
+    "format": "classic",
+    "hook": "demo",
+    "topic": "hobby",
+    "window": "midday"
+  },
+  "idempotencyKey": "4adfea94-7c5e-4578-acec-fad6e8c94008",
+  "zernio": {
+    "postId": "6b1526457d068398738ac4f9",
+    "status": "scheduled",
+    "scheduledFor": "2026-12-06T11:43:00.000Z",
+    "url": null,
+    "automationId": "6b152647db9a6d57fa301064",
+    "slot": 0
+  }
+}
