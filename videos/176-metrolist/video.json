@@ -1,0 +1,125 @@
+{
+  "repo": "MetrolistGroup/Metrolist",
+  "name": "Metrolist",
+  "title": "Metrolist: free YouTube Music alternative",
+  "slot": 0,
+  "keyword": "SONGS",
+  "paid": {
+    "name": "YouTube Music Premium",
+    "price": "$11.99",
+    "per": "/month",
+    "anchor": "twelve",
+    "source": "https://www.youtube.com/musicpremium"
+  },
+  "icon": "assets/icon.png",
+  "job": "Plays YouTube Music, no ads",
+  "platforms": [
+    "Android",
+    "iPhone",
+    "Windows",
+    "Mac",
+    "Linux"
+  ],
+  "install": "Download from GitHub Releases",
+  "caption": "YouTube Music Premium charges $11.99/month to skip the ads. Metrolist plays YouTube Music with no ads, for free 🎧\n\n✅ No ads, and you can use it with or without signing in\n✅ Lyrics with translation, plus Shazam-style music recognition\n✅ Casting to Google Cast and SONOS, and Listen Together for shared playback\n✅ Material 3 design, with custom fonts and app icons\n\n💻 Android · iPhone · Windows · Mac · Linux\nℹ️ It's an unofficial app, not affiliated with YouTube, and using it may go against YouTube's Terms of Service. On Android you install the APK yourself (not on Google Play), and iPhone needs sideloading. YouTube Music Premium is $11.99/month in the US\n\nComment \"SONGS\" and I'll DM you the link 🔗\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #youtubemusic #android #music #musicapp #freeapps #techtips",
+  "dm_pitch": "Metrolist, the free open-source YouTube Music app with no ads 🎧",
+  "thumb": {
+    "big": "FREE",
+    "line1": "YouTube Music",
+    "line2": "alternative"
+  },
+  "format": "story",
+  "topic_arm": "subscription",
+  "demo": {
+    "images": [
+      "assets/home.png",
+      "assets/player.png"
+    ]
+  },
+  "beats": [
+    {
+      "say": "Stop paying twelve bucks a month just to skip ads on YouTube Music.",
+      "scene": "slam",
+      "text": "Stop paying $12",
+      "accent": "ads",
+      "tone": "neg",
+      "mood": "shock"
+    },
+    {
+      "say": "Every single month.",
+      "scene": "character",
+      "text": "Every month?! 😤",
+      "mood": "worried"
+    },
+    {
+      "say": "YouTube charges twelve dollars a month. Metrolist costs nothing.",
+      "scene": "versus",
+      "mood": "point",
+      "select": "nothing"
+    },
+    {
+      "say": "It plays all of YouTube Music with no ads, and you don't even have to sign in.",
+      "scene": "app",
+      "image": "assets/home-wide.png",
+      "text": "No ads · no login",
+      "mood": "excited",
+      "accent": "ads",
+      "select": "sign"
+    },
+    {
+      "say": "And it gets better.",
+      "scene": "character",
+      "text": "Wait, there's more 👀",
+      "mood": "smug"
+    },
+    {
+      "say": "Lyrics with translation, song recognition like Shazam, and casting to your speakers.",
+      "scene": "list",
+      "text": "Built right in",
+      "items": [
+        {
+          "label": "🎤 Lyrics",
+          "anchor": "lyrics"
+        },
+        {
+          "label": "🔎 Song recognition",
+          "anchor": "recognition"
+        },
+        {
+          "label": "🔊 Cast to speakers",
+          "anchor": "speakers"
+        }
+      ],
+      "mood": "excited",
+      "select": "translation"
+    },
+    {
+      "say": "Listen together with friends, on Android, iPhone or your computer.",
+      "scene": "app",
+      "image": "assets/player-wide.png",
+      "text": "Listen Together",
+      "mood": "excited",
+      "accent": "together",
+      "select": "computer"
+    },
+    {
+      "say": "It's YouTube Music Premium, minus the bill.",
+      "scene": "slam",
+      "text": "Ads gone, $0",
+      "accent": "$0",
+      "mood": "smug",
+      "select": "bill"
+    },
+    {
+      "say": "Comment Songs, and I'll send you the link.",
+      "scene": "cta",
+      "mood": "point"
+    }
+  ],
+  "hook_style": "story",
+  "window": "midday",
+  "publish": {
+    "date": "2026-12-07",
+    "time": "11:52"
+  }
+}

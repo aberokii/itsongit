@@ -1,0 +1,29 @@
+{
+  "title": "LosslessCut: free Filmora alternative for cutting videos",
+  "video": "FINAL.mp4",
+  "thumbnail": "FINAL_thumbnail.png",
+  "repo_url": "https://github.com/mifi/lossless-cut",
+  "keyword": "CUT",
+  "caption": "Filmora charges $49.99/year to trim and cut your videos. LosslessCut does it for free \u2702\ufe0f\n\n\u2705 Cuts without re-encoding, so it's super fast and keeps the original quality\n\u2705 Trim the parts you want, then merge the clips back together\n\u2705 Remove audio, extract tracks, save screenshots of any frame\n\u2705 No subscription, no ads, no tracking, 100% free\n\n\ud83d\udcbb Mac \u00b7 Windows \u00b7 Linux\n\u2139\ufe0f The free download is on GitHub (the Windows version isn't code signed, so Windows may show a warning). The Mac App Store and Microsoft Store versions cost a little and just support the developer. Filmora's $49.99/year is its Basic plan (US price)\n\nComment \"CUT\" and I'll DM you the link \ud83d\udd17\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #videoediting #videoeditor #contentcreator #macos #windows #freeapps",
+  "dm_pitch": "LosslessCut, the free open-source video cutter that never re-encodes \u2702\ufe0f",
+  "install": "Download from GitHub Releases",
+  "dm_on_any_comment": true,
+  "follow_gate": true,
+  "slot": 1,
+  "price_source": "https://filmora.wondershare.com/pricing.html",
+  "experiment": {
+    "format": "classic",
+    "hook": "demo",
+    "topic": "utility",
+    "window": "evening"
+  },
+  "idempotencyKey": "89fc685d-b7ff-4204-aee1-0e3576e4a283",
+  "zernio": {
+    "postId": "6b1676bdb8daa7bad65ad288",
+    "status": "scheduled",
+    "scheduledFor": "2026-12-07T18:43:00.000Z",
+    "url": null,
+    "automationId": "6b1676be5c202a470c67fe49",
+    "slot": 1
+  }
+}

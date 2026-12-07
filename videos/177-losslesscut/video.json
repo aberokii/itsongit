@@ -1,0 +1,107 @@
+{
+  "repo": "mifi/lossless-cut",
+  "name": "LosslessCut",
+  "title": "LosslessCut: free Filmora alternative for cutting videos",
+  "slot": 1,
+  "keyword": "CUT",
+  "topic_arm": "utility",
+  "paid": {
+    "name": "Filmora",
+    "price": "$49.99",
+    "per": "/year",
+    "anchor": "fifty",
+    "source": "https://filmora.wondershare.com/pricing.html"
+  },
+  "icon": "assets/icon.png",
+  "hook": "Filmora charges you fifty bucks a year to trim and cut your videos. This app does it for free.",
+  "job": "Cuts your videos in seconds",
+  "platforms": [
+    "Mac",
+    "Windows",
+    "Linux"
+  ],
+  "features": [
+    {
+      "intro": "It cuts without re-encoding.",
+      "say": "So it's super fast, and your video keeps its exact quality.",
+      "images": [
+        "assets/cut.jpg"
+      ],
+      "chips": [
+        {
+          "label": "⚡ Super fast",
+          "anchor": "fast"
+        },
+        {
+          "label": "Same quality",
+          "anchor": "quality"
+        }
+      ]
+    },
+    {
+      "say": "Trim the good parts, then merge the clips back together.",
+      "images": [
+        "assets/segments.jpg"
+      ],
+      "chips": [
+        {
+          "label": "✂ Trim",
+          "anchor": "trim"
+        },
+        {
+          "label": "Merge",
+          "anchor": "merge"
+        }
+      ]
+    },
+    {
+      "say": "You can also remove audio, extract tracks, or save a screenshot of any frame.",
+      "images": [
+        "assets/tracks.jpg"
+      ],
+      "chips": [
+        {
+          "label": "Remove audio",
+          "anchor": "remove"
+        },
+        {
+          "label": "📷 Screenshots",
+          "anchor": "screenshot"
+        }
+      ]
+    }
+  ],
+  "demo": {
+    "url": "https://static.mifi.no/media/eiLI5DmAyZ164Vb4/1000.mp4",
+    "start": 2.5
+  },
+  "nolist": [
+    {
+      "say": "No subscription.",
+      "label": "Subscription"
+    },
+    {
+      "say": "No ads.",
+      "label": "Ads"
+    },
+    {
+      "say": "No tracking.",
+      "label": "Tracking"
+    }
+  ],
+  "install": "Download from GitHub Releases",
+  "install_url": "https://losslesscut.app/",
+  "caption": "Filmora charges $49.99/year to trim and cut your videos. LosslessCut does it for free ✂️\n\n✅ Cuts without re-encoding, so it's super fast and keeps the original quality\n✅ Trim the parts you want, then merge the clips back together\n✅ Remove audio, extract tracks, save screenshots of any frame\n✅ No subscription, no ads, no tracking, 100% free\n\n💻 Mac · Windows · Linux\nℹ️ The free download is on GitHub (the Windows version isn't code signed, so Windows may show a warning). The Mac App Store and Microsoft Store versions cost a little and just support the developer. Filmora's $49.99/year is its Basic plan (US price)\n\nComment \"CUT\" and I'll DM you the link 🔗\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #videoediting #videoeditor #contentcreator #macos #windows #freeapps",
+  "dm_pitch": "LosslessCut, the free open-source video cutter that never re-encodes ✂️",
+  "thumb": {
+    "big": "FREE",
+    "line1": "Filmora",
+    "line2": "alternative"
+  },
+  "hook_style": "demo",
+  "window": "evening",
+  "publish": {
+    "date": "2026-12-07",
+    "time": "19:43"
+  }
+}

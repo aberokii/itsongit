@@ -1,0 +1,125 @@
+{
+  "repo": "YARC-Official/YARG",
+  "name": "YARG",
+  "title": "YARG: free Rock Band alternative",
+  "slot": 2,
+  "keyword": "JAM",
+  "paid": {
+    "name": "Rock Band 4",
+    "price": "$125",
+    "per": " used",
+    "anchor": "hundred",
+    "source": "https://www.dekudeals.com/items/rock-band-4"
+  },
+  "icon": "assets/icon.png",
+  "job": "Turns your PC into Rock Band",
+  "platforms": [
+    "Windows",
+    "Mac",
+    "Linux"
+  ],
+  "install": "Get it with the YARC Launcher",
+  "install_url": "https://yarg.in",
+  "caption": "Rock Band 4 is off the digital stores, and used copies run about $125. YARG plays just like it, for free 🎸\n\n✅ Guitar, bass, drums, keys and vocals, up to 32 players\n✅ Works with plastic guitars, drum kits and e-kits\n✅ Official setlist with 100+ licensed songs, free in the launcher\n✅ Free forever, no payments or in-app purchases\n\n💻 Windows · Mac · Linux\nℹ️ Still in active development, so expect some bugs, and it plays best with a plastic guitar or drum controller. Used Rock Band 4 copies are about $125\n\nComment \"JAM\" and I'll DM you the link 🔗\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #yarg #rockband #guitarhero #gaming #rhythmgame #freegames",
+  "dm_pitch": "YARG, the free open-source Rock Band alternative 🎸",
+  "thumb": {
+    "big": "FREE",
+    "line1": "Rock Band",
+    "line2": "alternative"
+  },
+  "format": "story",
+  "topic_arm": "hobby",
+  "demo": {
+    "images": [
+      "assets/venue-festival.png",
+      "assets/venue-tunnel.png"
+    ]
+  },
+  "beats": [
+    {
+      "say": "Rock Band got pulled from stores. So eighty six strangers built a free one.",
+      "scene": "slam",
+      "text": "86 strangers",
+      "sub": "built a free Rock Band",
+      "accent": "free",
+      "tone": "neg",
+      "mood": "shock"
+    },
+    {
+      "say": "And it's actually good.",
+      "scene": "character",
+      "text": "Wait, for free?! 🎸",
+      "mood": "excited"
+    },
+    {
+      "say": "Used copies of Rock Band 4 cost about a hundred and twenty five bucks. YARG costs nothing.",
+      "scene": "versus",
+      "mood": "point",
+      "select": "nothing"
+    },
+    {
+      "say": "Guitar, bass, drums, keys and vocals, with up to thirty two players at once.",
+      "scene": "app",
+      "image": "assets/venue-festival.png",
+      "text": "Up to 32 players",
+      "mood": "excited",
+      "accent": "players",
+      "select": "drums"
+    },
+    {
+      "say": "But here's the crazy part.",
+      "scene": "character",
+      "text": "Wait for it 👀",
+      "mood": "smug"
+    },
+    {
+      "say": "Plug in your old plastic guitar, a drum kit, or even a microphone.",
+      "scene": "list",
+      "text": "Plug in anything",
+      "items": [
+        {
+          "label": "🎸 Plastic guitar",
+          "anchor": "guitar"
+        },
+        {
+          "label": "🥁 Drum kit",
+          "anchor": "drum"
+        },
+        {
+          "label": "🎤 Microphone",
+          "anchor": "microphone"
+        }
+      ],
+      "mood": "excited",
+      "select": "old"
+    },
+    {
+      "say": "There's an official setlist of over a hundred licensed songs, free forever.",
+      "scene": "app",
+      "image": "assets/venue-tunnel.png",
+      "text": "100+ songs",
+      "mood": "excited",
+      "accent": "forever",
+      "select": "songs"
+    },
+    {
+      "say": "It's Rock Band, minus the price tag.",
+      "scene": "slam",
+      "text": "Rock out, $0",
+      "accent": "$0",
+      "mood": "smug",
+      "select": "tag"
+    },
+    {
+      "say": "Comment Jam, and I'll send you the link.",
+      "scene": "cta",
+      "mood": "point"
+    }
+  ],
+  "hook_style": "story",
+  "window": "night",
+  "publish": {
+    "date": "2026-12-07",
+    "time": "22:37"
+  }
+}

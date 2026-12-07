@@ -1,0 +1,29 @@
+{
+  "title": "YARG: free Rock Band alternative",
+  "video": "FINAL.mp4",
+  "thumbnail": "FINAL_thumbnail.png",
+  "repo_url": "https://github.com/YARC-Official/YARG",
+  "keyword": "JAM",
+  "caption": "Rock Band 4 is off the digital stores, and used copies run about $125. YARG plays just like it, for free \ud83c\udfb8\n\n\u2705 Guitar, bass, drums, keys and vocals, up to 32 players\n\u2705 Works with plastic guitars, drum kits and e-kits\n\u2705 Official setlist with 100+ licensed songs, free in the launcher\n\u2705 Free forever, no payments or in-app purchases\n\n\ud83d\udcbb Windows \u00b7 Mac \u00b7 Linux\n\u2139\ufe0f Still in active development, so expect some bugs, and it plays best with a plastic guitar or drum controller. Used Rock Band 4 copies are about $125\n\nComment \"JAM\" and I'll DM you the link \ud83d\udd17\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #yarg #rockband #guitarhero #gaming #rhythmgame #freegames",
+  "dm_pitch": "YARG, the free open-source Rock Band alternative \ud83c\udfb8",
+  "install": "Get it with the YARC Launcher",
+  "dm_on_any_comment": true,
+  "follow_gate": true,
+  "slot": 2,
+  "price_source": "https://www.dekudeals.com/items/rock-band-4",
+  "experiment": {
+    "format": "story",
+    "hook": "story",
+    "topic": "hobby",
+    "window": "night"
+  },
+  "idempotencyKey": "2a7a595f-68ce-4476-a361-1886bb795d45",
+  "zernio": {
+    "postId": "6b1678523ec81bf832221250",
+    "status": "scheduled",
+    "scheduledFor": "2026-12-07T21:37:00.000Z",
+    "url": null,
+    "automationId": "6b167854be5c3e3347649874",
+    "slot": 2
+  }
+}

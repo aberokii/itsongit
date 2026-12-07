@@ -77,9 +77,9 @@ The scout (`pipeline/scout.py`) skips these automatically via `data/posted.json`
 | 70 | [simonoppowa/OpenNutriTracker](https://github.com/simonoppowa/OpenNutriTracker) | 071-opennutritracker | FOOD | publishing | 2026-11-01T22:07 |  |
 | 71 | [ossappscollective/OSS-DocumentScanner](https://github.com/ossappscollective/OSS-DocumentScanner) | 072-docscanner | SCANNER | scheduled | 2026-11-02T21:42 |  |
 | 72 | [Anjok07/ultimatevocalremovergui](https://github.com/Anjok07/ultimatevocalremovergui) | 073-uvr | KARAOKE | scheduled | 2026-11-02T17:50 |  |
-| 73 | [darktable-org/darktable](https://github.com/darktable-org/darktable) | 074-darktable | PHOTOS | published | 2026-11-03T18:49 | https://www.instagram.com/reel/DfSj_7FlAj0/ |
-| 74 | [JunkFood02/Seal](https://github.com/JunkFood02/Seal) | 075-seal | SAVE | published | 2026-11-03T20:09 | https://www.instagram.com/reel/DfStKKkiN7J/ |
-| 75 | [microsoft/PowerToys](https://github.com/microsoft/PowerToys) | 076-powertoys | TOOLS | published | 2026-11-04T18:04 | https://www.instagram.com/reel/DfVDqBqDPOa/ |
+| 73 | [darktable-org/darktable](https://github.com/darktable-org/darktable) | 074-darktable | PHOTOS | scheduled | 2026-11-03T18:48 |  |
+| 74 | [JunkFood02/Seal](https://github.com/JunkFood02/Seal) | 075-seal | SAVE | scheduled | 2026-11-03T20:08 |  |
+| 75 | [microsoft/PowerToys](https://github.com/microsoft/PowerToys) | 076-powertoys | TOOLS | scheduled | 2026-11-04T18:02 |  |
 | 76 | [opentoonz/opentoonz](https://github.com/opentoonz/opentoonz) | 077-opentoonz | CARTOON | published | 2026-11-04T21:22 | https://www.instagram.com/reel/DfVaTT7jZuv/ |
 | 77 | [Stellarium/stellarium](https://github.com/Stellarium/stellarium) | 078-stellarium | STARS | published | 2026-11-05T17:05 | https://www.instagram.com/reel/DfXhm4Uker_/ |
 | 78 | [mltframework/shotcut](https://github.com/mltframework/shotcut) | 079-shotcut | VIDEO | published | 2026-11-05T20:14 | https://www.instagram.com/reel/DfX3T6dif23/ |
@@ -174,6 +174,9 @@ The scout (`pipeline/scout.py`) skips these automatically via `data/posted.json`
 | 167 | [aj3423/SpamBlocker](https://github.com/aj3423/SpamBlocker) | 170-spamblocker | SPAM | published | 2026-12-05T11:30 | https://www.instagram.com/reel/DgkLQlyBIF9/ |
 | 168 | [pencil2d/pencil](https://github.com/pencil2d/pencil) | 171-pencil2d | ANIMATE | published | 2026-12-05T17:43 | https://www.instagram.com/reel/Dgk13hChr60/ |
 | 169 | [KDE/kdeconnect-kde](https://github.com/KDE/kdeconnect-kde) | 172-kdeconnect | CONNECT | published | 2026-12-05T20:41 | https://www.instagram.com/reel/DglKN2oPEN2/ |
-| 170 | [fr3ts0n/AndrOBD](https://github.com/fr3ts0n/AndrOBD) | 173-androbd | CAR | scheduled | 2026-12-06T11:43 |  |
-| 171 | [immich-app/immich](https://github.com/immich-app/immich) | 174-immich | PHOTOS | scheduled | 2026-12-06T17:32 |  |
-| 172 | [breezy-weather/breezy-weather](https://github.com/breezy-weather/breezy-weather) | 175-breezyweather | WEATHER | scheduled | 2026-12-06T20:41 |  |
+| 170 | [fr3ts0n/AndrOBD](https://github.com/fr3ts0n/AndrOBD) | 173-androbd | CAR | published | 2026-12-06T11:44 | https://www.instagram.com/reel/DgmxlRKOaX6/ |
+| 171 | [immich-app/immich](https://github.com/immich-app/immich) | 174-immich | PHOTOS | published | 2026-12-06T17:33 | https://www.instagram.com/reel/DgnZh_hTatH/ |
+| 172 | [breezy-weather/breezy-weather](https://github.com/breezy-weather/breezy-weather) | 175-breezyweather | WEATHER | published | 2026-12-06T20:43 | https://www.instagram.com/reel/DgnvQCfB9i4/ |
+| 173 | [MetrolistGroup/Metrolist](https://github.com/MetrolistGroup/Metrolist) | 176-metrolist | SONGS | scheduled | 2026-12-07T10:52 |  |
+| 174 | [mifi/lossless-cut](https://github.com/mifi/lossless-cut) | 177-losslesscut | CUT | scheduled | 2026-12-07T18:43 |  |
+| 175 | [YARC-Official/YARG](https://github.com/YARC-Official/YARG) | 178-yarg | JAM | scheduled | 2026-12-07T21:37 |  |
