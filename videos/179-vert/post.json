@@ -1,0 +1,29 @@
+{
+  "title": "VERT: free Permute 3 alternative for converting files",
+  "video": "FINAL.mp4",
+  "thumbnail": "FINAL_thumbnail.png",
+  "repo_url": "https://github.com/VERT-sh/VERT",
+  "keyword": "CONVERT",
+  "caption": "Permute 3 charges $14.99 to convert your files. VERT does it for free \ud83d\udd04\n\n\u2705 Converts images, audio and documents right on your device\n\u2705 Drop in a bunch of files and convert them all at once\n\u2705 Over 250 formats, no file size limit\n\u2705 No ads, no subscription, 100% free\n\n\ud83d\udcbb Any browser\n\u2139\ufe0f Images, audio and documents never leave your device, but video files are converted on VERT's server and deleted within an hour (you can self-host to keep video local). Permute 3's $14.99 is a one-time Mac App Store price (US)\n\nComment \"CONVERT\" and I'll DM you the link \ud83d\udd17\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #fileconverter #productivity #freeapps #techtips #webapp",
+  "dm_pitch": "VERT, the free open-source file converter that runs in your browser \ud83d\udd04",
+  "install": "Open vert.sh in your browser",
+  "dm_on_any_comment": true,
+  "follow_gate": true,
+  "slot": 0,
+  "price_source": "https://apps.apple.com/us/app/permute-3/id1444998321",
+  "experiment": {
+    "format": "classic",
+    "hook": "price",
+    "topic": "utility",
+    "window": "midday"
+  },
+  "idempotencyKey": "a7319721-9526-46ed-ba52-64be35dbb1a8",
+  "zernio": {
+    "postId": "6b17c7c843e7d20991218800",
+    "status": "scheduled",
+    "scheduledFor": "2026-12-08T10:41:00.000Z",
+    "url": null,
+    "automationId": "6b17c7ca17307ac45e3b9485",
+    "slot": 0
+  }
+}

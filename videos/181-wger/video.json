@@ -1,0 +1,111 @@
+{
+  "repo": "wger-project/wger",
+  "name": "wger",
+  "title": "wger: free Strong Pro alternative for your workouts",
+  "slot": 2,
+  "keyword": "GYM",
+  "topic_arm": "subscription",
+  "paid": {
+    "name": "Strong Pro",
+    "price": "$29.99",
+    "per": "/year",
+    "anchor": "thirty",
+    "source": "https://apps.apple.com/us/app/strong-workout-tracker-gym-log/id464254577"
+  },
+  "icon": "https://media.githubusercontent.com/media/wger-project/flutter/master/fastlane/metadata/android/en-US/images/icon.png",
+  "hook": "Strong Pro charges you thirty bucks a year to build unlimited workout routines. This app does it for free.",
+  "job": "Plans and logs your workouts",
+  "platforms": [
+    "iPhone",
+    "Android"
+  ],
+  "features": [
+    {
+      "intro": "It plans your whole week.",
+      "say": "Build push, pull and legs days, with sets, reps and weights.",
+      "images": [
+        "assets/routine.png"
+      ],
+      "chips": [
+        {
+          "label": "Push · Pull · Legs",
+          "anchor": "legs"
+        },
+        {
+          "label": "Sets & reps",
+          "anchor": "reps"
+        }
+      ]
+    },
+    {
+      "say": "Gym mode guides you through each workout, then shows your volume and muscles worked.",
+      "images": [
+        "assets/gym.png"
+      ],
+      "chips": [
+        {
+          "label": "🏋 Gym mode",
+          "anchor": "gym"
+        },
+        {
+          "label": "💪 Muscles worked",
+          "anchor": "muscles"
+        }
+      ]
+    },
+    {
+      "say": "It also tracks your body weight, measurements and meals.",
+      "images": [
+        "assets/weight.png",
+        "assets/meals.png"
+      ],
+      "swap_anchor": "meals",
+      "chips": [
+        {
+          "label": "⚖ Body weight",
+          "anchor": "weight"
+        },
+        {
+          "label": "🍽 Meals",
+          "anchor": "meals"
+        }
+      ]
+    }
+  ],
+  "demo": {
+    "images": [
+      "https://media.githubusercontent.com/media/wger-project/flutter/master/fastlane/metadata/android/en-US/images/phoneScreenshots/03%20-%20gym%20mode.png",
+      "https://media.githubusercontent.com/media/wger-project/flutter/master/fastlane/metadata/android/en-US/images/phoneScreenshots/02%20-%20workout%20detail.png"
+    ]
+  },
+  "nolist": [
+    {
+      "say": "No subscription.",
+      "label": "Subscription"
+    },
+    {
+      "say": "No paywall.",
+      "label": "Paywall"
+    },
+    {
+      "say": "No ads.",
+      "label": "Ads"
+    }
+  ],
+  "install": "Free on the App Store and Google Play",
+  "install_line": "It's free on iPhone and Android, on the App Store and Google Play.",
+  "install_url": "https://play.google.com/store/apps/details?id=de.wger.flutter",
+  "caption": "Strong Pro charges $29.99/year to build unlimited workout routines. wger does it for free 🏋️\n\n✅ Build push, pull and legs routines with sets, reps and weights\n✅ Gym mode guides every workout and shows your volume and muscles worked\n✅ Tracks body weight, measurements and meals too\n✅ No subscription, no paywall, no ads, 100% free\n\n💻 iPhone · Android\nℹ️ You need a free wger account to sign in (the app can also connect to your own server). Strong's free version works too but is limited to 3 custom routines, and Strong Pro is $29.99/year or $4.99/month (US App Store price)\n\nComment \"GYM\" and I'll DM you the link 🔗\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #gym #workout #fitness #fitnessapp #freeapps #techtips",
+  "dm_pitch": "wger, the free open-source workout and fitness tracker 🏋️",
+  "thumb": {
+    "big": "FREE",
+    "line1": "Strong Pro",
+    "line2": "alternative"
+  },
+  "hook_style": "demo",
+  "window": "night",
+  "publish": {
+    "date": "2026-12-08",
+    "time": "21:05"
+  }
+}

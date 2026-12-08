@@ -1,0 +1,29 @@
+{
+  "title": "Sunshine: free GeForce NOW alternative",
+  "video": "FINAL.mp4",
+  "thumbnail": "FINAL_thumbnail.png",
+  "repo_url": "https://github.com/SunshineStream/Sunshine",
+  "keyword": "STREAM",
+  "caption": "GeForce NOW charges $9.99/month to stream games to your phone. Sunshine streams the games on your own PC for free \ud83c\udfae\n\n\u2705 Stream your gaming PC to a phone, tablet, TV, Steam Deck or laptop\n\u2705 Low-latency, with AMD, Intel and Nvidia GPU encoding\n\u2705 Set it up and pair devices from a web page in your browser\n\u2705 Gamepad support, including PlayStation, Xbox and Switch Pro controllers\n\n\ud83d\udcbb Host runs on Windows \u00b7 Linux \u00b7 Mac. Play from phones, tablets, TVs and PCs with the free Moonlight app\n\u2139\ufe0f Unlike GeForce NOW, the games run on your own gaming PC, so you need one (turned on and with a decent GPU) plus the free Moonlight app on the device you play on. GeForce NOW Performance is $9.99/month\n\nComment \"STREAM\" and I'll DM you the link \ud83d\udd17\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #gaming #pcgaming #moonlight #steamdeck #cloudgaming #freeapps",
+  "dm_pitch": "Sunshine, the free open-source GeForce NOW alternative \ud83c\udfae",
+  "install": "winget install LizardByte.Sunshine",
+  "dm_on_any_comment": true,
+  "follow_gate": true,
+  "slot": 1,
+  "price_source": "https://www.nvidia.com/en-us/geforce-now/memberships/",
+  "experiment": {
+    "format": "story",
+    "hook": "story",
+    "topic": "hobby",
+    "window": "evening"
+  },
+  "idempotencyKey": "2d49223f-fafd-447f-8c32-9bdbeb07540c",
+  "zernio": {
+    "postId": "6b17c834d5efd8de4180e5c9",
+    "status": "scheduled",
+    "scheduledFor": "2026-12-08T18:06:00.000Z",
+    "url": null,
+    "automationId": "6b17c83692bb3d7abb28e345",
+    "slot": 1
+  }
+}

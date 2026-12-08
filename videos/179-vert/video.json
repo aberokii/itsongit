@@ -1,0 +1,92 @@
+{
+  "repo": "VERT-sh/VERT",
+  "name": "VERT",
+  "title": "VERT: free Permute 3 alternative for converting files",
+  "slot": 0,
+  "keyword": "CONVERT",
+  "topic_arm": "utility",
+  "paid": {
+    "name": "Permute 3",
+    "price": "$14.99",
+    "per": " one-time",
+    "anchor": "fifteen",
+    "source": "https://apps.apple.com/us/app/permute-3/id1444998321"
+  },
+  "icon": "https://raw.githubusercontent.com/VERT-sh/VERT/main/static/lettermark_maskable.png",
+  "hook": "Permute 3 charges you fifteen bucks to convert your files. This app does it for free.",
+  "job": "Converts any file in a browser",
+  "platforms": [
+    "any browser"
+  ],
+  "features": [
+    {
+      "intro": "It converts right in your browser.",
+      "say": "Images, audio and documents convert on your device, with no upload.",
+      "images": [
+        "https://raw.githubusercontent.com/VERT-sh/VERT/main/docs/images/screenshot-home.png"
+      ],
+      "chips": [
+        {
+          "label": "🔒 On your device",
+          "anchor": "device"
+        },
+        {
+          "label": "No upload",
+          "anchor": "upload"
+        }
+      ]
+    },
+    {
+      "say": "Drop in a bunch of files, pick a format for each one, and hit convert all. Over two hundred and fifty formats, no size limit.",
+      "images": [
+        "https://raw.githubusercontent.com/VERT-sh/VERT/main/docs/images/screenshot-convert.png"
+      ],
+      "chips": [
+        {
+          "label": "📂 Many at once",
+          "anchor": "bunch"
+        },
+        {
+          "label": "250+ formats",
+          "anchor": "formats"
+        }
+      ]
+    }
+  ],
+  "demo": {
+    "images": [
+      "https://raw.githubusercontent.com/VERT-sh/VERT/main/docs/images/screenshot-convert.png",
+      "https://raw.githubusercontent.com/VERT-sh/VERT/main/docs/images/screenshot-home.png"
+    ]
+  },
+  "nolist": [
+    {
+      "say": "No ads.",
+      "label": "Ads"
+    },
+    {
+      "say": "No file limits.",
+      "label": "File limits"
+    },
+    {
+      "say": "No subscription.",
+      "label": "Subscription"
+    }
+  ],
+  "install": "Open vert.sh in your browser",
+  "install_url": "https://vert.sh",
+  "install_line": "It runs in any browser. Just open the website, nothing to install.",
+  "caption": "Permute 3 charges $14.99 to convert your files. VERT does it for free 🔄\n\n✅ Converts images, audio and documents right on your device\n✅ Drop in a bunch of files and convert them all at once\n✅ Over 250 formats, no file size limit\n✅ No ads, no subscription, 100% free\n\n💻 Any browser\nℹ️ Images, audio and documents never leave your device, but video files are converted on VERT's server and deleted within an hour (you can self-host to keep video local). Permute 3's $14.99 is a one-time Mac App Store price (US)\n\nComment \"CONVERT\" and I'll DM you the link 🔗\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #fileconverter #productivity #freeapps #techtips #webapp",
+  "dm_pitch": "VERT, the free open-source file converter that runs in your browser 🔄",
+  "thumb": {
+    "big": "FREE",
+    "line1": "Permute 3",
+    "line2": "alternative"
+  },
+  "hook_style": "price",
+  "window": "midday",
+  "publish": {
+    "date": "2026-12-08",
+    "time": "11:41"
+  }
+}

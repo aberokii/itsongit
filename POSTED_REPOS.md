@@ -80,9 +80,9 @@ The scout (`pipeline/scout.py`) skips these automatically via `data/posted.json`
 | 73 | [darktable-org/darktable](https://github.com/darktable-org/darktable) | 074-darktable | PHOTOS | scheduled | 2026-11-03T18:48 |  |
 | 74 | [JunkFood02/Seal](https://github.com/JunkFood02/Seal) | 075-seal | SAVE | scheduled | 2026-11-03T20:08 |  |
 | 75 | [microsoft/PowerToys](https://github.com/microsoft/PowerToys) | 076-powertoys | TOOLS | scheduled | 2026-11-04T18:02 |  |
-| 76 | [opentoonz/opentoonz](https://github.com/opentoonz/opentoonz) | 077-opentoonz | CARTOON | published | 2026-11-04T21:22 | https://www.instagram.com/reel/DfVaTT7jZuv/ |
-| 77 | [Stellarium/stellarium](https://github.com/Stellarium/stellarium) | 078-stellarium | STARS | published | 2026-11-05T17:05 | https://www.instagram.com/reel/DfXhm4Uker_/ |
-| 78 | [mltframework/shotcut](https://github.com/mltframework/shotcut) | 079-shotcut | VIDEO | published | 2026-11-05T20:14 | https://www.instagram.com/reel/DfX3T6dif23/ |
+| 76 | [opentoonz/opentoonz](https://github.com/opentoonz/opentoonz) | 077-opentoonz | CARTOON | scheduled | 2026-11-04T21:21 |  |
+| 77 | [Stellarium/stellarium](https://github.com/Stellarium/stellarium) | 078-stellarium | STARS | scheduled | 2026-11-05T17:01 |  |
+| 78 | [mltframework/shotcut](https://github.com/mltframework/shotcut) | 079-shotcut | VIDEO | scheduled | 2026-11-05T20:13 |  |
 | 79 | [saber-notes/saber](https://github.com/saber-notes/saber) | 080-saber | NOTES | published | 2026-11-06T18:24 | https://www.instagram.com/reel/DfaPg9nDUHn/ |
 | 80 | [qarmin/czkawka](https://github.com/qarmin/czkawka) | 081-krokiet | SPACE | published | 2026-11-06T21:19 | https://www.instagram.com/reel/DfajlyZCSM7/ |
 | 81 | [AppFlowy-IO/AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) | 082-appflowy | FLOW | published | 2026-11-07T11:47 | https://www.instagram.com/reel/DfcG499AqnU/ |
@@ -177,6 +177,9 @@ The scout (`pipeline/scout.py`) skips these automatically via `data/posted.json`
 | 170 | [fr3ts0n/AndrOBD](https://github.com/fr3ts0n/AndrOBD) | 173-androbd | CAR | published | 2026-12-06T11:44 | https://www.instagram.com/reel/DgmxlRKOaX6/ |
 | 171 | [immich-app/immich](https://github.com/immich-app/immich) | 174-immich | PHOTOS | published | 2026-12-06T17:33 | https://www.instagram.com/reel/DgnZh_hTatH/ |
 | 172 | [breezy-weather/breezy-weather](https://github.com/breezy-weather/breezy-weather) | 175-breezyweather | WEATHER | published | 2026-12-06T20:43 | https://www.instagram.com/reel/DgnvQCfB9i4/ |
-| 173 | [MetrolistGroup/Metrolist](https://github.com/MetrolistGroup/Metrolist) | 176-metrolist | SONGS | scheduled | 2026-12-07T10:52 |  |
-| 174 | [mifi/lossless-cut](https://github.com/mifi/lossless-cut) | 177-losslesscut | CUT | scheduled | 2026-12-07T18:43 |  |
-| 175 | [YARC-Official/YARG](https://github.com/YARC-Official/YARG) | 178-yarg | JAM | scheduled | 2026-12-07T21:37 |  |
+| 173 | [MetrolistGroup/Metrolist](https://github.com/MetrolistGroup/Metrolist) | 176-metrolist | SONGS | published | 2026-12-07T10:53 | https://www.instagram.com/reel/DgpQjDUhK2l/ |
+| 174 | [mifi/lossless-cut](https://github.com/mifi/lossless-cut) | 177-losslesscut | CUT | published | 2026-12-07T18:44 | https://www.instagram.com/reel/DgqGdcfKibZ/ |
+| 175 | [YARC-Official/YARG](https://github.com/YARC-Official/YARG) | 178-yarg | JAM | published | 2026-12-07T21:38 | https://www.instagram.com/reel/DgqaW8lojKi/ |
+| 176 | [VERT-sh/VERT](https://github.com/VERT-sh/VERT) | 179-vert | CONVERT | scheduled | 2026-12-08T10:41 |  |
+| 177 | [SunshineStream/Sunshine](https://github.com/SunshineStream/Sunshine) | 180-sunshine | STREAM | scheduled | 2026-12-08T18:06 |  |
+| 178 | [wger-project/wger](https://github.com/wger-project/wger) | 181-wger | GYM | scheduled | 2026-12-08T20:05 |  |

@@ -1,0 +1,125 @@
+{
+  "repo": "SunshineStream/Sunshine",
+  "name": "Sunshine",
+  "title": "Sunshine: free GeForce NOW alternative",
+  "slot": 1,
+  "keyword": "STREAM",
+  "paid": {
+    "name": "GeForce NOW Performance",
+    "price": "$9.99",
+    "per": "/month",
+    "anchor": "ten",
+    "source": "https://www.nvidia.com/en-us/geforce-now/memberships/"
+  },
+  "icon": "assets/icon.png",
+  "job": "Streams your PC games anywhere",
+  "platforms": [
+    "Windows",
+    "Linux",
+    "Mac"
+  ],
+  "install": "winget install LizardByte.Sunshine",
+  "install_url": "https://sunshine.lizardbyte.dev",
+  "caption": "GeForce NOW charges $9.99/month to stream games to your phone. Sunshine streams the games on your own PC for free 🎮\n\n✅ Stream your gaming PC to a phone, tablet, TV, Steam Deck or laptop\n✅ Low-latency, with AMD, Intel and Nvidia GPU encoding\n✅ Set it up and pair devices from a web page in your browser\n✅ Gamepad support, including PlayStation, Xbox and Switch Pro controllers\n\n💻 Host runs on Windows · Linux · Mac. Play from phones, tablets, TVs and PCs with the free Moonlight app\nℹ️ Unlike GeForce NOW, the games run on your own gaming PC, so you need one (turned on and with a decent GPU) plus the free Moonlight app on the device you play on. GeForce NOW Performance is $9.99/month\n\nComment \"STREAM\" and I'll DM you the link 🔗\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #gaming #pcgaming #moonlight #steamdeck #cloudgaming #freeapps",
+  "dm_pitch": "Sunshine, the free open-source GeForce NOW alternative 🎮",
+  "thumb": {
+    "big": "FREE",
+    "line1": "GeForce NOW",
+    "line2": "alternative"
+  },
+  "format": "story",
+  "topic_arm": "hobby",
+  "demo": {
+    "images": [
+      "assets/moonlight-stream.png",
+      "assets/clients.png"
+    ]
+  },
+  "beats": [
+    {
+      "say": "If you own a gaming PC and still pay for GeForce NOW, stop scrolling.",
+      "scene": "slam",
+      "text": "Own a gaming PC?",
+      "sub": "Stop paying for GeForce NOW",
+      "accent": "gaming",
+      "tone": "neg",
+      "mood": "shock"
+    },
+    {
+      "say": "You're renting a computer for games you already own.",
+      "scene": "character",
+      "text": "Wait, what?! 😳",
+      "mood": "worried",
+      "accent": "renting"
+    },
+    {
+      "say": "GeForce NOW charges ten bucks a month. Sunshine costs nothing.",
+      "scene": "versus",
+      "mood": "point",
+      "select": "nothing"
+    },
+    {
+      "say": "Install it on your PC, then play on your phone or TV with the free Moonlight app.",
+      "scene": "app",
+      "image": "assets/moonlight-stream.png",
+      "text": "Your PC → any screen",
+      "mood": "excited",
+      "accent": "free",
+      "select": "phone"
+    },
+    {
+      "say": "But here's the crazy part.",
+      "scene": "character",
+      "text": "Wait for it 👀",
+      "mood": "smug"
+    },
+    {
+      "say": "It works with AMD, Intel and Nvidia cards, plus Xbox and PlayStation controllers.",
+      "scene": "list",
+      "text": "Works with",
+      "items": [
+        {
+          "label": "🖥 AMD · Intel · Nvidia",
+          "anchor": "amd"
+        },
+        {
+          "label": "🎮 Xbox pads",
+          "anchor": "xbox"
+        },
+        {
+          "label": "🎮 PlayStation pads",
+          "anchor": "playstation"
+        }
+      ],
+      "mood": "excited",
+      "select": "cards"
+    },
+    {
+      "say": "Set it all up from a web page.",
+      "scene": "app",
+      "image": "assets/web-ui.png",
+      "text": "Setup in your browser",
+      "mood": "point",
+      "select": "web"
+    },
+    {
+      "say": "It's GeForce NOW, running on the PC you already own.",
+      "scene": "slam",
+      "text": "Your PC, your cloud",
+      "accent": "cloud",
+      "mood": "smug",
+      "select": "own"
+    },
+    {
+      "say": "Comment Stream, and I'll send you the link.",
+      "scene": "cta",
+      "mood": "point"
+    }
+  ],
+  "hook_style": "story",
+  "window": "evening",
+  "publish": {
+    "date": "2026-12-08",
+    "time": "19:06"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "title": "wger: free Strong Pro alternative for your workouts",
+  "video": "FINAL.mp4",
+  "thumbnail": "FINAL_thumbnail.png",
+  "repo_url": "https://github.com/wger-project/wger",
+  "keyword": "GYM",
+  "caption": "Strong Pro charges $29.99/year to build unlimited workout routines. wger does it for free \ud83c\udfcb\ufe0f\n\n\u2705 Build push, pull and legs routines with sets, reps and weights\n\u2705 Gym mode guides every workout and shows your volume and muscles worked\n\u2705 Tracks body weight, measurements and meals too\n\u2705 No subscription, no paywall, no ads, 100% free\n\n\ud83d\udcbb iPhone \u00b7 Android\n\u2139\ufe0f You need a free wger account to sign in (the app can also connect to your own server). Strong's free version works too but is limited to 3 custom routines, and Strong Pro is $29.99/year or $4.99/month (US App Store price)\n\nComment \"GYM\" and I'll DM you the link \ud83d\udd17\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #gym #workout #fitness #fitnessapp #freeapps #techtips",
+  "dm_pitch": "wger, the free open-source workout and fitness tracker \ud83c\udfcb\ufe0f",
+  "install": "Free on the App Store and Google Play",
+  "dm_on_any_comment": true,
+  "follow_gate": true,
+  "slot": 2,
+  "price_source": "https://apps.apple.com/us/app/strong-workout-tracker-gym-log/id464254577",
+  "experiment": {
+    "format": "classic",
+    "hook": "demo",
+    "topic": "subscription",
+    "window": "night"
+  },
+  "idempotencyKey": "b2982477-72d0-411e-be61-4cf82d21f185",
+  "zernio": {
+    "postId": "6b17cab202a015ae127368ad",
+    "status": "scheduled",
+    "scheduledFor": "2026-12-08T20:05:00.000Z",
+    "url": null,
+    "automationId": "6b17cab411049f6ecef8eea6",
+    "slot": 2
+  }
+}
