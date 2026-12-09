@@ -1,0 +1,29 @@
+{
+  "title": "PhotoRec: free EaseUS alternative",
+  "video": "FINAL.mp4",
+  "thumbnail": "FINAL_thumbnail.png",
+  "repo_url": "https://github.com/cgsecurity/testdisk",
+  "keyword": "RECOVER",
+  "caption": "EaseUS charges $99.95/year to recover deleted files. PhotoRec brings back your deleted photos and files for free \ud83d\udcf7\n\n\u2705 Recovers lost photos, videos, documents and archives\n\u2705 Works on SD cards, USB sticks, hard drives and SSDs\n\u2705 Still works if the card was formatted or the file system is damaged\n\u2705 Read-only on your drive, so the recovery can't make things worse\n\n\ud83d\udcbb Windows \u00b7 Mac \u00b7 Linux\n\u2139\ufe0f The interface is simple and old-school (QPhotoRec adds a basic window), and it can't bring back files that were already overwritten. Recovered files don't keep their original names. EaseUS Data Recovery Wizard Pro is $99.95/year (or $69.95 for a single month)\n\nComment \"RECOVER\" and I'll DM you the link \ud83d\udd17\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #datarecovery #photorecovery #sdcard #windows #freeapps #techtips",
+  "dm_pitch": "PhotoRec, the free open-source EaseUS Data Recovery alternative \ud83d\udcf7",
+  "install": "winget install CGSecurity.TestDisk",
+  "dm_on_any_comment": true,
+  "follow_gate": true,
+  "slot": 2,
+  "price_source": "https://www.easeus.com/data-recovery-software/drw-pro.html",
+  "experiment": {
+    "format": "story",
+    "hook": "story",
+    "topic": "utility",
+    "window": "night"
+  },
+  "idempotencyKey": "d33b4be2-09ac-43b0-90c9-89067ffb7eb1",
+  "zernio": {
+    "postId": "6b191dc1e8d1dd149639dfa1",
+    "status": "scheduled",
+    "scheduledFor": "2026-12-09T20:58:00.000Z",
+    "url": null,
+    "automationId": "6b191dc4f4c4142250a7008f",
+    "slot": 2
+  }
+}

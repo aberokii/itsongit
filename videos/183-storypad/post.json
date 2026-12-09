@@ -1,0 +1,29 @@
+{
+  "title": "StoryPad: free Day One alternative",
+  "video": "FINAL.mp4",
+  "thumbnail": "FINAL_thumbnail.png",
+  "repo_url": "https://github.com/theachoem/storypad",
+  "keyword": "DIARY",
+  "caption": "Day One charges $49.99/year to keep a private diary. StoryPad does it for free \ud83d\udcd4\n\n\u2705 Timeline diary with multiple photos on every page\n\u2705 Mood tracker with 45+ emotions and a calendar view\n\u2705 PIN, Face ID or fingerprint lock, data stays on your device\n\u2705 No subscription, no monthly fee, free to download\n\n\ud83d\udcbb iPhone \u00b7 Android\n\u2139\ufe0f A one-time optional \"StoryPad Pro\" purchase adds extras like backgrounds, templates, voice journal and auto backup. Day One's free Basic plan allows 1 photo per entry, and its cheapest paid plan, Silver, is $49.99/year (dayoneapp.com)\n\nComment \"DIARY\" and I'll DM you the link \ud83d\udd17\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #journal #diary #journaling #mentalhealth #freeapps #techtips",
+  "dm_pitch": "StoryPad, the free open-source diary and journal app \ud83d\udcd4",
+  "install": "Download from the App Store or Google Play",
+  "dm_on_any_comment": true,
+  "follow_gate": true,
+  "slot": 1,
+  "price_source": "https://dayoneapp.com/plans/",
+  "experiment": {
+    "format": "classic",
+    "hook": "price",
+    "topic": "subscription",
+    "window": "evening"
+  },
+  "idempotencyKey": "7f64a6ff-4802-4f57-a906-f24f498f40ae",
+  "zernio": {
+    "postId": "6b191c3354152bb3b8c35865",
+    "status": "scheduled",
+    "scheduledFor": "2026-12-09T17:22:00.000Z",
+    "url": null,
+    "automationId": "6b191c3415b8d341028a0880",
+    "slot": 1
+  }
+}

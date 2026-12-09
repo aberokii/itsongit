@@ -83,9 +83,9 @@ The scout (`pipeline/scout.py`) skips these automatically via `data/posted.json`
 | 76 | [opentoonz/opentoonz](https://github.com/opentoonz/opentoonz) | 077-opentoonz | CARTOON | scheduled | 2026-11-04T21:21 |  |
 | 77 | [Stellarium/stellarium](https://github.com/Stellarium/stellarium) | 078-stellarium | STARS | scheduled | 2026-11-05T17:01 |  |
 | 78 | [mltframework/shotcut](https://github.com/mltframework/shotcut) | 079-shotcut | VIDEO | scheduled | 2026-11-05T20:13 |  |
-| 79 | [saber-notes/saber](https://github.com/saber-notes/saber) | 080-saber | NOTES | published | 2026-11-06T18:24 | https://www.instagram.com/reel/DfaPg9nDUHn/ |
-| 80 | [qarmin/czkawka](https://github.com/qarmin/czkawka) | 081-krokiet | SPACE | published | 2026-11-06T21:19 | https://www.instagram.com/reel/DfajlyZCSM7/ |
-| 81 | [AppFlowy-IO/AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) | 082-appflowy | FLOW | published | 2026-11-07T11:47 | https://www.instagram.com/reel/DfcG499AqnU/ |
+| 79 | [saber-notes/saber](https://github.com/saber-notes/saber) | 080-saber | NOTES | scheduled | 2026-11-06T18:23 |  |
+| 80 | [qarmin/czkawka](https://github.com/qarmin/czkawka) | 081-krokiet | SPACE | scheduled | 2026-11-06T21:18 |  |
+| 81 | [AppFlowy-IO/AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) | 082-appflowy | FLOW | scheduled | 2026-11-07T11:46 |  |
 | 82 | [proginosko/LeechBlockNG](https://github.com/proginosko/LeechBlockNG) | 083-leechblock | FOCUS | published | 2026-11-07T18:49 | https://www.instagram.com/reel/Dfc3O06D2_r/ |
 | 83 | [obsproject/obs-studio](https://github.com/obsproject/obs-studio) | 084-obs | STREAM | published | 2026-11-07T21:49 | https://www.instagram.com/reel/DfdLxHnHJR4/ |
 | 84 | [blender/blender](https://github.com/blender/blender) | 085-blender | RENDER | published | 2026-11-08T17:54 | https://www.instagram.com/reel/DffVq3AjGWs/ |
@@ -180,6 +180,9 @@ The scout (`pipeline/scout.py`) skips these automatically via `data/posted.json`
 | 173 | [MetrolistGroup/Metrolist](https://github.com/MetrolistGroup/Metrolist) | 176-metrolist | SONGS | published | 2026-12-07T10:53 | https://www.instagram.com/reel/DgpQjDUhK2l/ |
 | 174 | [mifi/lossless-cut](https://github.com/mifi/lossless-cut) | 177-losslesscut | CUT | published | 2026-12-07T18:44 | https://www.instagram.com/reel/DgqGdcfKibZ/ |
 | 175 | [YARC-Official/YARG](https://github.com/YARC-Official/YARG) | 178-yarg | JAM | published | 2026-12-07T21:38 | https://www.instagram.com/reel/DgqaW8lojKi/ |
-| 176 | [VERT-sh/VERT](https://github.com/VERT-sh/VERT) | 179-vert | CONVERT | scheduled | 2026-12-08T10:41 |  |
-| 177 | [SunshineStream/Sunshine](https://github.com/SunshineStream/Sunshine) | 180-sunshine | STREAM | scheduled | 2026-12-08T18:06 |  |
-| 178 | [wger-project/wger](https://github.com/wger-project/wger) | 181-wger | GYM | scheduled | 2026-12-08T20:05 |  |
+| 176 | [VERT-sh/VERT](https://github.com/VERT-sh/VERT) | 179-vert | CONVERT | published | 2026-12-08T10:42 | https://www.instagram.com/reel/Dgr0Fy-y1XK/ |
+| 177 | [SunshineStream/Sunshine](https://github.com/SunshineStream/Sunshine) | 180-sunshine | STREAM | published | 2026-12-08T18:07 | https://www.instagram.com/reel/DgsnAdNRIv0/ |
+| 178 | [wger-project/wger](https://github.com/wger-project/wger) | 181-wger | GYM | published | 2026-12-08T20:06 | https://www.instagram.com/reel/Dgs0oP1Bl0q/ |
+| 179 | [sdatkinson/NeuralAmpModelerPlugin](https://github.com/sdatkinson/NeuralAmpModelerPlugin) | 182-nam | AMP | scheduled | 2026-12-09T10:06 |  |
+| 180 | [theachoem/storypad](https://github.com/theachoem/storypad) | 183-storypad | DIARY | scheduled | 2026-12-09T17:22 |  |
+| 181 | [cgsecurity/testdisk](https://github.com/cgsecurity/testdisk) | 184-photorec | RECOVER | scheduled | 2026-12-09T20:58 |  |

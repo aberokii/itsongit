@@ -1,0 +1,95 @@
+{
+  "repo": "theachoem/storypad",
+  "name": "StoryPad",
+  "title": "StoryPad: free Day One alternative",
+  "slot": 1,
+  "keyword": "DIARY",
+  "topic_arm": "subscription",
+  "paid": {
+    "name": "Day One Silver",
+    "price": "$49.99",
+    "per": "/year",
+    "anchor": "fifty",
+    "source": "https://dayoneapp.com/plans/"
+  },
+  "icon": "assets/icon.png",
+  "hook": "Day One charges you fifty bucks a year to keep a private diary on your phone. This app does it for free.",
+  "job": "Keeps your private diary",
+  "platforms": [
+    "iPhone",
+    "Android"
+  ],
+  "features": [
+    {
+      "intro": "It's a diary that lives on a timeline.",
+      "say": "Write entries, add photos to every page, and scroll back through your life.",
+      "images": [
+        "assets/timeline.jpg",
+        "assets/entry-phone.jpg"
+      ],
+      "swap_anchor": "photos",
+      "chips": [
+        {
+          "label": "Timeline",
+          "anchor": "scroll"
+        },
+        {
+          "label": "📷 Photos",
+          "anchor": "photos"
+        }
+      ]
+    },
+    {
+      "say": "Track your mood with forty five emotions, and see them all on a calendar.",
+      "images": [
+        "assets/mood-phone.jpg"
+      ],
+      "chips": [
+        {
+          "label": "😊 45 emotions",
+          "anchor": "emotions"
+        },
+        {
+          "label": "Mood calendar",
+          "anchor": "calendar"
+        }
+      ]
+    }
+  ],
+  "demo": {
+    "images": [
+      "assets/timeline-phone.jpg",
+      "assets/mood-phone.jpg"
+    ]
+  },
+  "nolist": [
+    {
+      "say": "No subscription.",
+      "label": "Subscription"
+    },
+    {
+      "say": "No monthly fee.",
+      "label": "Monthly fee"
+    },
+    {
+      "say": "No cloud needed.",
+      "label": "Cloud"
+    }
+  ],
+  "install": "Download from the App Store or Google Play",
+  "install_line": "It's free on iPhone and Android, on the App Store and Google Play.",
+  "install_url": "https://storypad.me/",
+  "caption": "Day One charges $49.99/year to keep a private diary. StoryPad does it for free 📔\n\n✅ Timeline diary with multiple photos on every page\n✅ Mood tracker with 45+ emotions and a calendar view\n✅ PIN, Face ID or fingerprint lock, data stays on your device\n✅ No subscription, no monthly fee, free to download\n\n💻 iPhone · Android\nℹ️ A one-time optional \"StoryPad Pro\" purchase adds extras like backgrounds, templates, voice journal and auto backup. Day One's free Basic plan allows 1 photo per entry, and its cheapest paid plan, Silver, is $49.99/year (dayoneapp.com)\n\nComment \"DIARY\" and I'll DM you the link 🔗\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #journal #diary #journaling #mentalhealth #freeapps #techtips",
+  "dm_pitch": "StoryPad, the free open-source diary and journal app 📔",
+  "thumb": {
+    "big": "FREE",
+    "line1": "Day One",
+    "line2": "alternative"
+  },
+  "hook_style": "price",
+  "window": "evening",
+  "publish": {
+    "date": "2026-12-09",
+    "time": "18:22"
+  }
+}

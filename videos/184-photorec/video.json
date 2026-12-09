@@ -1,0 +1,123 @@
+{
+  "repo": "cgsecurity/testdisk",
+  "name": "PhotoRec",
+  "title": "PhotoRec: free EaseUS alternative",
+  "slot": 2,
+  "keyword": "RECOVER",
+  "paid": {
+    "name": "EaseUS Data Recovery Pro",
+    "price": "$99.95",
+    "per": "/year",
+    "anchor": "hundred",
+    "source": "https://www.easeus.com/data-recovery-software/drw-pro.html"
+  },
+  "icon": "assets/icon.png",
+  "job": "Brings back deleted photos",
+  "platforms": [
+    "Windows",
+    "Mac",
+    "Linux"
+  ],
+  "install": "winget install CGSecurity.TestDisk",
+  "install_url": "https://www.cgsecurity.org/wiki/TestDisk_Download",
+  "caption": "EaseUS charges $99.95/year to recover deleted files. PhotoRec brings back your deleted photos and files for free 📷\n\n✅ Recovers lost photos, videos, documents and archives\n✅ Works on SD cards, USB sticks, hard drives and SSDs\n✅ Still works if the card was formatted or the file system is damaged\n✅ Read-only on your drive, so the recovery can't make things worse\n\n💻 Windows · Mac · Linux\nℹ️ The interface is simple and old-school (QPhotoRec adds a basic window), and it can't bring back files that were already overwritten. Recovered files don't keep their original names. EaseUS Data Recovery Wizard Pro is $99.95/year (or $69.95 for a single month)\n\nComment \"RECOVER\" and I'll DM you the link 🔗\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #datarecovery #photorecovery #sdcard #windows #freeapps #techtips",
+  "dm_pitch": "PhotoRec, the free open-source EaseUS Data Recovery alternative 📷",
+  "thumb": {
+    "big": "FREE",
+    "line1": "EaseUS",
+    "line2": "alternative"
+  },
+  "format": "story",
+  "topic_arm": "utility",
+  "demo": {
+    "images": [
+      "assets/qphotorec-drive.png",
+      "assets/photorec-found.png"
+    ]
+  },
+  "beats": [
+    {
+      "say": "Deleted your photos by accident? Don't pay a hundred bucks.",
+      "scene": "slam",
+      "text": "Deleted your photos?",
+      "sub": "Don't pay $100",
+      "accent": "photos",
+      "tone": "neg",
+      "mood": "shock"
+    },
+    {
+      "say": "Breathe. They're probably still there.",
+      "scene": "character",
+      "text": "They're still there 😮",
+      "mood": "worried",
+      "accent": "still"
+    },
+    {
+      "say": "EaseUS charges a hundred bucks a year. PhotoRec costs nothing.",
+      "scene": "versus",
+      "mood": "point",
+      "select": "nothing"
+    },
+    {
+      "say": "Pick your SD card, USB stick or hard drive, and hit search.",
+      "scene": "app",
+      "image": "assets/qphotorec-drive.png",
+      "text": "Pick a drive → Search",
+      "mood": "point",
+      "select": "card",
+      "accent": "search"
+    },
+    {
+      "say": "It digs up photos, videos and documents, even from a card you formatted.",
+      "scene": "app",
+      "image": "assets/photorec-found.png",
+      "text": "982 files found",
+      "mood": "excited",
+      "accent": "formatted",
+      "select": "photos"
+    },
+    {
+      "say": "And here's the best part.",
+      "scene": "character",
+      "text": "Wait for it 👀",
+      "mood": "smug"
+    },
+    {
+      "say": "It only reads your drive, so it can't make things worse.",
+      "scene": "slam",
+      "text": "Read-only",
+      "sub": "It can't make things worse",
+      "accent": "worse",
+      "mood": "smug",
+      "select": "reads"
+    },
+    {
+      "say": "It knows more than four hundred and eighty file types.",
+      "scene": "counter",
+      "from": 0,
+      "to": 480,
+      "suffix": "+",
+      "label": "file types",
+      "mood": "excited",
+      "select": "file"
+    },
+    {
+      "say": "It's an undo button for your memory card.",
+      "scene": "slam",
+      "text": "Undo for your SD card",
+      "accent": "Undo",
+      "mood": "smug"
+    },
+    {
+      "say": "Comment Recover, and I'll send you the link.",
+      "scene": "cta",
+      "mood": "point"
+    }
+  ],
+  "hook_style": "story",
+  "window": "night",
+  "publish": {
+    "date": "2026-12-09",
+    "time": "21:58"
+  }
+}

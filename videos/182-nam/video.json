@@ -1,0 +1,123 @@
+{
+  "repo": "sdatkinson/NeuralAmpModelerPlugin",
+  "name": "Neural Amp Modeler",
+  "title": "Neural Amp Modeler: free Neural DSP alternative",
+  "slot": 0,
+  "keyword": "AMP",
+  "paid": {
+    "name": "Neural DSP Archetype",
+    "price": "€55",
+    "per": " one-time",
+    "anchor": "fifty",
+    "source": "https://neuraldsp.com/plugins/archetype-tom-morello"
+  },
+  "icon": "assets/icon.png",
+  "job": "Turns your PC into guitar amps",
+  "platforms": [
+    "Windows",
+    "Mac"
+  ],
+  "install": "Download the free Gateway installer",
+  "install_url": "https://neuralampmodeler.com/users",
+  "caption": "Neural DSP's Archetype amp plugins start at €55, and most cost €99 or more. Neural Amp Modeler plays real amp captures for free 🎸\n\n✅ Models of real guitar amps and pedals, made with neural networks\n✅ Thousands of free amp captures to download on TONE3000\n✅ Built-in noise gate, bass/middle/treble EQ and cabinet (IR) loading\n✅ A free plugin for your DAW, or the standalone app\n\n💻 Windows · Mac (Linux has a separate free LV2 plugin)\nℹ️ You need an audio interface to plug your guitar into your computer. The free installer is the \"Gateway\" build on the NAM site. Neural DSP Archetype: Tom Morello is €55 one-time\n\nComment \"AMP\" and I'll DM you the link 🔗\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #guitar #guitarist #ampsim #homerecording #musicproduction #freeapps",
+  "dm_pitch": "Neural Amp Modeler, the free open-source Neural DSP alternative 🎸",
+  "thumb": {
+    "big": "FREE",
+    "line1": "Neural DSP",
+    "line2": "alternative"
+  },
+  "format": "story",
+  "topic_arm": "hobby",
+  "demo": {
+    "images": [
+      "assets/gateway-ui.png",
+      "assets/tone3000-captures.png"
+    ]
+  },
+  "beats": [
+    {
+      "say": "Guitarists, there's a free plugin that sounds like real amps, and nobody talks about it.",
+      "scene": "slam",
+      "text": "Real amps. Free.",
+      "sub": "and nobody talks about it",
+      "accent": "free",
+      "tone": "neg",
+      "mood": "shock"
+    },
+    {
+      "say": "Wait, real amps? For free?",
+      "scene": "character",
+      "text": "Real amps?! Free?! 🎸",
+      "mood": "shock"
+    },
+    {
+      "say": "Neural DSP plugins start at fifty five euros. NAM costs nothing.",
+      "scene": "versus",
+      "mood": "point",
+      "select": "nothing"
+    },
+    {
+      "say": "It uses AI to copy real amps and pedals, then you play through them.",
+      "scene": "app",
+      "image": "assets/gateway-ui.png",
+      "text": "Real amp, as a plugin",
+      "mood": "excited",
+      "accent": "real",
+      "select": "pedals"
+    },
+    {
+      "say": "But here's the crazy part.",
+      "scene": "character",
+      "text": "Wait for it 👀",
+      "mood": "smug"
+    },
+    {
+      "say": "Guitarists share thousands of free amp captures online, from Fender to Mesa.",
+      "scene": "app",
+      "image": "assets/tone3000-captures.png",
+      "text": "Thousands of free tones",
+      "mood": "excited",
+      "accent": "thousands",
+      "select": "Fender"
+    },
+    {
+      "say": "It has a noise gate, EQ, and loads your own speaker cabinet.",
+      "scene": "list",
+      "text": "Built in",
+      "items": [
+        {
+          "label": "Noise gate",
+          "anchor": "gate"
+        },
+        {
+          "label": "EQ",
+          "anchor": "eq"
+        },
+        {
+          "label": "Cabinet IRs",
+          "anchor": "cabinet"
+        }
+      ],
+      "mood": "point"
+    },
+    {
+      "say": "It's a wall of amps, inside your laptop.",
+      "scene": "slam",
+      "text": "A wall of amps",
+      "accent": "amps",
+      "mood": "smug",
+      "select": "laptop"
+    },
+    {
+      "say": "Comment Amp, and I'll send you the link.",
+      "scene": "cta",
+      "mood": "point"
+    }
+  ],
+  "hook_style": "story",
+  "window": "midday",
+  "publish": {
+    "date": "2026-12-09",
+    "time": "11:06"
+  }
+}
