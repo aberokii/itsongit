@@ -1,0 +1,124 @@
+{
+  "repo": "fxsound2/fxsound-app",
+  "name": "FxSound",
+  "title": "FxSound: free Boom 3D alternative",
+  "slot": 1,
+  "keyword": "SOUND",
+  "paid": {
+    "name": "Boom 3D",
+    "price": "$49.99",
+    "per": "",
+    "anchor": "fifty",
+    "source": "https://www.globaldelight.com/boom/pricing"
+  },
+  "icon": "assets/icon.png",
+  "job": "Makes your PC sound louder",
+  "platforms": [
+    "Windows"
+  ],
+  "install": "winget install FxSound.FxSound",
+  "install_url": "https://www.fxsound.com/download",
+  "caption": "Boom 3D costs $49.99 to make your PC sound better. FxSound boosts your volume, bass and clarity for free 🔊\n\n✅ Boosts volume without the distortion\n✅ Bass boost, clarity and surround sliders\n✅ Equalizer plus presets you can save and switch\n✅ Works system-wide, so music, videos and games all get it\n\n💻 Windows\nℹ️ FxSound installs its own virtual audio driver and only runs on Windows. It shapes and boosts the sound you have, so it can't turn weak speakers into great ones. Boom 3D for Windows lists at $49.99 (on sale for $25 right now) and only offers a 15-day free trial\n\nComment \"SOUND\" and I'll DM you the link 🔗\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #windows #audio #equalizer #bassboost #freeapps #techtips",
+  "dm_pitch": "FxSound, the free open-source Boom 3D alternative 🔊",
+  "thumb": {
+    "big": "FREE",
+    "line1": "Boom 3D",
+    "line2": "alternative"
+  },
+  "format": "story",
+  "topic_arm": "utility",
+  "demo": {
+    "images": [
+      "assets/fxsound-main.png",
+      "assets/fxsound-eq.png"
+    ]
+  },
+  "beats": [
+    {
+      "say": "If your PC sounds quiet and flat, this free app fixes it.",
+      "scene": "slam",
+      "text": "PC too quiet?",
+      "sub": "This free app fixes it",
+      "accent": "free",
+      "tone": "neg",
+      "mood": "shock"
+    },
+    {
+      "say": "Wait, louder? Without new speakers?",
+      "scene": "character",
+      "text": "No new speakers?! 🔊",
+      "mood": "shock",
+      "accent": "louder"
+    },
+    {
+      "say": "Boom 3D costs fifty bucks. FxSound costs nothing.",
+      "scene": "versus",
+      "mood": "point",
+      "select": "nothing"
+    },
+    {
+      "say": "Turn up bass, clarity and surround with simple sliders.",
+      "scene": "app",
+      "image": "assets/fxsound-main.png",
+      "text": "Bass · Clarity · Surround",
+      "mood": "excited",
+      "accent": "bass",
+      "select": "sliders"
+    },
+    {
+      "say": "And it gets better.",
+      "scene": "character",
+      "text": "Wait for it 👀",
+      "mood": "smug"
+    },
+    {
+      "say": "It works everywhere, so music, videos and games all sound better.",
+      "scene": "list",
+      "text": "Everything sounds better",
+      "items": [
+        {
+          "label": "🎵 Music",
+          "anchor": "music"
+        },
+        {
+          "label": "🎬 Videos",
+          "anchor": "videos"
+        },
+        {
+          "label": "🎮 Games",
+          "anchor": "games"
+        }
+      ],
+      "select": "everywhere"
+    },
+    {
+      "say": "There's a full equalizer, plus presets you can save.",
+      "scene": "app",
+      "image": "assets/fxsound-eq.png",
+      "text": "31-band equalizer",
+      "mood": "point",
+      "accent": "full",
+      "select": "presets"
+    },
+    {
+      "say": "They sold it for over twenty years. Now it's free and open source.",
+      "scene": "slam",
+      "text": "Sold for 20 years",
+      "sub": "Now it's free",
+      "accent": "free",
+      "mood": "smug",
+      "select": "sold"
+    },
+    {
+      "say": "Comment Sound, and I'll send you the link.",
+      "scene": "cta",
+      "mood": "point"
+    }
+  ],
+  "hook_style": "story",
+  "window": "evening",
+  "publish": {
+    "date": "2026-12-10",
+    "time": "18:16"
+  }
+}

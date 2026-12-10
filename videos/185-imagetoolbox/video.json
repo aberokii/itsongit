@@ -1,0 +1,113 @@
+{
+  "repo": "T8RIN/ImageToolbox",
+  "name": "Image Toolbox",
+  "title": "Image Toolbox: free Canva Pro background remover alternative",
+  "slot": 0,
+  "keyword": "CUTOUT",
+  "topic_arm": "subscription",
+  "paid": {
+    "name": "Canva Pro",
+    "price": "$144",
+    "per": "/year",
+    "anchor": "hundred",
+    "source": "https://www.canva.com/pricing/"
+  },
+  "icon": "assets/icon512.png",
+  "hook": "Canva Pro charges a hundred and forty four dollars a year to cut out backgrounds. This app does it for free.",
+  "job": "Cuts out any photo background",
+  "platforms": [
+    "Android"
+  ],
+  "features": [
+    {
+      "intro": "It cuts the background out for you.",
+      "say": "Open Background Remover, then erase by hand, or tap Auto.",
+      "images": [
+        "assets/tools.png",
+        "assets/resize.png"
+      ],
+      "swap_anchor": "auto",
+      "chips": [
+        {
+          "label": "✂️ Background Remover",
+          "anchor": "Background"
+        },
+        {
+          "label": "Auto",
+          "anchor": "auto"
+        }
+      ]
+    },
+    {
+      "say": "Shrink photos with a quality slider, or to an exact size in kilobytes.",
+      "images": [
+        "assets/resize.png"
+      ],
+      "chips": [
+        {
+          "label": "🗜 Shrink photos",
+          "anchor": "Shrink"
+        },
+        {
+          "label": "Exact size",
+          "anchor": "kilobytes"
+        }
+      ]
+    },
+    {
+      "say": "It also does filters, collages, and editing or deleting EXIF data.",
+      "images": [
+        "assets/tools.png"
+      ],
+      "chips": [
+        {
+          "label": "🎨 Filters",
+          "anchor": "filters"
+        },
+        {
+          "label": "Collages",
+          "anchor": "collages"
+        },
+        {
+          "label": "EXIF",
+          "anchor": "EXIF"
+        }
+      ]
+    }
+  ],
+  "demo": {
+    "images": [
+      "assets/resize.png",
+      "assets/tools.png"
+    ]
+  },
+  "nolist": [
+    {
+      "say": "No subscription.",
+      "label": "Subscription"
+    },
+    {
+      "say": "No watermark.",
+      "label": "Watermark"
+    },
+    {
+      "say": "No account.",
+      "label": "Account"
+    }
+  ],
+  "install": "Download from Google Play",
+  "install_url": "https://play.google.com/store/apps/details?id=ru.tech.imageresizershrinker",
+  "caption": "Canva Pro charges $144/year to cut out backgrounds. Image Toolbox does it for free ✂️\n\n✅ Background Remover: erase by hand, or tap Auto\n✅ Shrink photos with a quality slider or to an exact size in KB\n✅ Filters, collages, and EXIF editing in the same app\n✅ No subscription, no account, 100% free\n\n💻 Android\nℹ️ Android only. The Google Play build includes Google analytics and crash reporting; the F-Droid and GitHub builds don't. Canva Pro is $144/year list price (Canva US pricing)\n\nComment \"CUTOUT\" and I'll DM you the link 🔗\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #android #photoediting #backgroundremover #freeapps #androidapps #techtips",
+  "dm_pitch": "Image Toolbox, the free open-source photo background remover ✂️",
+  "thumb": {
+    "big": "FREE",
+    "line1": "Canva Pro",
+    "line2": "alternative"
+  },
+  "hook_style": "demo",
+  "window": "midday",
+  "publish": {
+    "date": "2026-12-10",
+    "time": "12:02"
+  }
+}

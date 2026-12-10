@@ -1,0 +1,29 @@
+{
+  "title": "FxSound: free Boom 3D alternative",
+  "video": "FINAL.mp4",
+  "thumbnail": "FINAL_thumbnail.png",
+  "repo_url": "https://github.com/fxsound2/fxsound-app",
+  "keyword": "SOUND",
+  "caption": "Boom 3D costs $49.99 to make your PC sound better. FxSound boosts your volume, bass and clarity for free \ud83d\udd0a\n\n\u2705 Boosts volume without the distortion\n\u2705 Bass boost, clarity and surround sliders\n\u2705 Equalizer plus presets you can save and switch\n\u2705 Works system-wide, so music, videos and games all get it\n\n\ud83d\udcbb Windows\n\u2139\ufe0f FxSound installs its own virtual audio driver and only runs on Windows. It shapes and boosts the sound you have, so it can't turn weak speakers into great ones. Boom 3D for Windows lists at $49.99 (on sale for $25 right now) and only offers a 15-day free trial\n\nComment \"SOUND\" and I'll DM you the link \ud83d\udd17\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #windows #audio #equalizer #bassboost #freeapps #techtips",
+  "dm_pitch": "FxSound, the free open-source Boom 3D alternative \ud83d\udd0a",
+  "install": "winget install FxSound.FxSound",
+  "dm_on_any_comment": true,
+  "follow_gate": true,
+  "slot": 1,
+  "price_source": "https://www.globaldelight.com/boom/pricing",
+  "experiment": {
+    "format": "story",
+    "hook": "story",
+    "topic": "utility",
+    "window": "evening"
+  },
+  "idempotencyKey": "41482c9c-3094-4a1c-8df1-420575413aec",
+  "zernio": {
+    "postId": "6b1a6c7b71b9efab1d5c36ab",
+    "status": "scheduled",
+    "scheduledFor": "2026-12-10T17:16:00.000Z",
+    "url": null,
+    "automationId": "6b1a6c7d67ea1ec59832f5cb",
+    "slot": 1
+  }
+}

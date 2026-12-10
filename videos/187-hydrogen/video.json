@@ -1,0 +1,112 @@
+{
+  "repo": "hydrogen-music/hydrogen",
+  "name": "Hydrogen",
+  "title": "Hydrogen: free EZdrummer alternative for drum beats",
+  "slot": 2,
+  "keyword": "DRUMS",
+  "topic_arm": "hobby",
+  "paid": {
+    "name": "EZdrummer 3",
+    "price": "$179",
+    "per": " one-time",
+    "anchor": "hundred",
+    "source": "https://www.toontrack.com/product/ezdrummer-3/"
+  },
+  "icon": "assets/icon256.png",
+  "hook": "EZdrummer charges you a hundred and seventy nine dollars to program drums for your songs. This app does it for free.",
+  "job": "Programs drum beats for songs",
+  "platforms": [
+    "Mac",
+    "Windows",
+    "Linux"
+  ],
+  "features": [
+    {
+      "intro": "You build beats on a grid.",
+      "say": "Click drum notes into a pattern, then chain patterns into a full song.",
+      "images": [
+        "assets/pattern.png",
+        "assets/song.png"
+      ],
+      "swap_anchor": "song",
+      "chips": [
+        {
+          "label": "🥁 Pattern grid",
+          "anchor": "pattern"
+        },
+        {
+          "label": "Full song",
+          "anchor": "song"
+        }
+      ]
+    },
+    {
+      "say": "A built-in mixer gives every drum its own fader, plus effects.",
+      "images": [
+        "assets/mixer.png"
+      ],
+      "chips": [
+        {
+          "label": "🎚 Mixer",
+          "anchor": "mixer"
+        },
+        {
+          "label": "Effects",
+          "anchor": "effects"
+        }
+      ]
+    },
+    {
+      "say": "Download free drumkits in the app, and tweak each sample.",
+      "images": [
+        "assets/soundlibrary.png",
+        "assets/sample-editor.png"
+      ],
+      "swap_anchor": "sample",
+      "chips": [
+        {
+          "label": "🥁 Free drumkits",
+          "anchor": "drumkits"
+        },
+        {
+          "label": "Sample editor",
+          "anchor": "sample"
+        }
+      ]
+    }
+  ],
+  "demo": {
+    "images": [
+      "assets/pattern.png",
+      "assets/song.png"
+    ]
+  },
+  "nolist": [
+    {
+      "say": "No subscription.",
+      "label": "Subscription"
+    },
+    {
+      "say": "No license key.",
+      "label": "License key"
+    },
+    {
+      "say": "No paid add-ons.",
+      "label": "Paid add-ons"
+    }
+  ],
+  "install": "Download from GitHub Releases",
+  "caption": "EZdrummer 3 charges $179 to program drums for your songs. Hydrogen does it for free 🥁\n\n✅ Click drum notes into a pattern grid, then chain patterns into a full song\n✅ Built-in mixer with a fader and effects for every drum\n✅ Download free drumkits inside the app and tweak every sample\n✅ No subscription, no license key, 100% free\n\n💻 Mac · Windows · Linux\nℹ️ Hydrogen is a pattern-based drum machine, so it doesn't ship with EZdrummer's studio-recorded grooves and kits (extra drumkits are free downloads). On Mac the build may need \"Open anyway\" on first launch. EZdrummer 3 is $179 list price, one-time (Toontrack US store)\n\nComment \"DRUMS\" and I'll DM you the link 🔗\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #drums #musicproduction #beatmaker #homestudio #freeapps #techtips",
+  "dm_pitch": "Hydrogen, the free open-source drum machine 🥁",
+  "thumb": {
+    "big": "FREE",
+    "line1": "EZdrummer",
+    "line2": "alternative"
+  },
+  "hook_style": "price",
+  "window": "night",
+  "publish": {
+    "date": "2026-12-10",
+    "time": "21:55"
+  }
+}

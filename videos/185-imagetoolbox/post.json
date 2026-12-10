@@ -1,0 +1,29 @@
+{
+  "title": "Image Toolbox: free Canva Pro background remover alternative",
+  "video": "FINAL.mp4",
+  "thumbnail": "FINAL_thumbnail.png",
+  "repo_url": "https://github.com/T8RIN/ImageToolbox",
+  "keyword": "CUTOUT",
+  "caption": "Canva Pro charges $144/year to cut out backgrounds. Image Toolbox does it for free \u2702\ufe0f\n\n\u2705 Background Remover: erase by hand, or tap Auto\n\u2705 Shrink photos with a quality slider or to an exact size in KB\n\u2705 Filters, collages, and EXIF editing in the same app\n\u2705 No subscription, no account, 100% free\n\n\ud83d\udcbb Android\n\u2139\ufe0f Android only. The Google Play build includes Google analytics and crash reporting; the F-Droid and GitHub builds don't. Canva Pro is $144/year list price (Canva US pricing)\n\nComment \"CUTOUT\" and I'll DM you the link \ud83d\udd17\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #android #photoediting #backgroundremover #freeapps #androidapps #techtips",
+  "dm_pitch": "Image Toolbox, the free open-source photo background remover \u2702\ufe0f",
+  "install": "Download from Google Play",
+  "dm_on_any_comment": true,
+  "follow_gate": true,
+  "slot": 0,
+  "price_source": "https://www.canva.com/pricing/",
+  "experiment": {
+    "format": "classic",
+    "hook": "demo",
+    "topic": "subscription",
+    "window": "midday"
+  },
+  "idempotencyKey": "780978fa-731f-424a-a1ad-9d70a2268783",
+  "zernio": {
+    "postId": "6b1a6c1371b9efab1d5c3542",
+    "status": "scheduled",
+    "scheduledFor": "2026-12-10T11:02:00.000Z",
+    "url": null,
+    "automationId": "6b1a6c157cda5d1262651e13",
+    "slot": 0
+  }
+}

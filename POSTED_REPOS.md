@@ -86,9 +86,9 @@ The scout (`pipeline/scout.py`) skips these automatically via `data/posted.json`
 | 79 | [saber-notes/saber](https://github.com/saber-notes/saber) | 080-saber | NOTES | scheduled | 2026-11-06T18:23 |  |
 | 80 | [qarmin/czkawka](https://github.com/qarmin/czkawka) | 081-krokiet | SPACE | scheduled | 2026-11-06T21:18 |  |
 | 81 | [AppFlowy-IO/AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) | 082-appflowy | FLOW | scheduled | 2026-11-07T11:46 |  |
-| 82 | [proginosko/LeechBlockNG](https://github.com/proginosko/LeechBlockNG) | 083-leechblock | FOCUS | published | 2026-11-07T18:49 | https://www.instagram.com/reel/Dfc3O06D2_r/ |
-| 83 | [obsproject/obs-studio](https://github.com/obsproject/obs-studio) | 084-obs | STREAM | published | 2026-11-07T21:49 | https://www.instagram.com/reel/DfdLxHnHJR4/ |
-| 84 | [blender/blender](https://github.com/blender/blender) | 085-blender | RENDER | published | 2026-11-08T17:54 | https://www.instagram.com/reel/DffVq3AjGWs/ |
+| 82 | [proginosko/LeechBlockNG](https://github.com/proginosko/LeechBlockNG) | 083-leechblock | FOCUS | scheduled | 2026-11-07T18:48 |  |
+| 83 | [obsproject/obs-studio](https://github.com/obsproject/obs-studio) | 084-obs | STREAM | scheduled | 2026-11-07T21:48 |  |
+| 84 | [blender/blender](https://github.com/blender/blender) | 085-blender | RENDER | scheduled | 2026-11-08T17:53 |  |
 | 85 | [syncthing/syncthing](https://github.com/syncthing/syncthing) | 086-syncthing | SYNC | published | 2026-11-08T21:03 | https://www.instagram.com/reel/DffrS9wFA3S/ |
 | 86 | [janhq/jan](https://github.com/janhq/jan) | 087-jan | OFFLINE | published | 2026-11-09T17:59 | https://www.instagram.com/reel/Dfh7C_2CEVQ/ |
 | 87 | [HandBrake/HandBrake](https://github.com/HandBrake/HandBrake) | 088-handbrake | SHRINK | published | 2026-11-09T21:21 | https://www.instagram.com/reel/DfiSKQCn9Nr/ |
@@ -183,6 +183,9 @@ The scout (`pipeline/scout.py`) skips these automatically via `data/posted.json`
 | 176 | [VERT-sh/VERT](https://github.com/VERT-sh/VERT) | 179-vert | CONVERT | published | 2026-12-08T10:42 | https://www.instagram.com/reel/Dgr0Fy-y1XK/ |
 | 177 | [SunshineStream/Sunshine](https://github.com/SunshineStream/Sunshine) | 180-sunshine | STREAM | published | 2026-12-08T18:07 | https://www.instagram.com/reel/DgsnAdNRIv0/ |
 | 178 | [wger-project/wger](https://github.com/wger-project/wger) | 181-wger | GYM | published | 2026-12-08T20:06 | https://www.instagram.com/reel/Dgs0oP1Bl0q/ |
-| 179 | [sdatkinson/NeuralAmpModelerPlugin](https://github.com/sdatkinson/NeuralAmpModelerPlugin) | 182-nam | AMP | scheduled | 2026-12-09T10:06 |  |
-| 180 | [theachoem/storypad](https://github.com/theachoem/storypad) | 183-storypad | DIARY | scheduled | 2026-12-09T17:22 |  |
-| 181 | [cgsecurity/testdisk](https://github.com/cgsecurity/testdisk) | 184-photorec | RECOVER | scheduled | 2026-12-09T20:58 |  |
+| 179 | [sdatkinson/NeuralAmpModelerPlugin](https://github.com/sdatkinson/NeuralAmpModelerPlugin) | 182-nam | AMP | published | 2026-12-09T10:07 | https://www.instagram.com/reel/DguU3-ts3yX/ |
+| 180 | [theachoem/storypad](https://github.com/theachoem/storypad) | 183-storypad | DIARY | published | 2026-12-09T17:24 | https://www.instagram.com/reel/DgvG3tQvQNt/ |
+| 181 | [cgsecurity/testdisk](https://github.com/cgsecurity/testdisk) | 184-photorec | RECOVER | published | 2026-12-09T20:59 | https://www.instagram.com/reel/Dgvfhi4pY7t/ |
+| 182 | [T8RIN/ImageToolbox](https://github.com/T8RIN/ImageToolbox) | 185-imagetoolbox | CUTOUT | scheduled | 2026-12-10T11:02 |  |
+| 183 | [fxsound2/fxsound-app](https://github.com/fxsound2/fxsound-app) | 186-fxsound | SOUND | scheduled | 2026-12-10T17:16 |  |
+| 184 | [hydrogen-music/hydrogen](https://github.com/hydrogen-music/hydrogen) | 187-hydrogen | DRUMS | scheduled | 2026-12-10T20:55 |  |
