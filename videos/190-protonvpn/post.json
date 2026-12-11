@@ -1,0 +1,29 @@
+{
+  "title": "Proton VPN: free NordVPN alternative",
+  "video": "FINAL.mp4",
+  "thumbnail": "FINAL_thumbnail.png",
+  "repo_url": "https://github.com/ProtonVPN/android-app",
+  "keyword": "PROTON",
+  "caption": "NordVPN charges $14.99 a month on its monthly plan. Proton VPN has a free plan with no ads and no data limit \ud83d\udd12\n\n\u2705 Unlimited data, no speed limits, no ads\n\u2705 Strict no-logs policy\n\u2705 Kill switch on the free plan too\n\u2705 The apps are open source on GitHub (4,400+ stars on Android alone)\n\n\ud83d\udcbb Android, iPhone, Windows, Mac, Linux\n\u2139\ufe0f The free plan covers 1 device at a time and servers in 10 countries, and you can't pick which one (it connects you to a free server near you). No streaming or P2P either. Proton sells paid plans too, and its free VPN needs a free Proton account\n\nComment \"PROTON\" and I'll DM you the link \ud83d\udd17\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #vpn #privacy #android #windows #freeapps #techtips",
+  "dm_pitch": "Proton VPN, the free open-source NordVPN alternative \ud83d\udd12",
+  "install": "winget install Proton.ProtonVPN",
+  "dm_on_any_comment": true,
+  "follow_gate": true,
+  "slot": 2,
+  "price_source": "https://nordvpn.com/pricing/",
+  "experiment": {
+    "format": "story",
+    "hook": "story",
+    "topic": "subscription",
+    "window": "night"
+  },
+  "idempotencyKey": "09db8fff-53a3-4ab4-836b-fd0b1220c49a",
+  "zernio": {
+    "postId": "6b1bbe5d015e45961d478b9d",
+    "status": "scheduled",
+    "scheduledFor": "2026-12-11T20:10:00.000Z",
+    "url": null,
+    "automationId": "6b1bbe5f69e648b9b7ad7f5f",
+    "slot": 2
+  }
+}

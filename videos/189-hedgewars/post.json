@@ -1,0 +1,29 @@
+{
+  "title": "Hedgewars: free Worms alternative",
+  "video": "FINAL.mp4",
+  "thumbnail": "FINAL_thumbnail.png",
+  "repo_url": "https://github.com/hedgewars/hw",
+  "keyword": "HOGS",
+  "caption": "Worms W.M.D charges $29.99 to play cartoon artillery battles with friends. Hedgewars does it for free \ud83e\udd94\ud83d\udca5\n\n\u2705 Over 40 weapons: homing bees, explosive rubber ducks, watermelon bombs\n\u2705 Every explosion deforms the terrain, so the map keeps changing\n\u2705 Local and online multiplayer, with optional computer opponents\n\u2705 No subscription, no price tag, 100% free\n\n\ud83d\udcbb Windows \u00b7 Mac \u00b7 Linux\n\u2139\ufe0f Hedgewars is its own game with hedgehogs and its own weapons, not a copy of Worms W.M.D. The official Windows and Mac installers on the site are version 1.0.0 (2019); the source is at 1.0.3. Worms W.M.D is $29.99 list price on Steam (often on sale)\n\nComment \"HOGS\" and I'll DM you the link \ud83d\udd17\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #gaming #worms #hedgewars #freegames #indiegames #freeapps",
+  "dm_pitch": "Hedgewars, the free open-source Worms-style hedgehog game \ud83e\udd94",
+  "install": "Download from the Hedgewars website",
+  "dm_on_any_comment": true,
+  "follow_gate": true,
+  "slot": 1,
+  "price_source": "https://store.steampowered.com/app/327030/Worms_WMD/",
+  "experiment": {
+    "format": "classic",
+    "hook": "demo",
+    "topic": "hobby",
+    "window": "evening"
+  },
+  "idempotencyKey": "069f45ca-e63c-411c-b0ff-7487cf5bb7f1",
+  "zernio": {
+    "postId": "6b1bbe56a62fde66ed2753a4",
+    "status": "scheduled",
+    "scheduledFor": "2026-12-11T18:27:00.000Z",
+    "url": null,
+    "automationId": "6b1bbe5869e648b9b7ad7f5c",
+    "slot": 1
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "repo": "hedgewars/hw",
+  "name": "Hedgewars",
+  "title": "Hedgewars: free Worms alternative",
+  "slot": 1,
+  "keyword": "HOGS",
+  "topic_arm": "hobby",
+  "paid": {
+    "name": "Worms W.M.D",
+    "price": "$29.99",
+    "per": "",
+    "anchor": "thirty",
+    "source": "https://store.steampowered.com/app/327030/Worms_WMD/"
+  },
+  "icon": "assets/icon512.png",
+  "hook": "Worms W.M.D charges you thirty bucks to play cartoon artillery battles with friends. This app does it for free.",
+  "job": "Wage hedgehog wars",
+  "platforms": [
+    "Windows",
+    "Mac",
+    "Linux"
+  ],
+  "demo": {
+    "images": [
+      "assets/demo-ballgun.png",
+      "assets/demo-melon.png"
+    ]
+  },
+  "features": [
+    {
+      "intro": "Hedgehogs, bazookas, and chaos.",
+      "say": "You get over forty weapons, like homing bees, explosive rubber ducks and watermelon bombs.",
+      "images": [
+        "assets/bee.png",
+        "assets/melon.png"
+      ],
+      "swap_anchor": "watermelon",
+      "chips": [
+        {
+          "label": "🐝 Homing bees",
+          "anchor": "bees"
+        },
+        {
+          "label": "🦆 Rubber ducks",
+          "anchor": "ducks"
+        },
+        {
+          "label": "🍉 Melon bombs",
+          "anchor": "watermelon"
+        }
+      ]
+    },
+    {
+      "say": "Every blast takes a chunk out of the map, so the battlefield keeps changing.",
+      "images": [
+        "assets/bazooka.png",
+        "assets/hell.png"
+      ],
+      "swap_anchor": "changing",
+      "chips": [
+        {
+          "label": "💥 Blown-up terrain",
+          "anchor": "chunk"
+        }
+      ]
+    },
+    {
+      "say": "Play locally or online, with computer opponents if you like.",
+      "images": [
+        "assets/forts.png",
+        "assets/hedgeville.png"
+      ],
+      "swap_anchor": "computer",
+      "chips": [
+        {
+          "label": "🌐 Online",
+          "anchor": "online"
+        },
+        {
+          "label": "🤖 Computer players",
+          "anchor": "computer"
+        }
+      ]
+    }
+  ],
+  "nolist": [
+    {
+      "say": "No subscription.",
+      "label": "Subscription"
+    },
+    {
+      "say": "No price tag.",
+      "label": "Price tag"
+    },
+    {
+      "say": "No paid add-ons.",
+      "label": "Paid add-ons"
+    }
+  ],
+  "install": "Download from the Hedgewars website",
+  "install_url": "https://www.hedgewars.org/download.html",
+  "caption": "Worms W.M.D charges $29.99 to play cartoon artillery battles with friends. Hedgewars does it for free 🦔💥\n\n✅ Over 40 weapons: homing bees, explosive rubber ducks, watermelon bombs\n✅ Every explosion deforms the terrain, so the map keeps changing\n✅ Local and online multiplayer, with optional computer opponents\n✅ No subscription, no price tag, 100% free\n\n💻 Windows · Mac · Linux\nℹ️ Hedgewars is its own game with hedgehogs and its own weapons, not a copy of Worms W.M.D. The official Windows and Mac installers on the site are version 1.0.0 (2019); the source is at 1.0.3. Worms W.M.D is $29.99 list price on Steam (often on sale)\n\nComment \"HOGS\" and I'll DM you the link 🔗\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #gaming #worms #hedgewars #freegames #indiegames #freeapps",
+  "dm_pitch": "Hedgewars, the free open-source Worms-style hedgehog game 🦔",
+  "thumb": {
+    "big": "FREE",
+    "line1": "Worms",
+    "line2": "alternative"
+  },
+  "hook_style": "demo",
+  "window": "evening",
+  "publish": {
+    "date": "2026-12-11",
+    "time": "19:27"
+  }
+}

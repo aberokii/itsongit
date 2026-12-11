@@ -1,0 +1,128 @@
+{
+  "repo": "ProtonVPN/android-app",
+  "name": "Proton VPN",
+  "title": "Proton VPN: free NordVPN alternative",
+  "slot": 2,
+  "keyword": "PROTON",
+  "paid": {
+    "name": "NordVPN",
+    "price": "$14.99",
+    "per": "/month",
+    "anchor": "fifteen",
+    "source": "https://nordvpn.com/pricing/"
+  },
+  "icon": "assets/icon.png",
+  "job": "Hides what you do online",
+  "platforms": [
+    "Android",
+    "iPhone",
+    "Windows",
+    "Mac",
+    "Linux"
+  ],
+  "install": "winget install Proton.ProtonVPN",
+  "install_url": "https://protonvpn.com/free-vpn",
+  "caption": "NordVPN charges $14.99 a month on its monthly plan. Proton VPN has a free plan with no ads and no data limit 🔒\n\n✅ Unlimited data, no speed limits, no ads\n✅ Strict no-logs policy\n✅ Kill switch on the free plan too\n✅ The apps are open source on GitHub (4,400+ stars on Android alone)\n\n💻 Android, iPhone, Windows, Mac, Linux\nℹ️ The free plan covers 1 device at a time and servers in 10 countries, and you can't pick which one (it connects you to a free server near you). No streaming or P2P either. Proton sells paid plans too, and its free VPN needs a free Proton account\n\nComment \"PROTON\" and I'll DM you the link 🔗\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #vpn #privacy #android #windows #freeapps #techtips",
+  "dm_pitch": "Proton VPN, the free open-source NordVPN alternative 🔒",
+  "thumb": {
+    "big": "FREE",
+    "line1": "NordVPN",
+    "line2": "alternative"
+  },
+  "format": "story",
+  "topic_arm": "subscription",
+  "demo": {
+    "images": [
+      "assets/p-connect.png",
+      "assets/p-ip.png"
+    ]
+  },
+  "beats": [
+    {
+      "say": "Paying monthly for NordVPN? That's a hundred and eighty bucks a year.",
+      "scene": "slam",
+      "text": "$180 a year",
+      "sub": "for a VPN",
+      "accent": "eighty",
+      "tone": "neg",
+      "mood": "shock"
+    },
+    {
+      "say": "For a VPN? Seriously?",
+      "scene": "character",
+      "text": "$180 for a VPN?! 😭",
+      "mood": "worried"
+    },
+    {
+      "say": "NordVPN charges fifteen bucks a month. Proton VPN's free plan costs nothing.",
+      "scene": "versus",
+      "mood": "point",
+      "select": "nothing"
+    },
+    {
+      "say": "One tap, and you're protected on any public Wi-Fi.",
+      "scene": "app",
+      "image": "assets/p-connect.png",
+      "text": "One tap. Protected.",
+      "mood": "excited",
+      "accent": "tap",
+      "select": "public"
+    },
+    {
+      "say": "No ads, no data limit, and no logs.",
+      "scene": "list",
+      "text": "The free plan",
+      "items": [
+        {
+          "label": "🚫 No ads",
+          "anchor": "ads"
+        },
+        {
+          "label": "♾️ Unlimited data",
+          "anchor": "data"
+        },
+        {
+          "label": "🔒 No logs",
+          "anchor": "logs"
+        }
+      ],
+      "accent": "limit"
+    },
+    {
+      "say": "Wait, it's actually free?",
+      "scene": "character",
+      "text": "Actually free?! 👀",
+      "mood": "shock",
+      "accent": "free"
+    },
+    {
+      "say": "It swaps your IP, so websites can't see where you really are.",
+      "scene": "app",
+      "image": "assets/p-ip.png",
+      "text": "Your IP, hidden",
+      "mood": "point",
+      "accent": "swaps",
+      "select": "websites"
+    },
+    {
+      "say": "It's made by Proton, the Swiss privacy company, and the apps are open source.",
+      "scene": "slam",
+      "text": "Open source",
+      "sub": "Made by Proton in Switzerland",
+      "accent": "open",
+      "mood": "smug",
+      "select": "Swiss"
+    },
+    {
+      "say": "Comment Proton, and I'll send you the link.",
+      "scene": "cta",
+      "mood": "point"
+    }
+  ],
+  "hook_style": "story",
+  "window": "night",
+  "publish": {
+    "date": "2026-12-11",
+    "time": "21:10"
+  }
+}

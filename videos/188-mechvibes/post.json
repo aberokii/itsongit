@@ -1,0 +1,29 @@
+{
+  "title": "Mechvibes: free Klack alternative",
+  "video": "FINAL.mp4",
+  "thumbnail": "FINAL_thumbnail.png",
+  "repo_url": "https://github.com/hainguyents13/mechvibes",
+  "keyword": "KEYS",
+  "caption": "Klack charges $4.99 to make your keyboard sound mechanical. Mechvibes does it for free \u2328\ufe0f\n\n\u2705 Plays a mechanical click on every key and mouse click\n\u2705 10 keyboard sound packs (Cherry MX, Topre) and 4 mouse packs\n\u2705 10 ambient sounds to mix in: rain, forest, ocean waves, coffee shop\n\u2705 Mute everything with one shortcut: Ctrl+Alt+M\n\n\ud83d\udcbb Windows \u00b7 Mac \u00b7 Linux\n\u2139\ufe0f The Mac build is still experimental and not notarized, so the first launch needs a right-click > Open, plus Accessibility and Input Monitoring permission. Klack is Mac-only and costs $4.99 on the Mac App Store\n\nComment \"KEYS\" and I'll DM you the link \ud83d\udd17\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #mechanicalkeyboard #keyboard #asmr #setup #freeapps #techtips",
+  "dm_pitch": "Mechvibes, the free open-source Klack alternative \u2328\ufe0f",
+  "install": "winget install HaiNguyen.Mechvibes",
+  "dm_on_any_comment": true,
+  "follow_gate": true,
+  "slot": 0,
+  "price_source": "https://apps.apple.com/us/app/klack/id6446206067",
+  "experiment": {
+    "format": "story",
+    "hook": "story",
+    "topic": "utility",
+    "window": "midday"
+  },
+  "idempotencyKey": "7e782bad-252a-4602-92d7-98ac52ee045a",
+  "zernio": {
+    "postId": "6b1bbe4f015e45961d478b4e",
+    "status": "scheduled",
+    "scheduledFor": "2026-12-11T11:07:00.000Z",
+    "url": null,
+    "automationId": "6b1bbe51d727084496befcc3",
+    "slot": 0
+  }
+}

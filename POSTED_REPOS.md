@@ -89,10 +89,10 @@ The scout (`pipeline/scout.py`) skips these automatically via `data/posted.json`
 | 82 | [proginosko/LeechBlockNG](https://github.com/proginosko/LeechBlockNG) | 083-leechblock | FOCUS | scheduled | 2026-11-07T18:48 |  |
 | 83 | [obsproject/obs-studio](https://github.com/obsproject/obs-studio) | 084-obs | STREAM | scheduled | 2026-11-07T21:48 |  |
 | 84 | [blender/blender](https://github.com/blender/blender) | 085-blender | RENDER | scheduled | 2026-11-08T17:53 |  |
-| 85 | [syncthing/syncthing](https://github.com/syncthing/syncthing) | 086-syncthing | SYNC | published | 2026-11-08T21:03 | https://www.instagram.com/reel/DffrS9wFA3S/ |
-| 86 | [janhq/jan](https://github.com/janhq/jan) | 087-jan | OFFLINE | published | 2026-11-09T17:59 | https://www.instagram.com/reel/Dfh7C_2CEVQ/ |
+| 85 | [syncthing/syncthing](https://github.com/syncthing/syncthing) | 086-syncthing | SYNC | scheduled | 2026-11-08T21:02 |  |
+| 86 | [janhq/jan](https://github.com/janhq/jan) | 087-jan | OFFLINE | scheduled | 2026-11-09T17:58 |  |
 | 87 | [HandBrake/HandBrake](https://github.com/HandBrake/HandBrake) | 088-handbrake | SHRINK | published | 2026-11-09T21:21 | https://www.instagram.com/reel/DfiSKQCn9Nr/ |
-| 88 | [LMMS/lmms](https://github.com/LMMS/lmms) | 089-lmms | BEATS | published | 2026-11-09T19:42 | https://www.instagram.com/reel/DfiG0m6lDdA/ |
+| 88 | [LMMS/lmms](https://github.com/LMMS/lmms) | 089-lmms | BEATS | publishing | 2026-11-09T19:41 |  |
 | 89 | [valinet/ExplorerPatcher](https://github.com/valinet/ExplorerPatcher) | 090-explorerpatcher | TASKBAR | published | 2026-11-10T10:23 | https://www.instagram.com/reel/DfjrpuvEsRt/ |
 | 90 | [lwouis/alt-tab-macos](https://github.com/lwouis/alt-tab-macos) | 091-alttab | SWITCH | published | 2026-11-10T17:14 | https://www.instagram.com/reel/DfkasaRD-WI/ |
 | 91 | [iSoron/uhabits](https://github.com/iSoron/uhabits) | 092-loophabit | HABIT | published | 2026-11-10T11:48 | https://www.instagram.com/reel/Dfj1bR3D9eS/ |
@@ -186,6 +186,9 @@ The scout (`pipeline/scout.py`) skips these automatically via `data/posted.json`
 | 179 | [sdatkinson/NeuralAmpModelerPlugin](https://github.com/sdatkinson/NeuralAmpModelerPlugin) | 182-nam | AMP | published | 2026-12-09T10:07 | https://www.instagram.com/reel/DguU3-ts3yX/ |
 | 180 | [theachoem/storypad](https://github.com/theachoem/storypad) | 183-storypad | DIARY | published | 2026-12-09T17:24 | https://www.instagram.com/reel/DgvG3tQvQNt/ |
 | 181 | [cgsecurity/testdisk](https://github.com/cgsecurity/testdisk) | 184-photorec | RECOVER | published | 2026-12-09T20:59 | https://www.instagram.com/reel/Dgvfhi4pY7t/ |
-| 182 | [T8RIN/ImageToolbox](https://github.com/T8RIN/ImageToolbox) | 185-imagetoolbox | CUTOUT | scheduled | 2026-12-10T11:02 |  |
-| 183 | [fxsound2/fxsound-app](https://github.com/fxsound2/fxsound-app) | 186-fxsound | SOUND | scheduled | 2026-12-10T17:16 |  |
-| 184 | [hydrogen-music/hydrogen](https://github.com/hydrogen-music/hydrogen) | 187-hydrogen | DRUMS | scheduled | 2026-12-10T20:55 |  |
+| 182 | [T8RIN/ImageToolbox](https://github.com/T8RIN/ImageToolbox) | 185-imagetoolbox | CUTOUT | published | 2026-12-10T11:03 | https://www.instagram.com/reel/DgxAGwgsg2v/ |
+| 183 | [fxsound2/fxsound-app](https://github.com/fxsound2/fxsound-app) | 186-fxsound | SOUND | published | 2026-12-10T17:17 | https://www.instagram.com/reel/Dgxq4xchTzK/ |
+| 184 | [hydrogen-music/hydrogen](https://github.com/hydrogen-music/hydrogen) | 187-hydrogen | DRUMS | published | 2026-12-10T20:56 | https://www.instagram.com/reel/DgyD7tXN0S4/ |
+| 185 | [hainguyents13/mechvibes](https://github.com/hainguyents13/mechvibes) | 188-mechvibes | KEYS | scheduled | 2026-12-11T11:07 |  |
+| 186 | [hedgewars/hw](https://github.com/hedgewars/hw) | 189-hedgewars | HOGS | scheduled | 2026-12-11T18:27 |  |
+| 187 | [ProtonVPN/android-app](https://github.com/ProtonVPN/android-app) | 190-protonvpn | PROTON | scheduled | 2026-12-11T20:10 |  |

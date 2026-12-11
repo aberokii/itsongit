@@ -1,0 +1,126 @@
+{
+  "repo": "hainguyents13/mechvibes",
+  "name": "Mechvibes",
+  "title": "Mechvibes: free Klack alternative",
+  "slot": 0,
+  "keyword": "KEYS",
+  "paid": {
+    "name": "Klack",
+    "price": "$4.99",
+    "per": "",
+    "anchor": "five",
+    "source": "https://apps.apple.com/us/app/klack/id6446206067"
+  },
+  "icon": "assets/icon.png",
+  "job": "Makes keyboards sound clicky",
+  "platforms": [
+    "Windows",
+    "Mac",
+    "Linux"
+  ],
+  "install": "winget install HaiNguyen.Mechvibes",
+  "install_url": "https://mechvibes.com",
+  "caption": "Klack charges $4.99 to make your keyboard sound mechanical. Mechvibes does it for free ⌨️\n\n✅ Plays a mechanical click on every key and mouse click\n✅ 10 keyboard sound packs (Cherry MX, Topre) and 4 mouse packs\n✅ 10 ambient sounds to mix in: rain, forest, ocean waves, coffee shop\n✅ Mute everything with one shortcut: Ctrl+Alt+M\n\n💻 Windows · Mac · Linux\nℹ️ The Mac build is still experimental and not notarized, so the first launch needs a right-click > Open, plus Accessibility and Input Monitoring permission. Klack is Mac-only and costs $4.99 on the Mac App Store\n\nComment \"KEYS\" and I'll DM you the link 🔗\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #mechanicalkeyboard #keyboard #asmr #setup #freeapps #techtips",
+  "dm_pitch": "Mechvibes, the free open-source Klack alternative ⌨️",
+  "thumb": {
+    "big": "FREE",
+    "line1": "Klack",
+    "line2": "alternative"
+  },
+  "format": "story",
+  "topic_arm": "utility",
+  "demo": {
+    "images": [
+      "assets/home.png",
+      "assets/mood.png"
+    ]
+  },
+  "beats": [
+    {
+      "say": "Your boring laptop keyboard can sound like a mechanical one, for free.",
+      "scene": "slam",
+      "text": "Clicky. Free.",
+      "sub": "On the keyboard you already have",
+      "accent": "free",
+      "tone": "neg",
+      "mood": "shock"
+    },
+    {
+      "say": "Wait, every single key?",
+      "scene": "character",
+      "text": "Every key?! ⌨️",
+      "mood": "shock",
+      "accent": "every"
+    },
+    {
+      "say": "Klack charges five bucks, and it's Mac only. Mechvibes costs nothing.",
+      "scene": "versus",
+      "mood": "point",
+      "select": "nothing"
+    },
+    {
+      "say": "Pick a keyboard sound and a mouse sound, each with its own volume.",
+      "scene": "app",
+      "image": "assets/home.png",
+      "text": "Keyboard + mouse sounds",
+      "mood": "excited",
+      "accent": "mouse",
+      "select": "volume"
+    },
+    {
+      "say": "Ten keyboard packs, like Cherry and Topre, plus four for your mouse.",
+      "scene": "list",
+      "text": "10 keyboard packs",
+      "items": [
+        {
+          "label": "🍒 Cherry MX",
+          "anchor": "cherry"
+        },
+        {
+          "label": "Topre",
+          "anchor": "topre"
+        },
+        {
+          "label": "🖱 Mouse packs",
+          "anchor": "mouse"
+        }
+      ],
+      "accent": "ten"
+    },
+    {
+      "say": "And it gets better.",
+      "scene": "character",
+      "text": "Wait for it 👀",
+      "mood": "smug"
+    },
+    {
+      "say": "Mix in rain, forest or ocean waves while you type.",
+      "scene": "app",
+      "image": "assets/mood.png",
+      "text": "Rain · Forest · Waves",
+      "mood": "excited",
+      "accent": "rain",
+      "select": "type"
+    },
+    {
+      "say": "It's the mechanical keyboard sound, without buying the keyboard.",
+      "scene": "slam",
+      "text": "Skip the keyboard",
+      "sub": "Keep the sound",
+      "accent": "without",
+      "mood": "smug",
+      "select": "sound"
+    },
+    {
+      "say": "Comment Keys, and I'll send you the link.",
+      "scene": "cta",
+      "mood": "point"
+    }
+  ],
+  "hook_style": "story",
+  "window": "midday",
+  "publish": {
+    "date": "2026-12-11",
+    "time": "12:07"
+  }
+}
