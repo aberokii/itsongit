@@ -417,7 +417,7 @@ def main():
         hook.mkdir(exist_ok=True)
         html = (ROOT / "hyperframes/templates/price-slash.html").read_text()
         # the price is zoomed ~1.23x on frame 0; anything longer than "$40/year" (8 chars) is set smaller so it never clips
-        pk = round(min(1.0, 7.6 / len(V["paid"]["price"] + V["paid"]["per"])), 3)
+        pk = round(min(1.0, 7.6 / len(V["paid"]["price"] + V["paid"]["per"]), 5.0 / len(V["paid"]["price"])), 3)  # digits are wide: "$19.99" alone clipped at k=1
         for key, val in {"PAID": V["paid"]["name"], "PRICE": V["paid"]["price"], "PER": V["paid"]["per"], "NAME": V["name"], "PK": str(pk),
                          "JOB": V.get("job", ""), "JS": f"{round(min(56, 56 * 26 / max(1, len(V.get('job', '')))))}px"}.items():
             html = html.replace("{{" + key + "}}", val)

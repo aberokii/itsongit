@@ -1,0 +1,106 @@
+{
+ "repo": "jely2002/youtube-dl-gui",
+ "name": "Open Video Downloader",
+ "title": "Open Video Downloader: free 4K Video Downloader alternative",
+ "slot": 2,
+ "keyword": "VIDEO",
+ "topic_arm": "utility",
+ "paid": {
+  "name": "4K Video Downloader Plus",
+  "price": "$15",
+  "per": "/year",
+  "anchor": "fifteen",
+  "source": "https://www.4kdownload.com/products/videodownloader-42"
+ },
+ "icon": "https://raw.githubusercontent.com/jely2002/youtube-dl-gui/main/src-tauri/icons/icon.png",
+ "hook": "4K Video Downloader Plus charges you fifteen bucks a year to download videos. This app does it for free.",
+ "job": "Downloads any video, free",
+ "platforms": [
+  "Windows",
+  "Mac",
+  "Linux"
+ ],
+ "demo": {
+  "images": [
+   "assets/queue-desktop.png",
+   "assets/queue-laptop.png"
+  ]
+ },
+ "features": [
+  {
+   "say": "Paste a link from YouTube or hundreds of other sites.",
+   "images": [
+    "assets/queue-laptop.png"
+   ],
+   "chips": [
+    {
+     "label": "▶️ YouTube",
+     "anchor": "youtube"
+    },
+    {
+     "label": "🌐 Hundreds of sites",
+     "anchor": "hundreds"
+    }
+   ]
+  },
+  {
+   "say": "Pick your quality, or grab just the audio.",
+   "images": [
+    "assets/queue-desktop.png",
+    "https://raw.githubusercontent.com/jely2002/youtube-dl-gui/main/docs/img/screenshot.png"
+   ],
+   "swap_anchor": "audio",
+   "chips": [
+    {
+     "label": "🎞 Your quality",
+     "anchor": "quality"
+    },
+    {
+     "label": "🎧 Audio only",
+     "anchor": "audio"
+    }
+   ]
+  },
+  {
+   "say": "Whole playlists download in one go.",
+   "images": [
+    "assets/queue-laptop.png"
+   ],
+   "chips": [
+    {
+     "label": "📚 Whole playlists",
+     "anchor": "playlists"
+    }
+   ]
+  }
+ ],
+ "nolist": [
+  {
+   "say": "No subscription.",
+   "label": "Subscription"
+  },
+  {
+   "say": "No account.",
+   "label": "Account"
+  },
+  {
+   "say": "No ads.",
+   "label": "Ads"
+  }
+ ],
+ "install": "brew install --cask open-video-downloader",
+ "install_url": "https://jely2002.github.io/youtube-dl-gui/",
+ "caption": "4K Video Downloader Plus charges $15/year to download videos. Open Video Downloader does it for free 📥\n\n✅ Paste a link from YouTube or hundreds of other sites\n✅ Pick your quality, or save just the audio\n✅ Download whole playlists in one go\n✅ No subscription, no price tag, 100% free\n\n💻 Windows · Mac · Linux\nℹ️ Only download videos you have the right to save, and respect each site's terms. 4K Video Downloader also has a limited free tier; $15/year is its cheapest paid plan\n\nComment \"VIDEO\" and I'll DM you the link 🔗\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #videodownloader #youtube #productivity #freeapps #techtips #windows",
+ "dm_pitch": "Open Video Downloader, the free open-source video downloader 📥",
+ "thumb": {
+  "big": "FREE",
+  "line1": "4K Downloader",
+  "line2": "alternative"
+ },
+ "hook_style": "demo",
+ "window": "night",
+ "publish": {
+  "date": "2026-12-12",
+  "time": "21:40"
+ }
+}

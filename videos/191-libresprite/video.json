@@ -1,0 +1,101 @@
+{
+  "repo": "LibreSprite/LibreSprite",
+  "name": "LibreSprite",
+  "title": "LibreSprite: free Aseprite alternative",
+  "slot": 0,
+  "keyword": "PIXEL",
+  "topic_arm": "hobby",
+  "paid": {
+    "name": "Aseprite",
+    "price": "$19.99",
+    "per": "",
+    "anchor": "twenty",
+    "source": "https://store.steampowered.com/app/431730/Aseprite/"
+  },
+  "icon": "https://raw.githubusercontent.com/LibreSprite/LibreSprite/master/desktop/icons/hicolor/256x256/apps/libresprite.png",
+  "hook": "Aseprite charges you twenty bucks to draw and animate pixel art. This app does it for free.",
+  "job": "Draws and animates pixel art",
+  "platforms": [
+    "Windows",
+    "Mac",
+    "Linux"
+  ],
+  "demo": {
+    "images": [
+      "assets/ls-art.png",
+      "assets/ls-layers.png"
+    ]
+  },
+  "features": [
+    {
+      "intro": "Pixel art, made easy.",
+      "say": "Draw with pixel precise tools, and use ready made palettes or build your own.",
+      "images": [
+        "assets/ls-art.png",
+        "assets/ls-canvas.png"
+      ],
+      "swap_anchor": "palettes",
+      "chips": [
+        {
+          "label": "🎯 Pixel-precise tools",
+          "anchor": "precise"
+        },
+        {
+          "label": "🎨 Palettes",
+          "anchor": "palettes"
+        }
+      ]
+    },
+    {
+      "say": "Sprites are built from layers and frames, with onion skinning and a live animation preview.",
+      "images": [
+        "assets/ls-layers.png",
+        "https://libresprite.github.io/assets/zeroDark.png"
+      ],
+      "swap_anchor": "onion",
+      "chips": [
+        {
+          "label": "🧅 Onion skin",
+          "anchor": "onion"
+        },
+        {
+          "label": "🎞 Frames",
+          "anchor": "frames"
+        },
+        {
+          "label": "▶ Live preview",
+          "anchor": "preview"
+        }
+      ]
+    }
+  ],
+  "nolist": [
+    {
+      "say": "No subscription.",
+      "label": "Subscription"
+    },
+    {
+      "say": "No price tag.",
+      "label": "Price tag"
+    },
+    {
+      "say": "No paid upgrades.",
+      "label": "Paid upgrades"
+    }
+  ],
+  "install": "Download from GitHub Releases",
+  "install_url": "https://libresprite.github.io/",
+  "caption": "Aseprite charges $19.99 to draw and animate pixel art. LibreSprite does it for free 🎨\n\n✅ Pixel-precise tools plus ready-made or custom palettes\n✅ Layers, frames, onion skinning and a live animation preview\n✅ No subscription, no price tag, 100% free\n\n💻 Windows · Mac · Linux\nℹ️ LibreSprite is a fork of an older Aseprite version, so it doesn't have Aseprite's newest features. Aseprite is $19.99 one-time on Steam\n\nComment \"PIXEL\" and I'll DM you the link 🔗\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #pixelart #gamedev #indiedev #animation #freeapps #aseprite",
+  "dm_pitch": "LibreSprite, the free open-source pixel art and animation editor 🎨",
+  "thumb": {
+    "big": "FREE",
+    "line1": "Aseprite",
+    "line2": "alternative"
+  },
+  "hook_style": "price",
+  "window": "midday",
+  "publish": {
+    "date": "2026-12-12",
+    "time": "12:28"
+  }
+}

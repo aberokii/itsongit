@@ -1,0 +1,29 @@
+{
+  "title": "AnythingLLM: free private ChatGPT alternative",
+  "video": "FINAL.mp4",
+  "thumbnail": "FINAL_thumbnail.png",
+  "repo_url": "https://github.com/Mintplex-Labs/anything-llm",
+  "keyword": "BRAIN",
+  "caption": "ChatGPT Plus costs $20 a month, $240 a year. AnythingLLM is a free desktop app that runs AI on your own computer \ud83e\udde0\n\n\u2705 Chat with your own PDFs and documents, with sources shown\n\u2705 Runs local models on your machine, so your files stay private\n\u2705 No account or sign-up needed to start\n\u2705 Built-in AI agents that can browse the web\n\n\ud83d\udcbb Mac, Windows, Linux\n\u2139\ufe0f Local models are smaller than GPT, so answers won't always match ChatGPT, and you'll want a decent computer. You can also plug in a cloud model like OpenAI (you pay them for that). AnythingLLM sells a hosted cloud version too, but the desktop app is free\n\nComment \"BRAIN\" and I'll DM you the link \ud83d\udd17\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #ai #chatgpt #privacy #mac #windows #freeapps",
+  "dm_pitch": "AnythingLLM, the free open-source private ChatGPT alternative \ud83e\udde0",
+  "install": "brew install --cask anythingllm",
+  "dm_on_any_comment": true,
+  "follow_gate": true,
+  "slot": 1,
+  "price_source": "https://openai.com/chatgpt/pricing/",
+  "experiment": {
+    "format": "story",
+    "hook": "story",
+    "topic": "subscription",
+    "window": "evening"
+  },
+  "idempotencyKey": "0dded479-aff1-4041-9a63-23a1035dbef2",
+  "zernio": {
+    "postId": "6b1d100dac164d845dc5472a",
+    "status": "scheduled",
+    "scheduledFor": "2026-12-12T17:13:00.000Z",
+    "url": null,
+    "automationId": "6b1d100ff8e3d58a6d6d0d5f",
+    "slot": 1
+  }
+}

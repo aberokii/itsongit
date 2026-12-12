@@ -64,10 +64,10 @@ export const DemoHook: React.FC<{dur: number; dir: string; demo: DemoMedia; text
 
       {/* price strip: visible from frame 0, struck on "This", FREE stamps on "free" */}
       <div style={{position: "absolute", top: CARD_TOP + cardH - 120, left: 0, right: 0, display: "flex", justifyContent: "center"}}>
-        <div style={{position: "relative", display: "flex", alignItems: "baseline", gap: 22, padding: "16px 40px 22px", borderRadius: 28,
+        <div style={{position: "relative", display: "flex", alignItems: "center", gap: 22, padding: "16px 40px 22px", borderRadius: 28, maxWidth: 880, boxSizing: "border-box",
           background: rgba(C.BG, 0.92), border: `4px solid ${C.NEG}`, boxShadow: `0 20px 60px ${C.SHADOW}`, transform: `scale(${1 + 0.08 * Math.sin(Math.min(priceHit, 1) * Math.PI)})`}}>
-          <span style={{fontFamily: INTER, fontWeight: 800, fontSize: 62, color: C.TEXT, letterSpacing: "-0.02em"}}>{text.paid}</span>
-          <span style={{fontFamily: INTER, fontWeight: 900, fontSize: 96, color: C.NEG, letterSpacing: "-0.05em"}}>{text.price}</span>
+          <span style={{fontFamily: INTER, fontWeight: 800, fontSize: text.paid.length > 18 ? 54 : 62, lineHeight: 1.05, color: C.TEXT, letterSpacing: "-0.02em"}}>{text.paid}</span>
+          <span style={{fontFamily: INTER, fontWeight: 900, fontSize: 96, color: C.NEG, letterSpacing: "-0.05em", whiteSpace: "nowrap"}}>{text.price}</span>
           <div style={{position: "absolute", left: 20, right: 20, top: "52%", height: 16, borderRadius: 8, background: C.NEG, transformOrigin: "left center",
             transform: `scaleX(${strike}) rotate(-6deg)`, boxShadow: `0 0 30px ${rgba(C.NEG, 0.6)}`}} />
           <div style={{position: "absolute", right: -70, top: -70, padding: "8px 34px 14px", borderRadius: 26, background: accent.hex, color: accent.ink,

@@ -1,0 +1,126 @@
+{
+  "repo": "Mintplex-Labs/anything-llm",
+  "name": "AnythingLLM",
+  "title": "AnythingLLM: free private ChatGPT alternative",
+  "slot": 1,
+  "keyword": "BRAIN",
+  "paid": {
+    "name": "ChatGPT Plus",
+    "price": "$20",
+    "per": "/month",
+    "anchor": "twenty",
+    "source": "https://openai.com/chatgpt/pricing/"
+  },
+  "icon": "assets/icon.png",
+  "job": "Runs private AI on your laptop",
+  "platforms": [
+    "Mac",
+    "Windows",
+    "Linux"
+  ],
+  "install": "brew install --cask anythingllm",
+  "install_url": "https://anythingllm.com/desktop",
+  "caption": "ChatGPT Plus costs $20 a month, $240 a year. AnythingLLM is a free desktop app that runs AI on your own computer 🧠\n\n✅ Chat with your own PDFs and documents, with sources shown\n✅ Runs local models on your machine, so your files stay private\n✅ No account or sign-up needed to start\n✅ Built-in AI agents that can browse the web\n\n💻 Mac, Windows, Linux\nℹ️ Local models are smaller than GPT, so answers won't always match ChatGPT, and you'll want a decent computer. You can also plug in a cloud model like OpenAI (you pay them for that). AnythingLLM sells a hosted cloud version too, but the desktop app is free\n\nComment \"BRAIN\" and I'll DM you the link 🔗\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #ai #chatgpt #privacy #mac #windows #freeapps",
+  "dm_pitch": "AnythingLLM, the free open-source private ChatGPT alternative 🧠",
+  "thumb": {
+    "big": "FREE",
+    "line1": "ChatGPT",
+    "line2": "alternative"
+  },
+  "topic_arm": "subscription",
+  "format": "story",
+  "demo": {
+    "images": [
+      "assets/a-drop.png",
+      "assets/a-summary.png"
+    ]
+  },
+  "beats": [
+    {
+      "say": "ChatGPT Plus costs two hundred and forty dollars a year. This one costs zero.",
+      "scene": "slam",
+      "text": "$240 a year",
+      "sub": "for ChatGPT Plus",
+      "accent": "zero",
+      "tone": "neg",
+      "mood": "shock"
+    },
+    {
+      "say": "And it runs on your own laptop.",
+      "scene": "character",
+      "text": "On MY laptop?! 🤯",
+      "mood": "shock",
+      "select": "laptop"
+    },
+    {
+      "say": "ChatGPT Plus charges twenty bucks a month. AnythingLLM costs nothing.",
+      "scene": "versus",
+      "mood": "point",
+      "select": "nothing"
+    },
+    {
+      "say": "Drop in any PDF, and just ask it questions.",
+      "scene": "app",
+      "image": "assets/a-drop.png",
+      "text": "Drop in any PDF",
+      "mood": "excited",
+      "accent": "ask",
+      "select": "PDF"
+    },
+    {
+      "say": "It reads your files and answers with sources, so you can check.",
+      "scene": "app",
+      "image": "assets/a-summary.png",
+      "text": "Answers with sources",
+      "mood": "point",
+      "accent": "sources"
+    },
+    {
+      "say": "But here's the crazy part.",
+      "scene": "character",
+      "text": "Wait for it 👀",
+      "mood": "excited",
+      "accent": "crazy"
+    },
+    {
+      "say": "Your files never leave your computer. No account, no card.",
+      "scene": "list",
+      "text": "100% private",
+      "items": [
+        {
+          "label": "🔒 Stays local",
+          "anchor": "computer"
+        },
+        {
+          "label": "🚫 No account",
+          "anchor": "account"
+        },
+        {
+          "label": "💳 No card",
+          "anchor": "card"
+        }
+      ],
+      "accent": "never"
+    },
+    {
+      "say": "It's like ChatGPT for your own documents, minus the monthly bill.",
+      "scene": "slam",
+      "text": "Minus the bill",
+      "accent": "bill",
+      "sub": "Mac · Windows · Linux",
+      "mood": "smug",
+      "select": "documents"
+    },
+    {
+      "say": "Comment Brain, and I'll send you the link.",
+      "scene": "cta",
+      "mood": "point"
+    }
+  ],
+  "hook_style": "story",
+  "window": "evening",
+  "publish": {
+    "date": "2026-12-12",
+    "time": "18:13"
+  }
+}

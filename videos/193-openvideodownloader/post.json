@@ -1,0 +1,29 @@
+{
+  "title": "Open Video Downloader: free 4K Video Downloader alternative",
+  "video": "FINAL.mp4",
+  "thumbnail": "FINAL_thumbnail.png",
+  "repo_url": "https://github.com/jely2002/youtube-dl-gui",
+  "keyword": "VIDEO",
+  "caption": "4K Video Downloader Plus charges $15/year to download videos. Open Video Downloader does it for free \ud83d\udce5\n\n\u2705 Paste a link from YouTube or hundreds of other sites\n\u2705 Pick your quality, or save just the audio\n\u2705 Download whole playlists in one go\n\u2705 No subscription, no price tag, 100% free\n\n\ud83d\udcbb Windows \u00b7 Mac \u00b7 Linux\n\u2139\ufe0f Only download videos you have the right to save, and respect each site's terms. 4K Video Downloader also has a limited free tier; $15/year is its cheapest paid plan\n\nComment \"VIDEO\" and I'll DM you the link \ud83d\udd17\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #videodownloader #youtube #productivity #freeapps #techtips #windows",
+  "dm_pitch": "Open Video Downloader, the free open-source video downloader \ud83d\udce5",
+  "install": "brew install --cask open-video-downloader",
+  "dm_on_any_comment": true,
+  "follow_gate": true,
+  "slot": 2,
+  "price_source": "https://www.4kdownload.com/products/videodownloader-42",
+  "experiment": {
+    "format": "classic",
+    "hook": "demo",
+    "topic": "utility",
+    "window": "night"
+  },
+  "idempotencyKey": "714329d1-7060-4a27-bd34-9c730dc76885",
+  "zernio": {
+    "postId": "6b1d13530a160045aa8404be",
+    "status": "scheduled",
+    "scheduledFor": "2026-12-12T20:40:00.000Z",
+    "url": null,
+    "automationId": "6b1d1355ed55da8a3aec4f3b",
+    "slot": 2
+  }
+}
