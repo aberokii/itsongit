@@ -1,0 +1,29 @@
+{
+  "title": "Wox: free Alfred alternative",
+  "video": "FINAL.mp4",
+  "thumbnail": "FINAL_thumbnail.png",
+  "repo_url": "https://github.com/Wox-launcher/Wox",
+  "keyword": "SEARCH",
+  "caption": "Alfred charges \u00a340 for its Powerpack (clipboard history, plugins). Wox does all of it for free \ud83d\udd0e\n\n\u2705 Type a few letters to open any app\n\u2705 Searches your files and folders, and does quick math\n\u2705 Web search and clipboard history built in, plus plugins\n\u2705 No price tag, no paid upgrades, 100% free\n\n\ud83d\udcbb Mac \u00b7 Windows \u00b7 Linux\n\u2139\ufe0f On Mac, the first launch may be blocked: open Wox from Finder once and choose Open. Alfred itself is Mac-only; its Powerpack is \u00a340 one-time\n\nComment \"SEARCH\" and I'll DM you the link \ud83d\udd17\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #macos #windows #productivity #freeapps #techtips #alfred",
+  "dm_pitch": "Wox, the free open-source Alfred alternative \ud83d\udd0e",
+  "install": "brew install --cask wox",
+  "dm_on_any_comment": true,
+  "follow_gate": true,
+  "slot": 1,
+  "price_source": "https://www.alfredapp.com/shop/",
+  "experiment": {
+    "format": "classic",
+    "hook": "price",
+    "topic": "utility",
+    "window": "evening"
+  },
+  "idempotencyKey": "d1368ecb-f6a0-4b42-bcd0-126ab5363822",
+  "zernio": {
+    "postId": "6b1e60acb7662dc4488fe336",
+    "status": "scheduled",
+    "scheduledFor": "2026-12-13T17:31:00.000Z",
+    "url": null,
+    "automationId": "6b1e60ae76b6a8b3968a54f5",
+    "slot": 1
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "title": "GCompris: free ABCmouse alternative",
+  "video": "FINAL.mp4",
+  "thumbnail": "FINAL_thumbnail.png",
+  "repo_url": "https://github.com/KDE/gcompris",
+  "keyword": "KIDS",
+  "caption": "ABCmouse charges $14.99/month to teach kids letters, numbers and colors. GCompris does it for free \ud83c\udf92\n\n\u2705 Over 100 games for ages 2 to 10\n\u2705 Clock, colors, letters, math, science, geography and chess\n\u2705 Free on every platform it supports, no unlock fees\n\u2705 No subscription, no price tag\n\n\ud83d\udcbb Windows \u00b7 Android \u00b7 Linux\n\u2139\ufe0f No iPhone/iPad app, and the Mac download is an older version (the latest isn't built for macOS yet). ABCmouse's $14.99/month is its regular monthly plan; the yearly plan is $79.99\n\nComment \"KIDS\" and I'll DM you the link \ud83d\udd17\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #kids #parenting #homeschool #learning #freeapps",
+  "dm_pitch": "GCompris, the free open-source ABCmouse alternative \ud83c\udf92",
+  "install": "Download from gcompris.net",
+  "dm_on_any_comment": true,
+  "follow_gate": true,
+  "slot": 0,
+  "price_source": "https://www.abcmouse.com/learn/how-much-does-abcmouse-cost-subscription-plan-overview",
+  "experiment": {
+    "format": "story",
+    "hook": "story",
+    "topic": "subscription",
+    "window": "midday"
+  },
+  "idempotencyKey": "d5f4e7ee-9dff-4bea-b690-cbf6b655b5c5",
+  "zernio": {
+    "postId": "6b1e60a6527c1d6003864c6d",
+    "status": "scheduled",
+    "scheduledFor": "2026-12-13T11:46:00.000Z",
+    "url": null,
+    "automationId": "6b1e60a8877d36734bc22669",
+    "slot": 0
+  }
+}

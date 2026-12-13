@@ -1,0 +1,29 @@
+{
+  "title": "Playnite: free LaunchBox alternative",
+  "video": "FINAL.mp4",
+  "thumbnail": "FINAL_thumbnail.png",
+  "repo_url": "https://github.com/JosefNemec/Playnite",
+  "keyword": "GAMES",
+  "caption": "LaunchBox Premium is $15 for a year of updates. Playnite keeps all your PC games in one app for free \ud83c\udfae\n\n\u2705 Imports your games from Steam, Epic, GOG and Xbox / Game Pass\n\u2705 Downloads covers and descriptions for every game\n\u2705 Fullscreen mode with full controller support, for the couch\n\u2705 Emulator support, add-ons and custom themes, all free\n\n\ud83d\udcbb Windows\n\u2139\ufe0f Windows only (10 or 11). Playnite 10 is the current stable version while a from-scratch Playnite 11 is in development, and you still need each store's own launcher installed to import its games. LaunchBox has a free version too; Premium comes with one year of updates, then it's $15/year to renew or $45 to upgrade to lifetime\n\nComment \"GAMES\" and I'll DM you the link \ud83d\udd17\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #pcgaming #gaming #steam #gamelibrary #freeapps #techtips",
+  "dm_pitch": "Playnite, the free open-source LaunchBox alternative \ud83c\udfae",
+  "install": "winget install Playnite.Playnite",
+  "dm_on_any_comment": true,
+  "follow_gate": true,
+  "slot": 2,
+  "price_source": "https://feedback.launchbox-app.com/help/articles/8736968-launchbox-licensing-faq",
+  "experiment": {
+    "format": "story",
+    "hook": "story",
+    "topic": "hobby",
+    "window": "night"
+  },
+  "idempotencyKey": "eae0ffc7-488e-4529-b961-7ca275e22744",
+  "zernio": {
+    "postId": "6b1e60b3b7662dc4488fe357",
+    "status": "scheduled",
+    "scheduledFor": "2026-12-13T20:17:00.000Z",
+    "url": null,
+    "automationId": "6b1e60b4d492e45cf67a9c46",
+    "slot": 2
+  }
+}

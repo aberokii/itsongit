@@ -1,0 +1,106 @@
+{
+  "repo": "KDE/gcompris",
+  "name": "GCompris",
+  "title": "GCompris: free ABCmouse alternative",
+  "slot": 0,
+  "keyword": "KIDS",
+  "topic_arm": "subscription",
+  "paid": {
+    "name": "ABCmouse",
+    "price": "$14.99",
+    "per": "/month",
+    "anchor": "fifteen",
+    "source": "https://www.abcmouse.com/learn/how-much-does-abcmouse-cost-subscription-plan-overview"
+  },
+  "icon": "assets/icon.png",
+  "job": "Teaches kids with 190+ games",
+  "platforms": [
+    "Windows",
+    "Android",
+    "Linux"
+  ],
+  "demo": {
+    "images": [
+      "assets/clockgame.png",
+      "assets/advanced_colors.png"
+    ]
+  },
+  "install": "Download from gcompris.net",
+  "install_url": "https://gcompris.net/downloads-en.html",
+  "caption": "ABCmouse charges $14.99/month to teach kids letters, numbers and colors. GCompris does it for free 🎒\n\n✅ Over 100 games for ages 2 to 10\n✅ Clock, colors, letters, math, science, geography and chess\n✅ Free on every platform it supports, no unlock fees\n✅ No subscription, no price tag\n\n💻 Windows · Android · Linux\nℹ️ No iPhone/iPad app, and the Mac download is an older version (the latest isn't built for macOS yet). ABCmouse's $14.99/month is its regular monthly plan; the yearly plan is $79.99\n\nComment \"KIDS\" and I'll DM you the link 🔗\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #kids #parenting #homeschool #learning #freeapps",
+  "dm_pitch": "GCompris, the free open-source ABCmouse alternative 🎒",
+  "thumb": {
+    "big": "FREE",
+    "line1": "ABCmouse",
+    "line2": "alternative"
+  },
+  "format": "story",
+  "beats": [
+    {
+      "say": "Parents pay almost a hundred and eighty dollars a year for learning games their kids could get free.",
+      "scene": "slam",
+      "text": "$180 a year",
+      "sub": "for kids' learning games",
+      "accent": "free",
+      "tone": "neg",
+      "mood": "shock"
+    },
+    {
+      "say": "And most parents have never heard of it.",
+      "scene": "character",
+      "text": "Never heard of it?! 😳",
+      "mood": "worried"
+    },
+    {
+      "say": "ABCmouse charges fifteen bucks a month. GCompris costs nothing.",
+      "scene": "versus",
+      "mood": "point",
+      "select": "nothing"
+    },
+    {
+      "say": "Your kid learns to read a clock, spot colors, and find letters.",
+      "scene": "app",
+      "image": "assets/clockgame.png",
+      "text": "Clock · colors · letters",
+      "mood": "excited",
+      "accent": "clock",
+      "select": "letters"
+    },
+    {
+      "say": "Almost two hundred games, for ages two to ten.",
+      "scene": "counter",
+      "from": 0,
+      "to": 195,
+      "suffix": " games",
+      "label": "learning activities",
+      "mood": "excited",
+      "select": "ten"
+    },
+    {
+      "say": "Math with a magic hat, science, even geography.",
+      "scene": "app",
+      "image": "assets/magic-hat-plus.png",
+      "text": "Math · science · maps",
+      "mood": "smug",
+      "accent": "magic"
+    },
+    {
+      "say": "And the best part? No subscription. Ever.",
+      "scene": "character",
+      "text": "No subscription 🙌",
+      "mood": "smug",
+      "select": "subscription"
+    },
+    {
+      "say": "Comment Kids, and I'll send you the link.",
+      "scene": "cta",
+      "mood": "point"
+    }
+  ],
+  "hook_style": "story",
+  "window": "midday",
+  "publish": {
+    "date": "2026-12-13",
+    "time": "12:46"
+  }
+}

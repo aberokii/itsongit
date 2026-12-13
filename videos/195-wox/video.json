@@ -1,0 +1,112 @@
+{
+ "repo": "Wox-launcher/Wox",
+ "name": "Wox",
+ "title": "Wox: free Alfred alternative",
+ "slot": 1,
+ "keyword": "SEARCH",
+ "topic_arm": "utility",
+ "paid": {
+  "name": "Alfred Powerpack",
+  "price": "£40",
+  "per": " one-time",
+  "anchor": "forty",
+  "source": "https://www.alfredapp.com/shop/"
+ },
+ "icon": "https://raw.githubusercontent.com/Wox-launcher/Wox/master/wox.core/resource/app.png",
+ "hook": "Alfred charges you forty pounds to add clipboard history and plugins to your launcher. This app does it for free.",
+ "job": "Finds anything instantly",
+ "platforms": [
+  "Mac",
+  "Windows",
+  "Linux"
+ ],
+ "demo": {
+  "images": [
+   "https://raw.githubusercontent.com/Wox-launcher/Wox/master/screenshots/app.png",
+   "https://raw.githubusercontent.com/Wox-launcher/Wox/master/screenshots/filesearch.png"
+  ]
+ },
+ "features": [
+  {
+   "say": "Type a few letters and it launches any app on your computer.",
+   "images": [
+    "https://raw.githubusercontent.com/Wox-launcher/Wox/master/screenshots/app.png",
+    "https://raw.githubusercontent.com/Wox-launcher/Wox/master/screenshots/guide/plugin_app.png"
+   ],
+   "swap_anchor": "launches",
+   "chips": [
+    {
+     "label": "⌨️ A few letters",
+     "anchor": "letters"
+    },
+    {
+     "label": "🚀 Any app",
+     "anchor": "app"
+    }
+   ]
+  },
+  {
+   "say": "It searches your files and folders too, and even does quick math.",
+   "images": [
+    "https://raw.githubusercontent.com/Wox-launcher/Wox/master/screenshots/filesearch.png",
+    "https://raw.githubusercontent.com/Wox-launcher/Wox/master/screenshots/guide/plugin_calculator.png"
+   ],
+   "swap_anchor": "math",
+   "chips": [
+    {
+     "label": "📁 Files",
+     "anchor": "files"
+    },
+    {
+     "label": "🧮 Quick math",
+     "anchor": "math"
+    }
+   ]
+  },
+  {
+   "say": "Search the web and reuse your clipboard history, right from the same bar.",
+   "images": [
+    "https://raw.githubusercontent.com/Wox-launcher/Wox/master/screenshots/guide/plugin_clipboard.png"
+   ],
+   "chips": [
+    {
+     "label": "🌐 Web search",
+     "anchor": "web"
+    },
+    {
+     "label": "📋 Clipboard history",
+     "anchor": "clipboard"
+    }
+   ]
+  }
+ ],
+ "nolist": [
+  {
+   "say": "No price tag.",
+   "label": "Price tag"
+  },
+  {
+   "say": "No paid upgrades.",
+   "label": "Paid upgrades"
+  },
+  {
+   "say": "No account.",
+   "label": "Account"
+  }
+ ],
+ "install": "brew install --cask wox",
+ "install_url": "https://www.woxlauncher.com/",
+ "caption": "Alfred charges £40 for its Powerpack (clipboard history, plugins). Wox does all of it for free 🔎\n\n✅ Type a few letters to open any app\n✅ Searches your files and folders, and does quick math\n✅ Web search and clipboard history built in, plus plugins\n✅ No price tag, no paid upgrades, 100% free\n\n💻 Mac · Windows · Linux\nℹ️ On Mac, the first launch may be blocked: open Wox from Finder once and choose Open. Alfred itself is Mac-only; its Powerpack is £40 one-time\n\nComment \"SEARCH\" and I'll DM you the link 🔗\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #macos #windows #productivity #freeapps #techtips #alfred",
+ "dm_pitch": "Wox, the free open-source Alfred alternative 🔎",
+ "thumb": {
+  "big": "FREE",
+  "line1": "Alfred",
+  "line2": "alternative"
+ },
+ "hook_style": "price",
+ "window": "evening",
+ "publish": {
+  "date": "2026-12-13",
+  "time": "18:31"
+ }
+}
