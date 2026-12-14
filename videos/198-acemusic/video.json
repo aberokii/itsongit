@@ -1,0 +1,123 @@
+{
+ "repo": "ACE-Music/ACE-Music-V1-Flash",
+ "name": "ACE Music",
+ "title": "ACE Music: free Suno alternative",
+ "slot": 1,
+ "keyword": "MUSIC",
+ "paid": {
+  "name": "Suno",
+  "price": "$10",
+  "per": "/month",
+  "anchor": "ten",
+  "source": "https://suno.com/pricing"
+ },
+ "icon": "https://raw.githubusercontent.com/ACE-Music/ACE-Music-V1-Flash/main/docs/images/flash-logo.jpg",
+ "job": "Makes full songs from a prompt",
+ "platforms": [
+  "Mac",
+  "Windows",
+  "Linux"
+ ],
+ "install": "Download from GitHub Releases",
+ "install_url": "https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/latest",
+ "caption": "Suno charges $10/month to make songs from a prompt. ACE Music does it for free, on your own computer 🎵\n\n✅ A whole song from one prompt, up to 10 minutes long\n✅ Sings in 30 languages, or instrumental, with your own lyrics if you want\n✅ You hear it while it's being written: a 3:40 song finishes in 55 seconds on a fast GPU\n✅ Runs locally on Apple silicon, NVIDIA, AMD or CPU, down to an 8 GB laptop GPU\n\n💻 Mac (Apple silicon) · Windows · Linux\nℹ️ The first launch downloads the models (about 13 GB), and it needs a reasonably modern computer. On the Mac you may need one Terminal command to open the unsigned app\n\nComment \"MUSIC\" and I'll DM you the link 🔗\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #aimusic #musicproduction #songwriting #freeapps #techtips #suno",
+ "dm_pitch": "ACE Music, the free open-source Suno alternative 🎵",
+ "thumb": {
+  "big": "FREE",
+  "line1": "Suno",
+  "line2": "alternative"
+ },
+ "topic_arm": "hobby",
+ "format": "story",
+ "demo": {
+  "images": [
+   "assets/app1.png",
+   "assets/app2.png"
+  ]
+ },
+ "beats": [
+  {
+   "say": "Suno: ten bucks a month for AI songs. This: zero.",
+   "scene": "slam",
+   "text": "$10 vs $0",
+   "accent": "zero",
+   "sub": "AI songs, made on your laptop",
+   "tone": "neg",
+   "mood": "smug"
+  },
+  {
+   "say": "Wait, it writes whole songs? For free?",
+   "scene": "character",
+   "text": "Whole songs?! Free?! 😳",
+   "mood": "shock",
+   "select": "whole"
+  },
+  {
+   "say": "Suno charges ten dollars a month. ACE Music costs nothing.",
+   "scene": "versus",
+   "mood": "point",
+   "select": "nothing"
+  },
+  {
+   "say": "Type a vibe, add lyrics if you want, and it sings the whole song.",
+   "scene": "app",
+   "image": "assets/app2.png",
+   "text": "Pick any style",
+   "mood": "excited",
+   "accent": "whole",
+   "select": "sings"
+  },
+  {
+   "say": "Up to ten minutes long, with your lyrics, in thirty languages.",
+   "scene": "list",
+   "text": "One prompt gets you",
+   "items": [
+    {
+     "label": "Up to 10 min",
+     "anchor": "minutes"
+    },
+    {
+     "label": "Your lyrics",
+     "anchor": "lyrics"
+    },
+    {
+     "label": "30 languages",
+     "anchor": "languages"
+    }
+   ]
+  },
+  {
+   "say": "But here's the crazy part.",
+   "scene": "character",
+   "text": "Here's the crazy part 👀",
+   "mood": "excited"
+  },
+  {
+   "say": "It runs on your own computer, and you hear it while it's being written.",
+   "scene": "app",
+   "image": "assets/app1.png",
+   "text": "Made on your laptop",
+   "mood": "smug",
+   "accent": "own",
+   "select": "hear"
+  },
+  {
+   "say": "It's Suno, minus the subscription.",
+   "scene": "slam",
+   "text": "Minus the subscription",
+   "accent": "subscription",
+   "mood": "smug"
+  },
+  {
+   "say": "Comment Music, and I'll send you the link.",
+   "scene": "cta",
+   "mood": "point"
+  }
+ ],
+ "hook_style": "story",
+ "window": "evening",
+ "publish": {
+  "date": "2026-12-14",
+  "time": "19:41"
+ }
+}

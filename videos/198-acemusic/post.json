@@ -1,0 +1,29 @@
+{
+  "title": "ACE Music: free Suno alternative",
+  "video": "FINAL.mp4",
+  "thumbnail": "FINAL_thumbnail.png",
+  "repo_url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+  "keyword": "MUSIC",
+  "caption": "Suno charges $10/month to make songs from a prompt. ACE Music does it for free, on your own computer \ud83c\udfb5\n\n\u2705 A whole song from one prompt, up to 10 minutes long\n\u2705 Sings in 30 languages, or instrumental, with your own lyrics if you want\n\u2705 You hear it while it's being written: a 3:40 song finishes in 55 seconds on a fast GPU\n\u2705 Runs locally on Apple silicon, NVIDIA, AMD or CPU, down to an 8 GB laptop GPU\n\n\ud83d\udcbb Mac (Apple silicon) \u00b7 Windows \u00b7 Linux\n\u2139\ufe0f The first launch downloads the models (about 13 GB), and it needs a reasonably modern computer. On the Mac you may need one Terminal command to open the unsigned app\n\nComment \"MUSIC\" and I'll DM you the link \ud83d\udd17\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #aimusic #musicproduction #songwriting #freeapps #techtips #suno",
+  "dm_pitch": "ACE Music, the free open-source Suno alternative \ud83c\udfb5",
+  "install": "Download from GitHub Releases",
+  "dm_on_any_comment": true,
+  "follow_gate": true,
+  "slot": 1,
+  "price_source": "https://suno.com/pricing",
+  "experiment": {
+    "format": "story",
+    "hook": "story",
+    "topic": "hobby",
+    "window": "evening"
+  },
+  "idempotencyKey": "d2d808fc-5391-48eb-905c-465070ca951e",
+  "zernio": {
+    "postId": "6b1fb18020358016fdee43ff",
+    "status": "scheduled",
+    "scheduledFor": "2026-12-14T18:41:00.000Z",
+    "url": null,
+    "automationId": "6b1fb182ef1f32de97da05d1",
+    "slot": 1
+  }
+}

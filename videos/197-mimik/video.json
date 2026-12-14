@@ -1,0 +1,112 @@
+{
+ "repo": "westpoint-io/mimik",
+ "name": "Mimik",
+ "title": "Mimik: free Scribe alternative",
+ "slot": 0,
+ "keyword": "GUIDE",
+ "topic_arm": "utility",
+ "paid": {
+  "name": "Scribe Pro Personal",
+  "price": "$25",
+  "per": "/month",
+  "anchor": "twenty",
+  "source": "https://scribehow.com/pricing"
+ },
+ "icon": "https://raw.githubusercontent.com/westpoint-io/mimik/HEAD/apps/desktop/resources/icon.png",
+ "hook": "Scribe charges you twenty five dollars a month to turn your clicks into how-to guides. This app does it for free.",
+ "job": "Turns your clicks into guides",
+ "platforms": [
+  "Chrome",
+  "Firefox",
+  "Windows",
+  "Linux"
+ ],
+ "demo": {
+  "images": [
+   "assets/demo1c.png",
+   "assets/demo2.png"
+  ]
+ },
+ "features": [
+  {
+   "intro": "Click record, then just do your task.",
+   "say": "Every click becomes a step with its own screenshot.",
+   "images": [
+    "assets/demo1.png",
+    "assets/demo2.png"
+   ],
+   "swap_anchor": "screenshot",
+   "chips": [
+    {
+     "label": "🖱 Every click",
+     "anchor": "click"
+    },
+    {
+     "label": "📸 Screenshot",
+     "anchor": "screenshot"
+    }
+   ]
+  },
+  {
+   "say": "Crop, annotate or redact any screenshot afterwards, without recording again.",
+   "images": [
+    "assets/edit.png"
+   ],
+   "chips": [
+    {
+     "label": "✏️ Annotate",
+     "anchor": "annotate"
+    },
+    {
+     "label": "🔒 Redact",
+     "anchor": "redact"
+    }
+   ]
+  },
+  {
+   "say": "Export it as a PDF, Word file, video or GIF.",
+   "images": [
+    "assets/export.png"
+   ],
+   "chips": [
+    {
+     "label": "📄 PDF",
+     "anchor": "PDF"
+    },
+    {
+     "label": "🎬 Video",
+     "anchor": "video"
+    }
+   ]
+  }
+ ],
+ "nolist": [
+  {
+   "say": "No account.",
+   "label": "Account"
+  },
+  {
+   "say": "No cloud.",
+   "label": "Cloud"
+  },
+  {
+   "say": "No tracking.",
+   "label": "Tracking"
+  }
+ ],
+ "install": "Download from GitHub Releases",
+ "install_url": "https://mimik.westpoint.io",
+ "caption": "Scribe charges $25/month (billed yearly) to turn your clicks into how-to guides. Mimik does it for free 📖\n\n✅ Click record, do your task, get a step-by-step guide\n✅ Every step gets its own annotated screenshot\n✅ Crop, annotate or redact, then export to PDF, Word, video or GIF\n✅ No account, no cloud, no tracking, 100% free\n\n💻 Chrome · Firefox · Edge · Windows · Linux\nℹ️ AI step descriptions and voice-over are optional and need your own API key. The desktop app isn't on Mac yet. Scribe Pro Personal is $25/month billed yearly, $35 month-to-month\n\nComment \"GUIDE\" and I'll DM you the link 🔗\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #productivity #windows #chrome #freeapps #techtips #howto",
+ "dm_pitch": "Mimik, the free open-source Scribe alternative 📖",
+ "thumb": {
+  "big": "FREE",
+  "line1": "Scribe",
+  "line2": "alternative"
+ },
+ "hook_style": "demo",
+ "window": "midday",
+ "publish": {
+  "date": "2026-12-14",
+  "time": "12:23"
+ }
+}

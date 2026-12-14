@@ -195,6 +195,9 @@ The scout (`pipeline/scout.py`) skips these automatically via `data/posted.json`
 | 188 | [LibreSprite/LibreSprite](https://github.com/LibreSprite/LibreSprite) | 191-libresprite | PIXEL | published | 2026-12-12T11:29 | https://www.instagram.com/reel/Dg2MsT-Cudf/ |
 | 189 | [Mintplex-Labs/anything-llm](https://github.com/Mintplex-Labs/anything-llm) | 192-anythingllm | BRAIN | published | 2026-12-12T17:14 | https://www.instagram.com/reel/Dg20HuQBEcx/ |
 | 190 | [jely2002/youtube-dl-gui](https://github.com/jely2002/youtube-dl-gui) | 193-openvideodownloader | VIDEO | published | 2026-12-12T20:41 | https://www.instagram.com/reel/Dg3L0UOxGWX/ |
-| 191 | [KDE/gcompris](https://github.com/KDE/gcompris) | 194-gcompris | KIDS | scheduled | 2026-12-13T11:46 |  |
-| 192 | [Wox-launcher/Wox](https://github.com/Wox-launcher/Wox) | 195-wox | SEARCH | scheduled | 2026-12-13T17:31 |  |
-| 193 | [JosefNemec/Playnite](https://github.com/JosefNemec/Playnite) | 196-playnite | GAMES | scheduled | 2026-12-13T20:17 |  |
+| 191 | [KDE/gcompris](https://github.com/KDE/gcompris) | 194-gcompris | KIDS | published | 2026-12-13T11:47 | https://www.instagram.com/reel/Dg4zhuUznjN/ |
+| 192 | [Wox-launcher/Wox](https://github.com/Wox-launcher/Wox) | 195-wox | SEARCH | published | 2026-12-13T17:32 | https://www.instagram.com/reel/Dg5a--Xh2cO/ |
+| 193 | [JosefNemec/Playnite](https://github.com/JosefNemec/Playnite) | 196-playnite | GAMES | published | 2026-12-13T20:18 | https://www.instagram.com/reel/Dg5t-RdtbVS/ |
+| 194 | [westpoint-io/mimik](https://github.com/westpoint-io/mimik) | 197-mimik | GUIDE | scheduled | 2026-12-14T11:23 |  |
+| 195 | [ACE-Music/ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash) | 198-acemusic | MUSIC | scheduled | 2026-12-14T18:41 |  |
+| 196 | [genspark-ai/genoffice](https://github.com/genspark-ai/genoffice) | 199-genoffice | OFFICE | scheduled | 2026-12-14T20:37 |  |

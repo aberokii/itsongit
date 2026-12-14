@@ -1,0 +1,106 @@
+{
+  "repo": "genspark-ai/genoffice",
+  "name": "GenOffice",
+  "title": "GenOffice: free Microsoft 365 alternative",
+  "slot": 2,
+  "keyword": "OFFICE",
+  "topic_arm": "subscription",
+  "paid": {
+    "name": "Microsoft 365 Personal",
+    "price": "$99.99",
+    "per": "/year",
+    "anchor": "hundred",
+    "source": "https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products"
+  },
+  "icon": "https://raw.githubusercontent.com/genspark-ai/genoffice/main/apps/shell/build/icons/512x512.png",
+  "hook": "Microsoft 365 Personal charges you a hundred bucks a year to edit Word and Excel files. This app does it for free.",
+  "job": "Edits Word, Excel, PowerPoint",
+  "platforms": [
+    "Mac",
+    "Windows",
+    "Linux"
+  ],
+  "demo": {
+    "images": [
+      "https://raw.githubusercontent.com/genspark-ai/genoffice/main/docs/assets/readme/sheets-ai.webp",
+      "https://raw.githubusercontent.com/genspark-ai/genoffice/main/docs/assets/readme/slides-cover.webp"
+    ]
+  },
+  "features": [
+    {
+      "say": "It opens and saves real Word and Excel files.",
+      "images": [
+        "https://raw.githubusercontent.com/genspark-ai/genoffice/main/docs/assets/readme/docs-ai.webp",
+        "https://raw.githubusercontent.com/genspark-ai/genoffice/main/docs/assets/readme/sheets-ai.webp"
+      ],
+      "swap_anchor": "excel",
+      "chips": [
+        {
+          "label": "📄 Word",
+          "anchor": "word"
+        },
+        {
+          "label": "📊 Excel",
+          "anchor": "excel"
+        }
+      ]
+    },
+    {
+      "say": "Ask the AI for a whole slide deck, and it builds one.",
+      "images": [
+        "https://raw.githubusercontent.com/genspark-ai/genoffice/main/docs/assets/readme/slides-cover.webp"
+      ],
+      "chips": [
+        {
+          "label": "🤖 AI agent",
+          "anchor": "AI"
+        },
+        {
+          "label": "🎞 Slide deck",
+          "anchor": "deck"
+        }
+      ]
+    },
+    {
+      "say": "It edits PDFs in place too.",
+      "images": [
+        "https://raw.githubusercontent.com/genspark-ai/genoffice/main/docs/assets/readme/pdf-edit.webp"
+      ],
+      "chips": [
+        {
+          "label": "📕 Edits PDFs",
+          "anchor": "PDFs"
+        }
+      ]
+    }
+  ],
+  "nolist": [
+    {
+      "say": "No subscription.",
+      "label": "Subscription"
+    },
+    {
+      "say": "No upgrade fees.",
+      "label": "Upgrade fees"
+    },
+    {
+      "say": "No lock-in.",
+      "label": "Lock-in"
+    }
+  ],
+  "install": "Download from GitHub Releases",
+  "install_url": "https://genoffice.ai/",
+  "caption": "Microsoft 365 Personal charges $99.99/year for Word, Excel and PowerPoint. GenOffice opens and edits the same files for free 📄\n\n✅ Opens and saves real .docx, .xlsx and .pptx files\n✅ An AI agent next to every document, with one-click rollback\n✅ Builds whole slide decks from one prompt\n✅ Edits PDFs in place, no subscription\n\n💻 Mac · Windows · Linux\nℹ️ The editors are free; the AI needs a Genspark sign-in or your own AI provider key (provider usage costs may apply)\n\nComment \"OFFICE\" and I'll DM you the link 🔗\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #microsoft365 #word #excel #productivity #freeapps #techtips",
+  "dm_pitch": "GenOffice, the free open-source Microsoft 365 alternative 📄",
+  "thumb": {
+    "big": "FREE",
+    "line1": "Microsoft 365",
+    "line2": "alternative"
+  },
+  "hook_style": "price",
+  "window": "night",
+  "publish": {
+    "date": "2026-12-14",
+    "time": "21:37"
+  }
+}

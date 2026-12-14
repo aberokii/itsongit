@@ -1,0 +1,29 @@
+{
+  "title": "GenOffice: free Microsoft 365 alternative",
+  "video": "FINAL.mp4",
+  "thumbnail": "FINAL_thumbnail.png",
+  "repo_url": "https://github.com/genspark-ai/genoffice",
+  "keyword": "OFFICE",
+  "caption": "Microsoft 365 Personal charges $99.99/year for Word, Excel and PowerPoint. GenOffice opens and edits the same files for free \ud83d\udcc4\n\n\u2705 Opens and saves real .docx, .xlsx and .pptx files\n\u2705 An AI agent next to every document, with one-click rollback\n\u2705 Builds whole slide decks from one prompt\n\u2705 Edits PDFs in place, no subscription\n\n\ud83d\udcbb Mac \u00b7 Windows \u00b7 Linux\n\u2139\ufe0f The editors are free; the AI needs a Genspark sign-in or your own AI provider key (provider usage costs may apply)\n\nComment \"OFFICE\" and I'll DM you the link \ud83d\udd17\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #microsoft365 #word #excel #productivity #freeapps #techtips",
+  "dm_pitch": "GenOffice, the free open-source Microsoft 365 alternative \ud83d\udcc4",
+  "install": "Download from GitHub Releases",
+  "dm_on_any_comment": true,
+  "follow_gate": true,
+  "slot": 2,
+  "price_source": "https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products",
+  "experiment": {
+    "format": "classic",
+    "hook": "price",
+    "topic": "subscription",
+    "window": "night"
+  },
+  "idempotencyKey": "c402d447-6a40-46a0-a955-634d18695453",
+  "zernio": {
+    "postId": "6b1fb184d7147f82901ca0a7",
+    "status": "scheduled",
+    "scheduledFor": "2026-12-14T20:37:00.000Z",
+    "url": null,
+    "automationId": "6b1fb1867171ccb607ed18e4",
+    "slot": 2
+  }
+}

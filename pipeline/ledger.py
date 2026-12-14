@@ -39,6 +39,24 @@ try:
 except SystemExit:
     pass
 
+# Never forget: Zernio's /posts page only covers the latest 100 posts and older video folders may be missing from the
+# checkout, so carry forward every row of the previous ledger that this run couldn't see (or only saw as a stale local
+# "scheduled" status). Without this, old repos silently drop off the skip-list and can be picked again.
+import re  # noqa: E402
+_old = ROOT / "POSTED_REPOS.md"
+if _old.exists():
+    for ln in _old.read_text().splitlines():
+        m = re.match(r"\|\s*\d+\s*\|\s*\[([^\]]+)\]\([^)]*\)\s*\|([^|]*)\|([^|]*)\|([^|]*)\|([^|]*)\|([^|]*)\|", ln)
+        if not m:
+            continue
+        repo, video, kw, status, when, url = (s.strip() for s in m.groups())
+        prev = {"repo": repo, "video": video, "title": "", "keyword": kw, "status": status, "when": when, "url": url}
+        cur = rows.get(repo.lower())
+        if cur is None:
+            rows[repo.lower()] = prev
+        elif url and not cur.get("url"):
+            cur.update(status=status, when=when, url=url)
+
 items = sorted(rows.values(), key=lambda r: r["video"])
 (ROOT / "data/posted.json").write_text(json.dumps([r["repo"] for r in items], indent=1))
 lines = ["# Repos used for @itsongit content", "",
