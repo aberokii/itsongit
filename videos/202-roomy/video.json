@@ -1,0 +1,206 @@
+{
+ "repo": "krezio/roomy",
+ "name": "Roomy",
+ "title": "Roomy: free CCleaner alternative",
+ "slot": 2,
+ "keyword": "SPACE",
+ "paid": {
+  "name": "CCleaner Professional",
+  "price": "$44.95",
+  "per": "/year",
+  "anchor": "forty",
+  "source": "https://www.ccleaner.com/ccleaner/professional"
+ },
+ "icon": "https://raw.githubusercontent.com/krezio/roomy/main/site/assets/icon-512.png",
+ "job": "Frees up your full C: drive",
+ "platforms": [
+  "Windows"
+ ],
+ "install": "Download from GitHub Releases",
+ "install_url": "https://roomy.krezio.xyz",
+ "caption": "CCleaner Professional charges $44.95/year to clean up your PC. Roomy does it for free 🧹\n\n✅ Finds Windows Update leftovers, app and browser caches, temp files\n✅ Spots big old installers and Steam games you haven't played in 2+ months\n✅ Space map shows exactly what's eating your drive\n✅ No telemetry, no accounts, 100% free\n\n💻 Windows 10 · Windows 11\nℹ️ Roomy is a Windows-only app. The GitHub download is not code-signed, so Windows SmartScreen may warn on first launch (click More info, then Run anyway). The Microsoft Store version has no warning. CCleaner's $44.95/year is its Professional plan.\n\nComment \"SPACE\" and I'll DM you the link 🔗\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #windows #windows11 #pctips #freeapps #techtips",
+ "dm_pitch": "Roomy, the free open-source CCleaner alternative 🧹",
+ "thumb": {
+  "big": "FREE",
+  "line1": "CCleaner",
+  "line2": "alternative"
+ },
+ "topic_arm": "utility",
+ "format": "story",
+ "demo": {
+  "url": "https://raw.githubusercontent.com/krezio/roomy/main/docs/roomy-demo.gif",
+  "start": 1
+ },
+ "_research": {
+  "facts": [
+   {
+    "fact": "Tagline: 'Your C: drive is full. Let's fix that.' It shows what's eating your space in plain English and cleans the safe stuff in one click.",
+    "source": "README header"
+   },
+   {
+    "fact": "Each item says what it is, why it's there and whether it's safe before you touch anything.",
+    "source": "README 'Why'"
+   },
+   {
+    "fact": "Goes after space other cleaners skip: GPU shader caches, app caches, Windows Update leftovers, forgotten Steam games.",
+    "source": "README 'Why'"
+   },
+   {
+    "fact": "The hidden hibernation file is often 6 to 16 GB.",
+    "source": "README 'What it finds'"
+   },
+   {
+    "fact": "Finds Steam games you haven't played in 2+ months (uninstalls through Steam).",
+    "source": "README 'What it finds'"
+   },
+   {
+    "fact": "A Space map lets you click down folder by folder and see the biggest files on your PC.",
+    "source": "README 'What it finds'"
+   },
+   {
+    "fact": "Browser caches for Chrome, Edge, Brave, Vivaldi, Firefox, Opera; app caches for Discord, Spotify, Slack, Teams and more.",
+    "source": "README table"
+   },
+   {
+    "fact": "Read-only scan: nothing is deleted until you click Clean up. Documents, Desktop, Pictures etc. are hard-blocked.",
+    "source": "README 'Privacy & safety'"
+   },
+   {
+    "fact": "No telemetry, no accounts, no admin needed (only the Windows leftovers category asks).",
+    "source": "README 'Privacy & safety'"
+   },
+   {
+    "fact": "Demo run: found 32.5 GB safe to clean, freed 26.2 GB, C: went from 9.6 GB free to 35.8 GB free.",
+    "source": "README demo GIF / docs/shots/03-results.png, 07-done.png (demo data, not a real PC)"
+   }
+  ],
+  "screenshots": [
+   {
+    "url": "https://raw.githubusercontent.com/krezio/roomy/main/docs/shots/03-results.png",
+    "desc": "Results: 32.5 GB safe to clean, categories with SAFE tags, Clean up 26.2 GB button"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/krezio/roomy/main/docs/shots/05-space-map.png",
+    "desc": "Space map: C: folders by size plus Biggest files list"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/krezio/roomy/main/docs/shots/07-done.png",
+    "desc": "Done: You just freed 26.2 GB, before/after bars 9.6 to 35.8 GB free"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/krezio/roomy/main/docs/shots/02-scanning.png",
+    "desc": "Scanning: Looking around your PC, live found-so-far list"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/krezio/roomy/main/docs/shots/04-review.png",
+    "desc": "Old installers list with Your call items (unticked ones are optional)"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/krezio/roomy/main/docs/shots/01-home.png",
+    "desc": "Home: C: drive 9.6 GB free, Almost full, Scan my PC (not looked at; 200 OK)"
+   }
+  ],
+  "stars": 1721,
+  "contributors": "12 (owner 47 commits, 4 and 2 from others, 9 single-commit); 5 language translators credited",
+  "downloads": "about 63,000 total across 9 releases (v0.1.8: 15,469 Setup + 13,686 portable)",
+  "created": "2026-11-12 (about 1 month old; latest release v0.1.8 on 2026-12-04, pushed 2026-12-13)",
+  "doubts": [
+   "Price period: ccleaner.com/ccleaner/professional shows 'Get Pro $44.95' but the fetched text doesn't state the billing period; third-party reviews say $44.95/year. Pro Plus is $64.95 (promo $39.95), cheaper than Pro only as a promo, so Pro is the right tier. Re-check in a browser before posting. WebFetch got 403, curl with browser UA worked.",
+   "Not on winget (no krezio/Roomy manifest found; the owner has a winget-pkgs fork but no merged manifest). Install is GitHub Releases / Microsoft Store (id 9P983BK0XVMC, README links it; not independently fetched).",
+   "Signing: README says the Store version has 'no unknown publisher warning', implying the direct GitHub exe is not code-signed. Not verified with a signature check, so the SmartScreen line says 'may warn'.",
+   "Real-ness: looks genuine. 1,721 stars in a month with 79 forks, 63k downloads, 12 contributors, active releases. Owner krezio (account since 2020) has only one other notable repo, framecalm (38 stars); no star-farming pattern. Stars/downloads grew fast but are plausible for a viral Windows tool.",
+   "Screenshots show demo data (--demo flag), fine but not a real PC. README says the scan numbers (32.5 GB) come from that demo.",
+   "CCleaner comparison: CCleaner's free tier also cleans junk; Pro adds scheduled/automatic cleaning, updater, health check. Say 'to clean your PC' not 'to unlock cleaning'.",
+   "README says 'Free, offline' but also one GitHub version check at launch (Settings can turn it off); don't say 'never connects'.",
+   "icon is a light-grey rounded square with a dark ring (opaque), fine."
+  ]
+ },
+ "beats": [
+  {
+   "say": "If your C drive is always full, stop scrolling. A free app fixes it.",
+   "scene": "slam",
+   "text": "C: drive full?",
+   "accent": "free",
+   "sub": "a free app fixes it",
+   "tone": "neg",
+   "mood": "shock"
+  },
+  {
+   "say": "Wait, where did all my space go?",
+   "scene": "character",
+   "text": "Where did it go?! 😭",
+   "mood": "worried",
+   "select": "space"
+  },
+  {
+   "say": "CCleaner charges forty five bucks a year. Roomy costs nothing.",
+   "scene": "versus",
+   "mood": "point",
+   "select": "nothing"
+  },
+  {
+   "say": "It scans your PC and says, in plain English, what's safe to delete.",
+   "scene": "app",
+   "image": "assets/results.png",
+   "text": "Safe to clean",
+   "mood": "excited",
+   "accent": "plain",
+   "select": "safe"
+  },
+  {
+   "say": "Update leftovers, app caches, even Steam games you haven't played in months.",
+   "scene": "list",
+   "text": "It finds",
+   "items": [
+    {
+     "label": "♻️ Windows Update",
+     "anchor": "leftovers"
+    },
+    {
+     "label": "🧩 App caches",
+     "anchor": "caches"
+    },
+    {
+     "label": "🎮 Old Steam games",
+     "anchor": "steam"
+    }
+   ],
+   "select": "months"
+  },
+  {
+   "say": "And your hidden hibernation file is often up to sixteen gigs.",
+   "scene": "slam",
+   "text": "16 GB, hidden",
+   "accent": "hidden",
+   "sub": "the hibernation file",
+   "mood": "shock"
+  },
+  {
+   "say": "The space map shows what's eating your drive, folder by folder.",
+   "scene": "app",
+   "image": "assets/spacemap.png",
+   "text": "Space map",
+   "mood": "smug",
+   "accent": "eating",
+   "select": "map"
+  },
+  {
+   "say": "It's CCleaner, minus the price tag.",
+   "scene": "slam",
+   "text": "Minus the price tag",
+   "accent": "price",
+   "mood": "smug"
+  },
+  {
+   "say": "Comment Space, and I'll send you the link.",
+   "scene": "cta",
+   "mood": "point"
+  }
+ ],
+ "hook_style": "story",
+ "window": "night",
+ "publish": {
+  "date": "2026-12-15",
+  "time": "21:56"
+ }
+}

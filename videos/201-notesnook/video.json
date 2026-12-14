@@ -1,0 +1,109 @@
+{
+ "repo": "streetwriters/notesnook",
+ "name": "Notesnook",
+ "title": "Notesnook: free Evernote alternative",
+ "slot": 1,
+ "keyword": "NOTES",
+ "topic_arm": "subscription",
+ "format": "classic",
+ "paid": {
+  "name": "Evernote Starter",
+  "price": "$99",
+  "per": "/year",
+  "anchor": "ninety",
+  "source": "https://evernote.com/compare-plans"
+ },
+ "icon": "https://raw.githubusercontent.com/streetwriters/notesnook/master/apps/desktop/assets/icons/512x512.png",
+ "hook": "Evernote charges you ninety nine dollars a year to sync your notes. This app does it for free.",
+ "job": "Syncs private notes everywhere",
+ "platforms": [
+  "Mac",
+  "Windows",
+  "Linux",
+  "iPhone",
+  "Android"
+ ],
+ "demo": {
+  "images": [
+   "https://notesnook.com/assets/static/hero-image-dark-mobile-1.DGbO5-UL.png",
+   "https://notesnook.com/assets/static/editor-tasklist-mobile-dark.Cjo-bcbf.png"
+  ]
+ },
+ "features": [
+  {
+   "say": "Everything is end-to-end encrypted, so only you can read your notes.",
+   "images": [
+    "https://notesnook.com/assets/static/hero-image-dark-6.Cos6t7z5.png"
+   ],
+   "chips": [
+    {
+     "label": "🔒 End-to-end encrypted",
+     "anchor": "encrypted"
+    }
+   ]
+  },
+  {
+   "say": "Write tasks, tables and code in one clean editor.",
+   "images": [
+    "https://notesnook.com/assets/static/tasklist-dark.CBh-SmD9.png",
+    "https://notesnook.com/assets/static/table-dark.DUffFf1P.png"
+   ],
+   "swap_anchor": "tables",
+   "chips": [
+    {
+     "label": "✅ Tasks",
+     "anchor": "tasks"
+    },
+    {
+     "label": "📊 Tables",
+     "anchor": "tables"
+    }
+   ]
+  },
+  {
+   "say": "Unlimited notes sync across all your devices, and you can import your Evernote notes.",
+   "images": [
+    "https://notesnook.com/assets/static/editor-default-dark.DqNetKfj.png"
+   ],
+   "chips": [
+    {
+     "label": "♾ Unlimited notes",
+     "anchor": "unlimited"
+    },
+    {
+     "label": "📥 Evernote import",
+     "anchor": "import"
+    }
+   ]
+  }
+ ],
+ "nolist": [
+  {
+   "say": "No ads.",
+   "label": "Ads"
+  },
+  {
+   "say": "No tracking.",
+   "label": "Tracking"
+  },
+  {
+   "say": "No note limit.",
+   "label": "Note limit"
+  }
+ ],
+ "install": "brew install --cask notesnook",
+ "install_url": "https://notesnook.com/",
+ "caption": "Evernote charges $99/year to sync your notes. Notesnook does it for free 📝\n\n✅ End-to-end encrypted, only you can read your notes\n✅ Tasks, tables, code and images in one clean editor\n✅ Unlimited notes synced across all your devices\n✅ Imports your notes from Evernote\n\n💻 Mac · Windows · Linux · iPhone · Android\nℹ️ The free plan has no time limit; paid plans (from $1.99/month) add more storage, bigger files and higher limits\n\nComment \"NOTES\" and I'll DM you the link 🔗\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #notetaking #evernote #privacy #productivity #freeapps #techtips",
+ "dm_pitch": "Notesnook, the free open-source Evernote alternative 📝",
+ "thumb": {
+  "big": "FREE",
+  "line1": "Evernote",
+  "line2": "alternative"
+ },
+ "hook_style": "demo",
+ "window": "evening",
+ "publish": {
+  "date": "2026-12-15",
+  "time": "19:43"
+ }
+}

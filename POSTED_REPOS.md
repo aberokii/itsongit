@@ -198,6 +198,9 @@ The scout (`pipeline/scout.py`) skips these automatically via `data/posted.json`
 | 191 | [KDE/gcompris](https://github.com/KDE/gcompris) | 194-gcompris | KIDS | published | 2026-12-13T11:47 | https://www.instagram.com/reel/Dg4zhuUznjN/ |
 | 192 | [Wox-launcher/Wox](https://github.com/Wox-launcher/Wox) | 195-wox | SEARCH | published | 2026-12-13T17:32 | https://www.instagram.com/reel/Dg5a--Xh2cO/ |
 | 193 | [JosefNemec/Playnite](https://github.com/JosefNemec/Playnite) | 196-playnite | GAMES | published | 2026-12-13T20:18 | https://www.instagram.com/reel/Dg5t-RdtbVS/ |
-| 194 | [westpoint-io/mimik](https://github.com/westpoint-io/mimik) | 197-mimik | GUIDE | scheduled | 2026-12-14T11:23 |  |
-| 195 | [ACE-Music/ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash) | 198-acemusic | MUSIC | scheduled | 2026-12-14T18:41 |  |
-| 196 | [genspark-ai/genoffice](https://github.com/genspark-ai/genoffice) | 199-genoffice | OFFICE | scheduled | 2026-12-14T20:37 |  |
+| 194 | [westpoint-io/mimik](https://github.com/westpoint-io/mimik) | 197-mimik | GUIDE | published | 2026-12-14T11:24 | https://www.instagram.com/reel/Dg7VqEWBnw9/ |
+| 195 | [ACE-Music/ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash) | 198-acemusic | MUSIC | published | 2026-12-14T18:42 | https://www.instagram.com/reel/Dg8HySQtuXX/ |
+| 196 | [genspark-ai/genoffice](https://github.com/genspark-ai/genoffice) | 199-genoffice | OFFICE | published | 2026-12-14T20:39 | https://www.instagram.com/reel/Dg8VLICTTU-/ |
+| 197 | [RawTherapee/RawTherapee](https://github.com/RawTherapee/RawTherapee) | 200-rawtherapee | RAW | scheduled | 2026-12-15T10:26 |  |
+| 198 | [streetwriters/notesnook](https://github.com/streetwriters/notesnook) | 201-notesnook | NOTES | scheduled | 2026-12-15T18:43 |  |
+| 199 | [krezio/roomy](https://github.com/krezio/roomy) | 202-roomy | SPACE | scheduled | 2026-12-15T20:56 |  |

@@ -1,0 +1,29 @@
+{
+  "title": "Roomy: free CCleaner alternative",
+  "video": "FINAL.mp4",
+  "thumbnail": "FINAL_thumbnail.png",
+  "repo_url": "https://github.com/krezio/roomy",
+  "keyword": "SPACE",
+  "caption": "CCleaner Professional charges $44.95/year to clean up your PC. Roomy does it for free \ud83e\uddf9\n\n\u2705 Finds Windows Update leftovers, app and browser caches, temp files\n\u2705 Spots big old installers and Steam games you haven't played in 2+ months\n\u2705 Space map shows exactly what's eating your drive\n\u2705 No telemetry, no accounts, 100% free\n\n\ud83d\udcbb Windows 10 \u00b7 Windows 11\n\u2139\ufe0f Roomy is a Windows-only app. The GitHub download is not code-signed, so Windows SmartScreen may warn on first launch (click More info, then Run anyway). The Microsoft Store version has no warning. CCleaner's $44.95/year is its Professional plan.\n\nComment \"SPACE\" and I'll DM you the link \ud83d\udd17\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #windows #windows11 #pctips #freeapps #techtips",
+  "dm_pitch": "Roomy, the free open-source CCleaner alternative \ud83e\uddf9",
+  "install": "Download from GitHub Releases",
+  "dm_on_any_comment": true,
+  "follow_gate": true,
+  "slot": 2,
+  "price_source": "https://www.ccleaner.com/ccleaner/professional",
+  "experiment": {
+    "format": "story",
+    "hook": "story",
+    "topic": "utility",
+    "window": "night"
+  },
+  "idempotencyKey": "35772c19-97ae-4002-9f44-ed9b2e3115e5",
+  "zernio": {
+    "postId": "6b2082a3fe0782e46998533f",
+    "status": "scheduled",
+    "scheduledFor": "2026-12-15T20:56:00.000Z",
+    "url": null,
+    "automationId": "6b2082a4c655aa83f67fc13b",
+    "slot": 2
+  }
+}

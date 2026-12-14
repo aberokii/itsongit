@@ -1,0 +1,211 @@
+{
+  "repo": "RawTherapee/RawTherapee",
+  "name": "RawTherapee",
+  "title": "RawTherapee: free Lightroom alternative",
+  "keyword": "RAW",
+  "slot": 0,
+  "paid": {
+    "name": "Lightroom",
+    "price": "$11.99",
+    "per": "/month",
+    "anchor": "twelve",
+    "source": "https://www.adobe.com/products/photoshop-lightroom/plans.html"
+  },
+  "icon": "https://raw.githubusercontent.com/RawTherapee/RawTherapee/dev/rtdata/icons/hicolor/256x256/apps/rawtherapee.png",
+  "job": "Makes your photos look pro",
+  "platforms": [
+    "Mac",
+    "Windows",
+    "Linux"
+  ],
+  "install": "brew install --cask rawtherapee",
+  "install_url": "https://www.rawtherapee.com/",
+  "caption": "Lightroom charges $11.99/month to edit your raw photos. RawTherapee does it for free 📸\n\n✅ Develops raw files from a huge range of cameras\n✅ Non-destructive editing, your original is never touched\n✅ Before/after view, curves, local adjustments and noise reduction\n✅ No subscription, no account, 100% free\n\n💻 Mac · Windows · Linux\nℹ️ RawTherapee is a bit more hands-on than Lightroom and has no photo library or cloud sync. Lightroom's $11.99/month is the Lightroom plan (1TB cloud storage), billed annually\n\nComment \"RAW\" and I'll DM you the link 🔗\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #photography #photoediting #lightroom #freeapps #techtips",
+  "dm_pitch": "RawTherapee, the free open-source Lightroom alternative 📸",
+  "thumb": {
+    "big": "FREE",
+    "line1": "Lightroom",
+    "line2": "alternative"
+  },
+  "topic_arm": "hobby",
+  "format": "story",
+  "demo": {
+    "images": [
+      "https://rawtherapee.com/rt57_field_sunset.jpg",
+      "https://rawtherapee.com/images/carousel/100_rt59_provence_local_maskxxx.jpg"
+    ]
+  },
+  "_research": {
+    "facts": [
+      {
+        "fact": "RawTherapee is a cross-platform raw photo processing program, free and open source.",
+        "source": "https://github.com/RawTherapee/RawTherapee#readme"
+      },
+      {
+        "fact": "It develops raw files from a broad range of digital cameras, plus HDR DNG, JPEG, TIFF and PNG files.",
+        "source": "https://github.com/RawTherapee/RawTherapee#readme"
+      },
+      {
+        "fact": "Notable for the advanced control it gives over demosaicing and the development process.",
+        "source": "https://github.com/RawTherapee/RawTherapee#readme"
+      },
+      {
+        "fact": "Non-destructive, 32-bit floating-point processing engine.",
+        "source": "https://www.rawtherapee.com/"
+      },
+      {
+        "fact": "Can use two demosaicing algorithms on the same image.",
+        "source": "https://www.rawtherapee.com/"
+      },
+      {
+        "fact": "Composites pixel-shift raw files with automatic ghost masking.",
+        "source": "https://www.rawtherapee.com/"
+      },
+      {
+        "fact": "Has dark frame subtraction, flat field correction and hot/dead pixel correction.",
+        "source": "https://www.rawtherapee.com/"
+      },
+      {
+        "fact": "Has a Film Negative tool (visible in the official screenshot) and Capture Sharpening, Local Adjustments, Dynamic Range Compression.",
+        "source": "https://rawtherapee.com/images/carousel/111_rt57_film_negative.jpg"
+      },
+      {
+        "fact": "Runs on Linux (AppImage, x86_64 and ARM64), Windows (x86_64 and ARM64) and macOS (universal build); available in over 15 languages.",
+        "source": "https://www.rawtherapee.com/"
+      },
+      {
+        "fact": "Lightroom plan: US$11.99/mo, 1TB cloud storage (US$119.88/yr).",
+        "source": "https://www.adobe.com/products/photoshop-lightroom/plans.html"
+      }
+    ],
+    "screenshots": [
+      {
+        "url": "https://rawtherapee.com/rt57_field_sunset.jpg",
+        "desc": "Editing a sunset field photo: filmstrip on top, tone curves and Dynamic Range Compression on the right, history on the left"
+      },
+      {
+        "url": "https://rawtherapee.com/images/carousel/100_rt59_provence_local_maskxxx.jpg",
+        "desc": "Before/after split of a dark dusk town photo with Local Adjustments (sky and land spots) and a long history list (README hero image)"
+      },
+      {
+        "url": "https://rawtherapee.com/images/carousel/101_rt57_drosera_rotundifolia.jpg",
+        "desc": "Macro of red sundew plant with Color Toning panel and a filmstrip of edited shots"
+      },
+      {
+        "url": "https://rawtherapee.com/images/carousel/112_rt58_amanita_muscaria_capture_sharpening.jpg",
+        "desc": "Before/after at 100% of a red mushroom with Capture Sharpening panel"
+      },
+      {
+        "url": "https://rawtherapee.com/images/carousel/111_rt57_film_negative.jpg",
+        "desc": "Before/after of a scanned film negative inverted with the Film Negative tool"
+      },
+      {
+        "url": "https://rawtherapee.com/rt57_misty_morning.jpg",
+        "desc": "Misty field sunrise with exposure sliders and tone curves (Tone curve 1/2)"
+      }
+    ],
+    "stars": 4335,
+    "contributors": "about 118 (GitHub contributors list, per_page=1 last page)",
+    "latest_release": {
+      "tag": "5.13",
+      "published": "2026-07-26",
+      "downloads": "Windows x64 installer 151,608; Linux x64 AppImage 26,576; Windows ARM64 23,913; Linux ARM64 AppImage 10,318; macOS zip 2,059"
+    },
+    "doubts": [
+      "Keyword RAW was used on 135-rapidraw (2026-11-23), 3 weeks ago, so outside the 7-day window but spoken the same.",
+      "darktable (074) and RapidRAW (135) are similar raw editors already posted; variety risk.",
+      "Last push 2026-11-29 (15 days ago); last release 5.13 in July 2026.",
+      "README says 'powerful'; do not echo that word (banned). README says it is aimed at enthusiasts, needs some learning, and lacks digital asset management, so it is not a full Lightroom library replacement (caveat is in the caption).",
+      "Adobe page shows Lightroom plan US$11.99/mo (annual plan, billed monthly) with 1TB; Photography plan is US$19.99/mo. Page also lists Lightroom at US$119.88/yr. Fetched via summarizer, so re-check the figure on the live page if wanted.",
+      "Brew cask 'rawtherapee' verified (v5.13); winget id RawTherapee.RawTherapee exists (5.13).",
+      "Icon is a 256x256 transparent PNG (colour wheel), the minimum size.",
+      "Screenshots 100/101/111/112 are official site carousel images (README hero is the first one); all show the real app UI. The portrait photo (102) is not a UI shot and was not used."
+    ]
+  },
+  "beats": [
+    {
+      "say": "Photographers pay Lightroom twelve bucks a month just to edit their photos.",
+      "scene": "slam",
+      "text": "$12 a month",
+      "accent": "twelve",
+      "sub": "just to edit your photos",
+      "tone": "neg",
+      "mood": "shock"
+    },
+    {
+      "say": "Wait. There's a free app for that?",
+      "scene": "character",
+      "text": "There's a free app?! 😳",
+      "mood": "shock",
+      "select": "free"
+    },
+    {
+      "say": "Lightroom: twelve bucks a month. RawTherapee: zero.",
+      "scene": "versus",
+      "mood": "point",
+      "select": "zero"
+    },
+    {
+      "say": "Curves, exposure, colours, right on the raw file, and your original never changes.",
+      "scene": "app",
+      "image": "https://rawtherapee.com/rt57_field_sunset.jpg",
+      "text": "Original stays untouched",
+      "mood": "excited",
+      "accent": "never",
+      "select": "curves"
+    },
+    {
+      "say": "Slide between before and after, and fix just the sky with a local mask.",
+      "scene": "app",
+      "image": "https://rawtherapee.com/images/carousel/100_rt59_provence_local_maskxxx.jpg",
+      "text": "Before / after",
+      "mood": "smug",
+      "accent": "sky",
+      "select": "before"
+    },
+    {
+      "say": "And it gets better.",
+      "scene": "character",
+      "text": "It gets better 👀",
+      "mood": "excited"
+    },
+    {
+      "say": "It flips old film negatives, sharpens tiny details, and cleans up noise.",
+      "scene": "list",
+      "text": "It even does",
+      "items": [
+        {
+          "label": "🎞 Film negatives",
+          "anchor": "negatives"
+        },
+        {
+          "label": "🔍 Sharpening",
+          "anchor": "sharpens"
+        },
+        {
+          "label": "✨ Noise cleanup",
+          "anchor": "noise"
+        }
+      ],
+      "select": "old"
+    },
+    {
+      "say": "It's Lightroom, minus the subscription. On Mac, Windows and Linux.",
+      "scene": "slam",
+      "text": "Minus the subscription",
+      "accent": "subscription",
+      "mood": "smug"
+    },
+    {
+      "say": "Comment Raw, and I'll send you the link.",
+      "scene": "cta",
+      "mood": "point"
+    }
+  ],
+  "hook_style": "story",
+  "window": "midday",
+  "publish": {
+    "date": "2026-12-15",
+    "time": "11:26"
+  }
+}

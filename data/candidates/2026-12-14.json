@@ -6,13 +6,13 @@
    "url": "https://github.com/FortoGraphy/prism-download-manager",
    "description": "Free, open-source IDM alternative for Windows, macOS and Linux \u2014 up to 32 connections, browser integration, video & MP3 downloads, torrents, crash-safe resume.",
    "homepage": "https://prismdl.site",
-   "stars": 4499,
-   "forks": 275,
+   "stars": 4608,
+   "forks": 279,
    "contributors": 1,
-   "releaseDownloads": 347110,
+   "releaseDownloads": 270654,
    "license": "MIT",
    "created": "2026-10-15",
-   "pushed": "2026-12-11",
+   "pushed": "2026-12-14",
    "topics": [
     "bittorrent",
     "browser-extension",
@@ -43,17 +43,17 @@
     "gh-search"
    ],
    "flags": [],
-   "score": 22.61
+   "score": 22.63
   },
   {
    "repo": "clash-verge-rev/clash-verge-rev",
    "url": "https://github.com/clash-verge-rev/clash-verge-rev",
    "description": "A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience",
    "homepage": "https://www.clashverge.dev",
-   "stars": 164329,
-   "forks": 11794,
+   "stars": 164481,
+   "forks": 11798,
    "contributors": 30,
-   "releaseDownloads": 6140201,
+   "releaseDownloads": 6227448,
    "license": "GPL-3.0",
    "created": "2023-11-21",
    "pushed": "2026-12-14",
@@ -78,14 +78,45 @@
    "score": 22.29
   },
   {
+   "repo": "xtool-org/xtool",
+   "url": "https://github.com/xtool-org/xtool",
+   "description": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
+   "homepage": "https://xtool.sh",
+   "stars": 18251,
+   "forks": 1247,
+   "contributors": 22,
+   "releaseDownloads": 35652,
+   "license": "MIT",
+   "created": "2024-11-17",
+   "pushed": "2026-12-14",
+   "topics": [
+    "ios",
+    "linux",
+    "swift",
+    "swift-package-manager",
+    "windows",
+    "xcode"
+   ],
+   "alternativeTo": null,
+   "arm": "utility",
+   "famousPaid": null,
+   "devPro": 0,
+   "sources": [
+    "gittrend",
+    "gh-trending-weekly"
+   ],
+   "flags": [],
+   "score": 21.7
+  },
+  {
    "repo": "qianyiai/KuroCat",
    "url": "https://github.com/qianyiai/KuroCat",
    "description": "KuroCat \u2014 Free open-source 3D/2D desktop typing cat pet & AI companion (Bongo Cat alternative, Rust/Tauri, Win/Mac/Linux/Android)",
    "homepage": "https://kurocat.org",
-   "stars": 3361,
-   "forks": 428,
+   "stars": 3379,
+   "forks": 431,
    "contributors": 12,
-   "releaseDownloads": 42347,
+   "releaseDownloads": 30220,
    "license": "MIT",
    "created": "2026-11-21",
    "pushed": "2026-12-14",
@@ -126,10 +157,10 @@
    "url": "https://github.com/hugohe3/ppt-master",
    "description": "AI turns documents or topics into real, native PowerPoint decks\u2014with native shapes, transitions and animations, data-backed charts and tables on demand, audio narration from speaker notes, and support for your own .pptx templates. \u00b7 by Hugo He",
    "homepage": "https://hugohe3.github.io/ppt-master-examples/",
-   "stars": 84507,
-   "forks": 6539,
+   "stars": 84630,
+   "forks": 6549,
    "contributors": 30,
-   "releaseDownloads": 68303,
+   "releaseDownloads": 38860,
    "license": "MIT",
    "created": "2025-12-10",
    "pushed": "2026-12-14",
@@ -156,44 +187,14 @@
    "score": 21.14
   },
   {
-   "repo": "xtool-org/xtool",
-   "url": "https://github.com/xtool-org/xtool",
-   "description": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
-   "homepage": "https://xtool.sh",
-   "stars": 18106,
-   "forks": 1259,
-   "contributors": 22,
-   "releaseDownloads": 34954,
-   "license": "MIT",
-   "created": "2024-11-17",
-   "pushed": "2026-12-13",
-   "topics": [
-    "ios",
-    "linux",
-    "swift",
-    "swift-package-manager",
-    "windows",
-    "xcode"
-   ],
-   "alternativeTo": null,
-   "arm": "utility",
-   "famousPaid": null,
-   "devPro": 0,
-   "sources": [
-    "gittrend"
-   ],
-   "flags": [],
-   "score": 20.31
-  },
-  {
    "repo": "tiann/iDroid",
    "url": "https://github.com/tiann/iDroid",
    "description": "Open an app. You're in iOS.",
    "homepage": "https://idroid.run/",
-   "stars": 12121,
-   "forks": 1311,
+   "stars": 12948,
+   "forks": 1417,
    "contributors": 30,
-   "releaseDownloads": 309382,
+   "releaseDownloads": 152412,
    "license": "GPL-3.0",
    "created": "2026-12-09",
    "pushed": "2026-12-14",
@@ -211,15 +212,15 @@
     "gh-search"
    ],
    "flags": [],
-   "score": 20.01
+   "score": 20.07
   },
   {
    "repo": "mrnote-ai/MRNote",
    "url": "https://github.com/mrnote-ai/MRNote",
    "description": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).",
    "homepage": "https://mr-note.com",
-   "stars": 2819,
-   "forks": 251,
+   "stars": 2961,
+   "forks": 252,
    "contributors": 0,
    "releaseDownloads": 0,
    "license": "AGPL-3.0",
@@ -255,17 +256,17 @@
     "gittrend"
    ],
    "flags": [],
-   "score": 19.3
+   "score": 19.34
   },
   {
    "repo": "irori-app/irori",
    "url": "https://github.com/irori-app/irori",
    "description": "Every game you own, around one fire. A fast, native game launcher for Linux, macOS and Windows: Epic Games, GOG, Amazon, itch.io, Steam, emulators and your own games in one library.",
    "homepage": "https://irori.app",
-   "stars": 387,
+   "stars": 395,
    "forks": 23,
    "contributors": 13,
-   "releaseDownloads": 2996,
+   "releaseDownloads": 3180,
    "license": "GPL-3.0",
    "created": "2026-10-23",
    "pushed": "2026-12-14",
@@ -296,17 +297,17 @@
     "gittrend"
    ],
    "flags": [],
-   "score": 19.25
+   "score": 19.27
   },
   {
    "repo": "spin311/epic-free-games-claim",
    "url": "https://github.com/spin311/epic-free-games-claim",
    "description": "Browser extension that automatically claims free games from the Epic Games Store, Steam, GOG, IndieGala and Prime Gaming. Chrome & Firefox. Free and open source (GPL-3.0).",
    "homepage": null,
-   "stars": 1636,
-   "forks": 83,
-   "contributors": 4,
-   "releaseDownloads": 4232,
+   "stars": 1785,
+   "forks": 88,
+   "contributors": 5,
+   "releaseDownloads": 4991,
    "license": "GPL-3.0",
    "created": "2025-06-28",
    "pushed": "2026-12-14",
@@ -336,20 +337,20 @@
     "gittrend"
    ],
    "flags": [],
-   "score": 19.09
+   "score": 19.16
   },
   {
    "repo": "realidkroo/Mochy-Music",
    "url": "https://github.com/realidkroo/Mochy-Music",
    "description": "A modern, cool, sleek music player. made with <3",
    "homepage": "https://mochy.fun/",
-   "stars": 7456,
-   "forks": 266,
+   "stars": 7661,
+   "forks": 272,
    "contributors": 30,
-   "releaseDownloads": 92216,
+   "releaseDownloads": 103653,
    "license": "GPL-3.0",
    "created": "2026-06-15",
-   "pushed": "2026-12-13",
+   "pushed": "2026-12-14",
    "topics": [
     "music",
     "music-player",
@@ -365,17 +366,17 @@
     "gittrend"
    ],
    "flags": [],
-   "score": 18.77
+   "score": 18.79
   },
   {
    "repo": "modelflare-ai/AnyModelBot",
    "url": "https://github.com/modelflare-ai/AnyModelBot",
    "description": "\ud83e\udd16 Open-source, local-first alternative to Grok Bot, OpenAI dots and Claude Duet. Your own AI bots on any model: GPT, Claude, Gemini, Grok, DeepSeek, Kimi, GLM and 70+ more through one Modelflare key. Reach them in the app, WeChat or Feishu; they remember you, work in the background, run commands and use your computer. Pay per use.",
    "homepage": "https://anymodel.bot/",
-   "stars": 5394,
-   "forks": 148,
+   "stars": 5393,
+   "forks": 147,
    "contributors": 7,
-   "releaseDownloads": 3600,
+   "releaseDownloads": 3786,
    "license": "MIT",
    "created": "2026-10-27",
    "pushed": "2026-12-13",
@@ -416,10 +417,10 @@
    "url": "https://github.com/unslothai/unsloth",
    "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
    "homepage": "https://unsloth.ai",
-   "stars": 83925,
-   "forks": 7939,
+   "stars": 84029,
+   "forks": 7931,
    "contributors": 30,
-   "releaseDownloads": 438953,
+   "releaseDownloads": 506736,
    "license": "Apache-2.0",
    "created": "2023-11-29",
    "pushed": "2026-12-14",
@@ -456,14 +457,55 @@
    "score": 18.62
   },
   {
+   "repo": "ethanplusai/sellbird",
+   "url": "https://github.com/ethanplusai/sellbird",
+   "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
+   "homepage": "https://sellbird.ai",
+   "stars": 11270,
+   "forks": 2234,
+   "contributors": 30,
+   "releaseDownloads": 153,
+   "license": "AGPL-3.0",
+   "created": "2026-03-12",
+   "pushed": "2026-12-12",
+   "topics": [
+    "ai-agent",
+    "autonomous-agent",
+    "claude",
+    "claude-code",
+    "codex",
+    "cold-email",
+    "email-verification",
+    "grok",
+    "grok-bot",
+    "harvey",
+    "lead-generation",
+    "outreach",
+    "prospecting",
+    "python",
+    "sales-agent",
+    "sales-automation",
+    "sellbird"
+   ],
+   "alternativeTo": null,
+   "arm": "subscription",
+   "famousPaid": "chatgpt",
+   "devPro": 1,
+   "sources": [
+    "gh-trending-weekly"
+   ],
+   "flags": [],
+   "score": 18.14
+  },
+  {
    "repo": "magnitudedev/magnitude",
    "url": "https://github.com/magnitudedev/magnitude",
    "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
    "homepage": "https://magnitude.dev",
-   "stars": 19250,
-   "forks": 1630,
+   "stars": 19624,
+   "forks": 1628,
    "contributors": 30,
-   "releaseDownloads": 153441,
+   "releaseDownloads": 132770,
    "license": "Apache-2.0",
    "created": "2026-06-12",
    "pushed": "2026-12-14",
@@ -477,17 +519,17 @@
     "gh-trending-weekly"
    ],
    "flags": [],
-   "score": 18.03
+   "score": 18.05
   },
   {
    "repo": "docmost/docmost",
    "url": "https://github.com/docmost/docmost",
    "description": "Docmost is an open-source collaborative wiki and documentation software. It is an open-source alternative to Confluence and Notion.",
    "homepage": "https://docmost.com",
-   "stars": 22654,
+   "stars": 22658,
    "forks": 1748,
    "contributors": 30,
-   "releaseDownloads": 350,
+   "releaseDownloads": 353,
    "license": "AGPL-3.0",
    "created": "2023-08-03",
    "pushed": "2026-12-14",
@@ -524,14 +566,54 @@
    "score": 17.91
   },
   {
+   "repo": "Rover1218/PixelPerch",
+   "url": "https://github.com/Rover1218/PixelPerch",
+   "description": "A Dynamic Island and a glass dock (taskbar replacement) for Windows 11: music, calendar, file shelf, clipboard and more. One small file, written in Rust.",
+   "homepage": "https://apps.microsoft.com/detail/9P2959VB9726",
+   "stars": 989,
+   "forks": 82,
+   "contributors": 10,
+   "releaseDownloads": 152894,
+   "license": "MIT",
+   "created": "2026-12-07",
+   "pushed": "2026-12-14",
+   "topics": [
+    "customization",
+    "desktop-app",
+    "direct2d",
+    "dock",
+    "dynamic-island",
+    "notch",
+    "notch-app",
+    "open-source",
+    "productivity",
+    "ricing",
+    "rust",
+    "taskbar",
+    "taskbar-replacement",
+    "windows",
+    "windows-11",
+    "windows-customization"
+   ],
+   "alternativeTo": null,
+   "arm": "hobby",
+   "famousPaid": null,
+   "devPro": 0,
+   "sources": [
+    "gittrend"
+   ],
+   "flags": [],
+   "score": 17.88
+  },
+  {
    "repo": "jesdga95/basalt",
    "url": "https://github.com/jesdga95/basalt",
    "description": "Local inference engine optimized for NVIDIA Blackwell",
    "homepage": "https://basaltllm.com",
-   "stars": 6921,
-   "forks": 1161,
+   "stars": 7106,
+   "forks": 1175,
    "contributors": 30,
-   "releaseDownloads": 102844,
+   "releaseDownloads": 109567,
    "license": "MIT",
    "created": "2026-10-06",
    "pushed": "2026-12-14",
@@ -545,17 +627,17 @@
     "gh-trending-weekly"
    ],
    "flags": [],
-   "score": 17.74
+   "score": 17.76
   },
   {
    "repo": "yetone/magpie",
    "url": "https://github.com/yetone/magpie",
    "description": "Pool every plan you pay for \u2014 Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more \u2014 and use them in any agent: Claude Code, Codex, Claude Desktop\u2026 When one runs out, the next takes over.",
    "homepage": "https://usemagpie.ai",
-   "stars": 48577,
-   "forks": 4551,
+   "stars": 48714,
+   "forks": 4571,
    "contributors": 30,
-   "releaseDownloads": 446,
+   "releaseDownloads": 4,
    "license": "MIT",
    "created": "2026-09-23",
    "pushed": "2026-12-14",
@@ -587,17 +669,45 @@
    "score": 17.65
   },
   {
+   "repo": "openai/openai-cookbook",
+   "url": "https://github.com/openai/openai-cookbook",
+   "description": "Examples and guides for using the OpenAI API",
+   "homepage": "https://cookbook.openai.com",
+   "stars": 78101,
+   "forks": 13251,
+   "contributors": 30,
+   "releaseDownloads": 0,
+   "license": "MIT",
+   "created": "2022-03-11",
+   "pushed": "2026-12-14",
+   "topics": [
+    "chatgpt",
+    "gpt-4",
+    "openai",
+    "openai-api"
+   ],
+   "alternativeTo": null,
+   "arm": "subscription",
+   "famousPaid": "chatgpt",
+   "devPro": 1,
+   "sources": [
+    "gh-trending-daily"
+   ],
+   "flags": [],
+   "score": 17.56
+  },
+  {
    "repo": "andrewyng/openworker",
    "url": "https://github.com/andrewyng/openworker",
    "description": null,
    "homepage": "http://openworker.com",
-   "stars": 23516,
+   "stars": 23570,
    "forks": 3387,
    "contributors": 30,
-   "releaseDownloads": 623322,
+   "releaseDownloads": 629375,
    "license": "MIT",
    "created": "2026-07-20",
-   "pushed": "2026-12-13",
+   "pushed": "2026-12-14",
    "topics": [],
    "alternativeTo": null,
    "arm": null,
@@ -614,10 +724,10 @@
    "url": "https://github.com/pingdotgg/t3code",
    "description": "The best way to control Claude Code, Codex and more from any computer or phone",
    "homepage": "https://t3.codes",
-   "stars": 99779,
-   "forks": 16847,
+   "stars": 100637,
+   "forks": 16957,
    "contributors": 30,
-   "releaseDownloads": 190483,
+   "releaseDownloads": 141079,
    "license": "MIT",
    "created": "2026-02-08",
    "pushed": "2026-12-14",
@@ -639,17 +749,17 @@
     "gittrend"
    ],
    "flags": [],
-   "score": 17.09
+   "score": 17.1
   },
   {
    "repo": "GeorgeXie2333/usque-app",
    "url": "https://github.com/GeorgeXie2333/usque-app",
    "description": "Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux and Android: system VPN, SOCKS5 and HTTP proxy over MASQUE, with chain proxy and routing rules.",
    "homepage": "https://github.com/GeorgeXie2333/usque-app/wiki",
-   "stars": 1492,
-   "forks": 235,
+   "stars": 1549,
+   "forks": 244,
    "contributors": 13,
-   "releaseDownloads": 150182,
+   "releaseDownloads": 163014,
    "license": "MIT",
    "created": "2026-07-30",
    "pushed": "2026-12-14",
@@ -683,17 +793,17 @@
     "gittrend"
    ],
    "flags": [],
-   "score": 17.02
+   "score": 17.05
   },
   {
    "repo": "krezio/roomy",
    "url": "https://github.com/krezio/roomy",
    "description": "Your C: drive is full. Let's fix that. See what's eating your space in plain English and clean the safe stuff in one click.",
    "homepage": "https://roomy.krezio.xyz",
-   "stars": 1685,
-   "forks": 78,
+   "stars": 1721,
+   "forks": 79,
    "contributors": 12,
-   "releaseDownloads": 34586,
+   "releaseDownloads": 36988,
    "license": "MIT",
    "created": "2026-11-12",
    "pushed": "2026-12-13",
@@ -715,17 +825,17 @@
     "gittrend"
    ],
    "flags": [],
-   "score": 17.02
+   "score": 17.04
   },
   {
    "repo": "yt-dlp/yt-dlp",
    "url": "https://github.com/yt-dlp/yt-dlp",
    "description": "A feature-rich command-line audio/video downloader",
    "homepage": "https://discord.gg/H5MNcFW63r",
-   "stars": 215368,
-   "forks": 19154,
+   "stars": 215553,
+   "forks": 19174,
    "contributors": 30,
-   "releaseDownloads": 8765604,
+   "releaseDownloads": 9125534,
    "license": "Unlicense",
    "created": "2020-10-26",
    "pushed": "2026-12-13",
@@ -753,10 +863,10 @@
    "url": "https://github.com/VUILabsAI/Luna-Translator",
    "description": "The world's fastest real-time speech-to-speech simultaneous interpreting product & open-source solution \u2014 fastest, most accurate, most scenario-ready across Web, iOS, macOS & Android (Luna API, OpenAI Realtime, Gemini Live).",
    "homepage": "https://simultrans.vuilabs.ai/welcome/en/?utm_source=github",
-   "stars": 8378,
-   "forks": 93,
+   "stars": 8605,
+   "forks": 102,
    "contributors": 12,
-   "releaseDownloads": 326,
+   "releaseDownloads": 415,
    "license": "Apache-2.0",
    "created": "2026-10-28",
    "pushed": "2026-12-13",
@@ -790,55 +900,41 @@
     "gittrend"
    ],
    "flags": [],
-   "score": 16.95
+   "score": 16.98
   },
   {
-   "repo": "LewisOrton/tailremote",
-   "url": "https://github.com/LewisOrton/tailremote",
-   "description": "0.5 MB native remote desktop (mac+win+linux/omarchy), ultra-low-latency, butter smooth, built on Tailscale.",
-   "homepage": "https://tailremote.com",
-   "stars": 2942,
-   "forks": 235,
-   "contributors": 1,
-   "releaseDownloads": 6840,
-   "license": "AGPL-3.0",
-   "created": "2026-12-02",
+   "repo": "skuza-oss/vodka",
+   "url": "https://github.com/skuza-oss/vodka",
+   "description": "VODKA \u2014 high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
+   "homepage": null,
+   "stars": 9921,
+   "forks": 1039,
+   "contributors": 9,
+   "releaseDownloads": 385154,
+   "license": "GPL-3.0",
+   "created": "2026-12-06",
    "pushed": "2026-12-14",
-   "topics": [
-    "hevc",
-    "hyprland",
-    "linux",
-    "low-latency",
-    "macos",
-    "omarchy",
-    "remote-desktop",
-    "screen-sharing",
-    "self-hosted",
-    "tailscale",
-    "virtual-display",
-    "webrtc",
-    "windows"
-   ],
+   "topics": [],
    "alternativeTo": null,
    "arm": "utility",
    "famousPaid": null,
-   "devPro": 1,
+   "devPro": 0,
    "sources": [
     "gittrend",
     "gh-search"
    ],
    "flags": [],
-   "score": 16.91
+   "score": 16.94
   },
   {
    "repo": "Clash-Projects/LastWave-Native",
    "url": "https://github.com/Clash-Projects/LastWave-Native",
    "description": "Simple Android YouTube Music client with Material UI, Liquid Glass, Bit-Perfect playback, Automix, Lossless addons & advanced audiophile features.",
    "homepage": "https://lastwave.clashprojects.in",
-   "stars": 5462,
-   "forks": 262,
+   "stars": 5649,
+   "forks": 268,
    "contributors": 30,
-   "releaseDownloads": 262977,
+   "releaseDownloads": 268736,
    "license": "GPL-3.0",
    "created": "2026-07-30",
    "pushed": "2026-12-14",
@@ -868,57 +964,17 @@
     "gittrend"
    ],
    "flags": [],
-   "score": 16.91
-  },
-  {
-   "repo": "westpoint-io/mimik",
-   "url": "https://github.com/westpoint-io/mimik",
-   "description": "\ud83c\udfac A browser extension and desktop app that turns your clicks into step-by-step guides with annotated screenshots \ud83d\udcd6",
-   "homepage": "https://mimik.westpoint.io",
-   "stars": 2180,
-   "forks": 253,
-   "contributors": 13,
-   "releaseDownloads": 1211,
-   "license": "MIT",
-   "created": "2026-03-20",
-   "pushed": "2026-12-11",
-   "topics": [
-    "browser-extension",
-    "chrome-extension",
-    "documentation",
-    "firefox-extension",
-    "guide-generator",
-    "local-first",
-    "manifest-v3",
-    "privacy-first",
-    "productivity",
-    "react",
-    "screenshot",
-    "step-by-step-guide",
-    "tutorial",
-    "typescript",
-    "workflow",
-    "wxt"
-   ],
-   "alternativeTo": null,
-   "arm": "utility",
-   "famousPaid": null,
-   "devPro": 0,
-   "sources": [
-    "gittrend"
-   ],
-   "flags": [],
-   "score": 16.91
+   "score": 16.94
   },
   {
    "repo": "Koimsurai/Arke",
    "url": "https://github.com/Koimsurai/Arke",
    "description": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
    "homepage": null,
-   "stars": 13202,
-   "forks": 553,
+   "stars": 13838,
+   "forks": 575,
    "contributors": 2,
-   "releaseDownloads": 99433,
+   "releaseDownloads": 234500,
    "license": "AGPL-3.0",
    "created": "2026-11-08",
    "pushed": "2026-12-14",
@@ -938,112 +994,15 @@
     "gittrend"
    ],
    "flags": [],
-   "score": 16.86
-  },
-  {
-   "repo": "ACE-Music/ACE-Music-V1-Flash",
-   "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
-   "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
-   "homepage": "https://acemusic.ai",
-   "stars": 2163,
-   "forks": 173,
-   "contributors": 11,
-   "releaseDownloads": 66339,
-   "license": "Apache-2.0",
-   "created": "2026-12-11",
-   "pushed": "2026-12-14",
-   "topics": [
-    "llama-cpp",
-    "local-ai",
-    "looped-transformer",
-    "mlx",
-    "music-generation",
-    "song-generation",
-    "text-to-audio",
-    "text-to-music",
-    "vllm"
-   ],
-   "alternativeTo": null,
-   "arm": "hobby",
-   "famousPaid": null,
-   "devPro": 0,
-   "sources": [
-    "gittrend"
-   ],
-   "flags": [],
-   "score": 16.85
-  },
-  {
-   "repo": "skuza-oss/vodka",
-   "url": "https://github.com/skuza-oss/vodka",
-   "description": "VODKA \u2014 high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
-   "homepage": null,
-   "stars": 8795,
-   "forks": 897,
-   "contributors": 9,
-   "releaseDownloads": 700645,
-   "license": "GPL-3.0",
-   "created": "2026-12-06",
-   "pushed": "2026-12-14",
-   "topics": [],
-   "alternativeTo": null,
-   "arm": "utility",
-   "famousPaid": null,
-   "devPro": 0,
-   "sources": [
-    "gittrend",
-    "gh-search"
-   ],
-   "flags": [],
-   "score": 16.84
-  },
-  {
-   "repo": "Rover1218/PixelPerch",
-   "url": "https://github.com/Rover1218/PixelPerch",
-   "description": "A Dynamic Island and a glass dock (taskbar replacement) for Windows 11: music, calendar, file shelf, clipboard and more. One small file, written in Rust.",
-   "homepage": "https://apps.microsoft.com/detail/9P2959VB9726",
-   "stars": 879,
-   "forks": 69,
-   "contributors": 9,
-   "releaseDownloads": 121833,
-   "license": "MIT",
-   "created": "2026-12-07",
-   "pushed": "2026-12-14",
-   "topics": [
-    "customization",
-    "desktop-app",
-    "direct2d",
-    "dock",
-    "dynamic-island",
-    "notch",
-    "notch-app",
-    "open-source",
-    "productivity",
-    "ricing",
-    "rust",
-    "taskbar",
-    "taskbar-replacement",
-    "windows",
-    "windows-11",
-    "windows-customization"
-   ],
-   "alternativeTo": null,
-   "arm": "hobby",
-   "famousPaid": null,
-   "devPro": 0,
-   "sources": [
-    "gittrend"
-   ],
-   "flags": [],
-   "score": 16.78
+   "score": 16.9
   },
   {
    "repo": "blader/humanizer",
    "url": "https://github.com/blader/humanizer",
    "description": "Agent skill that removes signs of AI-generated writing from text",
    "homepage": "https://skills.sh/blader/humanizer",
-   "stars": 80474,
-   "forks": 6388,
+   "stars": 80736,
+   "forks": 6411,
    "contributors": 30,
    "releaseDownloads": 0,
    "license": "MIT",
@@ -1075,12 +1034,36 @@
    "score": 16.72
   },
   {
+   "repo": "rokartur/rscode",
+   "url": "https://github.com/rokartur/rscode",
+   "description": "Visual Studio Code, rebuilt in Rust",
+   "homepage": "rscode.app",
+   "stars": 8342,
+   "forks": 460,
+   "contributors": 30,
+   "releaseDownloads": 65197,
+   "license": "Apache-2.0",
+   "created": "2026-11-25",
+   "pushed": "2026-12-14",
+   "topics": [],
+   "alternativeTo": null,
+   "arm": null,
+   "famousPaid": null,
+   "devPro": 0,
+   "sources": [
+    "gittrend",
+    "gh-search"
+   ],
+   "flags": [],
+   "score": 16.58
+  },
+  {
    "repo": "microsoft/markitdown",
    "url": "https://github.com/microsoft/markitdown",
    "description": "Python tool for converting files and office documents to Markdown.",
    "homepage": "",
-   "stars": 201682,
-   "forks": 15450,
+   "stars": 201907,
+   "forks": 15473,
    "contributors": 30,
    "releaseDownloads": 0,
    "license": "MIT",
@@ -1103,17 +1086,17 @@
     "gittrend"
    ],
    "flags": [],
-   "score": 16.55
+   "score": 16.56
   },
   {
    "repo": "iamajmeena/neonclipping",
    "url": "https://github.com/iamajmeena/neonclipping",
    "description": "Paste a link, get captioned 9:16 clips in ~2 min. Free, local, open-source clipping engine (audio-first, YouTube captions, local LLM).",
    "homepage": null,
-   "stars": 3588,
-   "forks": 265,
+   "stars": 3605,
+   "forks": 266,
    "contributors": 2,
-   "releaseDownloads": 25055,
+   "releaseDownloads": 25243,
    "license": "AGPL-3.0",
    "created": "2026-11-19",
    "pushed": "2026-12-06",
@@ -1143,44 +1126,65 @@
     "gh-search"
    ],
    "flags": [],
-   "score": 16.41
+   "score": 16.42
   },
   {
-   "repo": "rokartur/rscode",
-   "url": "https://github.com/rokartur/rscode",
-   "description": "Visual Studio Code, rebuilt in Rust",
-   "homepage": "rscode.app",
-   "stars": 5943,
-   "forks": 356,
+   "repo": "heygen-com/hyperframes",
+   "url": "https://github.com/heygen-com/hyperframes",
+   "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+   "homepage": "https://hyperframes.studio",
+   "stars": 104047,
+   "forks": 9913,
    "contributors": 30,
-   "releaseDownloads": 36299,
+   "releaseDownloads": 705,
    "license": "Apache-2.0",
-   "created": "2026-11-25",
-   "pushed": "2026-12-13",
-   "topics": [],
+   "created": "2026-03-10",
+   "pushed": "2026-12-14",
+   "topics": [
+    "agent-skills",
+    "ai",
+    "ai-agents",
+    "ai-video",
+    "ai-video-editor",
+    "animation",
+    "claude-code",
+    "ffmpeg",
+    "gsap",
+    "html",
+    "html-to-video",
+    "mcp",
+    "motion-graphics",
+    "puppeteer",
+    "remotion-alternative",
+    "rendering",
+    "typescript",
+    "video-editing",
+    "video-editor",
+    "video-generation"
+   ],
    "alternativeTo": null,
    "arm": null,
    "famousPaid": null,
-   "devPro": 0,
+   "devPro": 3,
    "sources": [
     "gittrend",
-    "gh-search"
+    "gh-trending-daily"
    ],
    "flags": [],
-   "score": 16.29
+   "score": 16.31
   },
   {
    "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
    "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
    "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
    "homepage": "https://www.uupm.cc/",
-   "stars": 163503,
-   "forks": 17169,
+   "stars": 163762,
+   "forks": 17198,
    "contributors": 30,
    "releaseDownloads": 0,
    "license": "MIT",
    "created": "2025-11-30",
-   "pushed": "2026-12-13",
+   "pushed": "2026-12-14",
    "topics": [
     "ai-skills",
     "antigravity",
@@ -1213,14 +1217,52 @@
    "score": 16.27
   },
   {
+   "repo": "LewisOrton/tailremote",
+   "url": "https://github.com/LewisOrton/tailremote",
+   "description": "The fastest remote desktop. 0.5 MB native host (macOS \u00b7 Windows \u00b7 Omarchy), ultra-low-latency, butter smooth, over Tailscale & LAN.",
+   "homepage": "https://tailremote.com",
+   "stars": 4908,
+   "forks": 385,
+   "contributors": 1,
+   "releaseDownloads": 13060,
+   "license": "AGPL-3.0",
+   "created": "2026-12-02",
+   "pushed": "2026-12-14",
+   "topics": [
+    "hevc",
+    "hyprland",
+    "linux",
+    "low-latency",
+    "macos",
+    "omarchy",
+    "remote-desktop",
+    "screen-sharing",
+    "self-hosted",
+    "tailscale",
+    "virtual-display",
+    "webrtc",
+    "windows"
+   ],
+   "alternativeTo": null,
+   "arm": "utility",
+   "famousPaid": null,
+   "devPro": 1,
+   "sources": [
+    "gittrend",
+    "gh-search"
+   ],
+   "flags": [],
+   "score": 16.16
+  },
+  {
    "repo": "tashfeenahmed/freellmapi",
    "url": "https://github.com/tashfeenahmed/freellmapi",
    "description": "10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints. All behind one /v1 endpoint, plus any custom OpenAI-compatible endpoint. Smart routing, automatic failover, encrypted keys. Personal experimentation only.",
    "homepage": "https://freellmapi.co",
-   "stars": 65347,
-   "forks": 9789,
+   "stars": 65573,
+   "forks": 9829,
    "contributors": 30,
-   "releaseDownloads": 125169,
+   "releaseDownloads": 139688,
    "license": "MIT",
    "created": "2026-04-21",
    "pushed": "2026-12-11",
@@ -1240,10 +1282,10 @@
    "url": "https://github.com/matomo-org/matomo",
    "description": "Empowering People Ethically \ud83d\ude80 \u2014 Matomo is hiring! Join us \u2192 https://matomo.org/jobs Matomo is the leading open-source alternative to Google Analytics, giving you complete control and built-in privacy. Easily collect, visualise, and analyse data from websites & apps. Star us on GitHub \u2b50\ufe0f  \u2013 Pull Requests welcome! ",
    "homepage": "https://matomo.org/",
-   "stars": 22099,
-   "forks": 2952,
+   "stars": 22098,
+   "forks": 2954,
    "contributors": 30,
-   "releaseDownloads": 130,
+   "releaseDownloads": 123,
    "license": "GPL-3.0",
    "created": "2011-03-30",
    "pushed": "2026-12-14",
@@ -1279,13 +1321,13 @@
    "url": "https://github.com/diggerhq/opencomputer",
    "description": "An open-source, faster Devin alternative",
    "homepage": "https://opencomputer.dev",
-   "stars": 2072,
+   "stars": 2074,
    "forks": 248,
    "contributors": 16,
-   "releaseDownloads": 280,
+   "releaseDownloads": 283,
    "license": "Apache-2.0",
    "created": "2025-12-09",
-   "pushed": "2026-12-13",
+   "pushed": "2026-12-14",
    "topics": [],
    "alternativeTo": "Devin",
    "arm": null,
@@ -1298,48 +1340,47 @@
    "score": 16.02
   },
   {
-   "repo": "heygen-com/hyperframes",
-   "url": "https://github.com/heygen-com/hyperframes",
-   "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
-   "homepage": "https://hyperframes.studio",
-   "stars": 102372,
-   "forks": 9704,
+   "repo": "abhinavxd/libredesk",
+   "url": "https://github.com/abhinavxd/libredesk",
+   "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+   "homepage": "https://libredesk.io",
+   "stars": 4930,
+   "forks": 695,
    "contributors": 30,
-   "releaseDownloads": 366,
-   "license": "Apache-2.0",
-   "created": "2026-03-10",
+   "releaseDownloads": 1498,
+   "license": "AGPL-3.0",
+   "created": "2024-05-12",
    "pushed": "2026-12-14",
    "topics": [
-    "agent-skills",
-    "ai",
-    "ai-agents",
-    "ai-video",
-    "ai-video-editor",
-    "animation",
-    "claude-code",
-    "ffmpeg",
-    "gsap",
-    "html",
-    "html-to-video",
-    "mcp",
-    "motion-graphics",
-    "puppeteer",
-    "remotion-alternative",
-    "rendering",
-    "typescript",
-    "video-editing",
-    "video-editor",
-    "video-generation"
+    "ai-agent",
+    "chat-widget",
+    "customer-service",
+    "customer-success",
+    "customer-support",
+    "customer-support-automation",
+    "golang",
+    "helpcenter",
+    "helpdesk",
+    "intercom",
+    "knowledge-base",
+    "livechat",
+    "omnichannel",
+    "self-hosted",
+    "support",
+    "ticketing-system",
+    "vue",
+    "zendesk"
    ],
-   "alternativeTo": null,
+   "alternativeTo": "Intercom",
    "arm": null,
    "famousPaid": null,
-   "devPro": 3,
+   "devPro": 2,
    "sources": [
-    "gittrend"
+    "gittrend",
+    "gh-trending-daily"
    ],
    "flags": [],
-   "score": 15.94
+   "score": 15.74
   },
   {
    "repo": "teamhanko/hanko",
@@ -1347,12 +1388,12 @@
    "description": "Modern authentication, on your terms. Open source alternative to Auth0, Clerk, WorkOS, Stytch.",
    "homepage": "https://www.hanko.io",
    "stars": 9095,
-   "forks": 1062,
+   "forks": 1063,
    "contributors": 30,
-   "releaseDownloads": 1013,
+   "releaseDownloads": 1020,
    "license": "AGPL-3.0",
    "created": "2022-03-14",
-   "pushed": "2026-12-11",
+   "pushed": "2026-12-14",
    "topics": [
     "2fa",
     "authentication",
@@ -1384,13 +1425,13 @@
    "url": "https://github.com/storytold/craft-anything",
    "description": "Craft Anything: understand how any software works, and craft your own.",
    "homepage": "",
-   "stars": 52506,
-   "forks": 10356,
+   "stars": 52695,
+   "forks": 10399,
    "contributors": 30,
-   "releaseDownloads": 217099,
+   "releaseDownloads": 15575,
    "license": "Apache-2.0",
    "created": "2026-10-31",
-   "pushed": "2026-12-13",
+   "pushed": "2026-12-14",
    "topics": [],
    "alternativeTo": null,
    "arm": null,
@@ -1403,14 +1444,58 @@
    "score": 15.61
   },
   {
+   "repo": "OpenTubeX/OpenTubeX",
+   "url": "https://github.com/OpenTubeX/OpenTubeX",
+   "description": "\ud83d\udcfa Highly customizable, privacy-focused YouTube client for power users. Also follows Twitch, SoundCloud, PeerTube, podcasts, RSS, and anything yt-dlp can play.",
+   "homepage": "https://opentubex.org",
+   "stars": 770,
+   "forks": 50,
+   "contributors": 30,
+   "releaseDownloads": 1112,
+   "license": "AGPL-3.0",
+   "created": "2025-12-29",
+   "pushed": "2026-12-14",
+   "topics": [
+    "ad-free",
+    "alternative-frontends",
+    "android",
+    "android-tv",
+    "chromecast",
+    "degoogle",
+    "invidious",
+    "ios",
+    "peertube",
+    "privacy",
+    "rss",
+    "self-hosted",
+    "sponsorblock",
+    "tvos",
+    "twitch",
+    "youtube",
+    "youtube-client",
+    "youtube-downloader",
+    "youtube-frontend",
+    "yt-dlp"
+   ],
+   "alternativeTo": null,
+   "arm": "hobby",
+   "famousPaid": null,
+   "devPro": 1,
+   "sources": [
+    "gittrend"
+   ],
+   "flags": [],
+   "score": 15.52
+  },
+  {
    "repo": "anshpay/simbox",
    "url": "https://github.com/anshpay/simbox",
    "description": "Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM.",
    "homepage": null,
-   "stars": 3230,
-   "forks": 299,
+   "stars": 3343,
+   "forks": 307,
    "contributors": 3,
-   "releaseDownloads": 415,
+   "releaseDownloads": 442,
    "license": "MIT",
    "created": "2026-12-08",
    "pushed": "2026-12-14",
@@ -1436,20 +1521,20 @@
     "gittrend"
    ],
    "flags": [],
-   "score": 15.46
+   "score": 15.49
   },
   {
    "repo": "kolbicz/WQFiles",
    "url": "https://github.com/kolbicz/WQFiles",
    "description": "File browser, app data manager and cache cleaner for iOS 15 to 27 (worse_query and hotd0g sandbox escapes, no jailbreak)",
    "homepage": null,
-   "stars": 1992,
-   "forks": 146,
+   "stars": 2039,
+   "forks": 149,
    "contributors": 7,
-   "releaseDownloads": 8638,
+   "releaseDownloads": 6778,
    "license": "GPL-3.0",
    "created": "2026-11-09",
-   "pushed": "2026-12-13",
+   "pushed": "2026-12-14",
    "topics": [],
    "alternativeTo": null,
    "arm": null,
@@ -1459,15 +1544,15 @@
     "gittrend"
    ],
    "flags": [],
-   "score": 15.31
+   "score": 15.33
   },
   {
    "repo": "Nutlope/hallmark",
    "url": "https://github.com/Nutlope/hallmark",
    "description": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
    "homepage": "https://www.usehallmark.com/",
-   "stars": 70117,
-   "forks": 3984,
+   "stars": 70315,
+   "forks": 4002,
    "contributors": 11,
    "releaseDownloads": 0,
    "license": "MIT",
@@ -1485,99 +1570,14 @@
    "score": 15.29
   },
   {
-   "repo": "ZigaoWang/zigzag",
-   "url": "https://github.com/ZigaoWang/zigzag",
-   "description": "Feels great. Weighs nothing. The lightweight browser for Mac.",
-   "homepage": "https://zigzagbrowser.com",
-   "stars": 431,
-   "forks": 58,
-   "contributors": 17,
-   "releaseDownloads": 69,
-   "license": "Apache-2.0",
-   "created": "2026-10-25",
-   "pushed": "2026-12-13",
-   "topics": [
-    "ad-blocker",
-    "appkit",
-    "arc-alternative",
-    "arc-browser",
-    "browser",
-    "chrome-extensions",
-    "mac-app",
-    "macos",
-    "macos-app",
-    "open-source",
-    "privacy",
-    "safari-extensions",
-    "split-view",
-    "swift",
-    "vertical-tabs",
-    "web-browser",
-    "webkit",
-    "wkwebview"
-   ],
-   "alternativeTo": null,
-   "arm": "utility",
-   "famousPaid": null,
-   "devPro": 0,
-   "sources": [
-    "hn-show"
-   ],
-   "flags": [],
-   "score": 15.23
-  },
-  {
-   "repo": "abhinavxd/libredesk",
-   "url": "https://github.com/abhinavxd/libredesk",
-   "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
-   "homepage": "https://libredesk.io",
-   "stars": 4483,
-   "forks": 585,
-   "contributors": 30,
-   "releaseDownloads": 1300,
-   "license": "AGPL-3.0",
-   "created": "2024-05-12",
-   "pushed": "2026-12-13",
-   "topics": [
-    "ai-agent",
-    "chat-widget",
-    "customer-service",
-    "customer-success",
-    "customer-support",
-    "customer-support-automation",
-    "golang",
-    "helpcenter",
-    "helpdesk",
-    "intercom",
-    "knowledge-base",
-    "livechat",
-    "omnichannel",
-    "self-hosted",
-    "support",
-    "ticketing-system",
-    "vue",
-    "zendesk"
-   ],
-   "alternativeTo": "Intercom",
-   "arm": null,
-   "famousPaid": null,
-   "devPro": 2,
-   "sources": [
-    "gittrend",
-    "gh-trending-daily"
-   ],
-   "flags": [],
-   "score": 15.19
-  },
-  {
    "repo": "Openpanel-dev/openpanel",
    "url": "https://github.com/Openpanel-dev/openpanel",
    "description": "OpenPanel is an open-source web and product analytics platform, an open-source alternative to Mixpanel with optional self-hosting.",
    "homepage": "https://openpanel.dev",
-   "stars": 7381,
+   "stars": 7385,
    "forks": 567,
    "contributors": 30,
-   "releaseDownloads": 704,
+   "releaseDownloads": 707,
    "license": "AGPL-3.0",
    "created": "2024-02-29",
    "pushed": "2026-12-09",
@@ -1604,13 +1604,13 @@
    "url": "https://github.com/hindsightai/hindsight",
    "description": "Hindsight: Agent Memory That Learns",
    "homepage": "https://hindsight.ai/oss",
-   "stars": 72792,
-   "forks": 9126,
+   "stars": 73247,
+   "forks": 9142,
    "contributors": 30,
-   "releaseDownloads": 7341,
+   "releaseDownloads": 7655,
    "license": "MIT",
    "created": "2025-10-30",
-   "pushed": "2026-12-13",
+   "pushed": "2026-12-14",
    "topics": [
     "agentic-ai",
     "agents",
@@ -1626,15 +1626,39 @@
     "gh-trending-weekly"
    ],
    "flags": [],
-   "score": 15.1
+   "score": 15.11
+  },
+  {
+   "repo": "Lemxy/WinRust",
+   "url": "https://github.com/Lemxy/WinRust",
+   "description": "Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.",
+   "homepage": "",
+   "stars": 5111,
+   "forks": 329,
+   "contributors": 1,
+   "releaseDownloads": 171795,
+   "license": "Apache-2.0",
+   "created": "2026-11-17",
+   "pushed": "2026-12-14",
+   "topics": [],
+   "alternativeTo": null,
+   "arm": "utility",
+   "famousPaid": null,
+   "devPro": 0,
+   "sources": [
+    "gittrend",
+    "gh-search"
+   ],
+   "flags": [],
+   "score": 14.92
   },
   {
    "repo": "deepseek-ai/deepseek-harness",
    "url": "https://github.com/deepseek-ai/deepseek-harness",
    "description": "DeepSeek Harness: Everything is a Plugin.",
    "homepage": "https://deepseek.com/harness",
-   "stars": 294693,
-   "forks": 37065,
+   "stars": 295051,
+   "forks": 37108,
    "contributors": 30,
    "releaseDownloads": 0,
    "license": "MIT",
@@ -1657,41 +1681,17 @@
    "score": 14.91
   },
   {
-   "repo": "Lemxy/WinRust",
-   "url": "https://github.com/Lemxy/WinRust",
-   "description": "Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.",
-   "homepage": "",
-   "stars": 4875,
-   "forks": 315,
-   "contributors": 1,
-   "releaseDownloads": 206338,
-   "license": "Apache-2.0",
-   "created": "2026-11-17",
-   "pushed": "2026-12-13",
-   "topics": [],
-   "alternativeTo": null,
-   "arm": "utility",
-   "famousPaid": null,
-   "devPro": 0,
-   "sources": [
-    "gittrend",
-    "gh-search"
-   ],
-   "flags": [],
-   "score": 14.87
-  },
-  {
    "repo": "diegobruegger-prog/cablepeek",
    "url": "https://github.com/diegobruegger-prog/cablepeek",
    "description": "Mac app that shows the USB-C link speed next to the port when you plug in",
    "homepage": "https://cablepeek.pages.dev",
-   "stars": 374,
-   "forks": 28,
-   "contributors": 7,
-   "releaseDownloads": 6632,
+   "stars": 376,
+   "forks": 29,
+   "contributors": 8,
+   "releaseDownloads": 1712,
    "license": "MIT",
    "created": "2026-11-24",
-   "pushed": "2026-12-13",
+   "pushed": "2026-12-14",
    "topics": [
     "apple-silicon",
     "macos",
@@ -1717,10 +1717,10 @@
    "url": "https://github.com/h4ckf0r0day/obscura",
    "description": "The headless browser for AI agents and web scraping",
    "homepage": "https://obscura.sh",
-   "stars": 41231,
-   "forks": 3353,
+   "stars": 41323,
+   "forks": 3365,
    "contributors": 30,
-   "releaseDownloads": 139263,
+   "releaseDownloads": 142842,
    "license": "Apache-2.0",
    "created": "2026-04-13",
    "pushed": "2026-12-14",
@@ -1750,10 +1750,10 @@
    "url": "https://github.com/agentes-chat/agentes-chat",
    "description": "Open-source, self-hosted Slack alternative where your team and AI agents work together in channels and DMs. Agents run on Claude, ChatGPT/Codex, Gemini or Grok, with MCP tools, their own computer and browser, routines, memory and approvals. Web, desktop and phone apps. Docker Compose + Postgres. AGPL-3.0.",
    "homepage": "https://agentes.chat",
-   "stars": 2320,
-   "forks": 502,
+   "stars": 2327,
+   "forks": 505,
    "contributors": 30,
-   "releaseDownloads": 11259,
+   "releaseDownloads": 12739,
    "license": "AGPL-3.0",
    "created": "2026-11-09",
    "pushed": "2026-12-14",
@@ -1787,41 +1787,17 @@
     "gh-search"
    ],
    "flags": [],
-   "score": 14.63
-  },
-  {
-   "repo": "larpcity/larp",
-   "url": "https://github.com/larpcity/larp",
-   "description": "LarpCity main repository.",
-   "homepage": "",
-   "stars": 16833,
-   "forks": 2668,
-   "contributors": 30,
-   "releaseDownloads": 430001,
-   "license": "GPL-3.0",
-   "created": "2026-12-05",
-   "pushed": "2026-12-14",
-   "topics": [],
-   "alternativeTo": null,
-   "arm": null,
-   "famousPaid": null,
-   "devPro": 0,
-   "sources": [
-    "gittrend",
-    "gh-search"
-   ],
-   "flags": [],
-   "score": 14.58
+   "score": 14.64
   },
   {
    "repo": "PurpleDoubleD/locally-uncensored",
    "url": "https://github.com/PurpleDoubleD/locally-uncensored",
    "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
    "homepage": "https://locallyuncensored.com",
-   "stars": 8802,
-   "forks": 1196,
+   "stars": 9053,
+   "forks": 1182,
    "contributors": 9,
-   "releaseDownloads": 233693,
+   "releaseDownloads": 246366,
    "license": "AGPL-3.0",
    "created": "2026-03-24",
    "pushed": "2026-12-14",
@@ -1856,17 +1832,41 @@
     "gh-trending-weekly"
    ],
    "flags": [],
-   "score": 14.55
+   "score": 14.58
+  },
+  {
+   "repo": "larpcity/larp",
+   "url": "https://github.com/larpcity/larp",
+   "description": "LarpCity main repository.",
+   "homepage": "",
+   "stars": 16981,
+   "forks": 2690,
+   "contributors": 30,
+   "releaseDownloads": 499199,
+   "license": "GPL-3.0",
+   "created": "2026-12-05",
+   "pushed": "2026-12-14",
+   "topics": [],
+   "alternativeTo": null,
+   "arm": null,
+   "famousPaid": null,
+   "devPro": 0,
+   "sources": [
+    "gittrend",
+    "gh-search"
+   ],
+   "flags": [],
+   "score": 14.58
   },
   {
    "repo": "tt-a1i/archify",
    "url": "https://github.com/tt-a1i/archify",
    "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
    "homepage": "https://archify.si",
-   "stars": 109895,
-   "forks": 7592,
+   "stars": 110317,
+   "forks": 7611,
    "contributors": 30,
-   "releaseDownloads": 15345,
+   "releaseDownloads": 16116,
    "license": "Apache-2.0",
    "created": "2026-04-15",
    "pushed": "2026-12-14",
@@ -1901,20 +1901,20 @@
     "gh-trending-weekly"
    ],
    "flags": [],
-   "score": 14.44
+   "score": 14.45
   },
   {
    "repo": "mattpocock/skills",
    "url": "https://github.com/mattpocock/skills",
    "description": "Skills for Real Engineers. Straight from my .agents directory.",
    "homepage": "https://aihero.dev/skills",
-   "stars": 346664,
-   "forks": 29442,
+   "stars": 347164,
+   "forks": 29493,
    "contributors": 4,
    "releaseDownloads": 0,
    "license": "MIT",
    "created": "2026-02-03",
-   "pushed": "2026-12-13",
+   "pushed": "2026-12-14",
    "topics": [],
    "alternativeTo": null,
    "arm": null,
@@ -1931,10 +1931,10 @@
    "url": "https://github.com/Gamer92000/echo-dot-assist",
    "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
    "homepage": "",
-   "stars": 2312,
-   "forks": 206,
+   "stars": 2374,
+   "forks": 209,
    "contributors": 30,
-   "releaseDownloads": 1055,
+   "releaseDownloads": 1644,
    "license": "MIT",
    "created": "2026-09-21",
    "pushed": "2026-12-14",
@@ -1955,15 +1955,15 @@
     "gittrend"
    ],
    "flags": [],
-   "score": 14.31
+   "score": 14.33
   },
   {
    "repo": "morluto/rea",
    "url": "https://github.com/morluto/rea",
    "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
    "homepage": "https://rea.tools",
-   "stars": 498824,
-   "forks": 119809,
+   "stars": 499510,
+   "forks": 119904,
    "contributors": 30,
    "releaseDownloads": 0,
    "license": "MIT",
@@ -2006,13 +2006,13 @@
    "url": "https://github.com/k2-fsa/OmniVoice",
    "description": "High-Quality Voice Cloning TTS for 600+ Languages",
    "homepage": "",
-   "stars": 18369,
-   "forks": 2703,
+   "stars": 18415,
+   "forks": 2704,
    "contributors": 22,
    "releaseDownloads": 0,
    "license": "Apache-2.0",
    "created": "2026-03-31",
-   "pushed": "2026-12-11",
+   "pushed": "2026-12-14",
    "topics": [],
    "alternativeTo": null,
    "arm": null,
@@ -2025,27 +2025,35 @@
    "score": 14.24
   },
   {
-   "repo": "experientiallabs/experiential",
-   "url": "https://github.com/experientiallabs/experiential",
-   "description": "Experiential is the open source, zero markup gateway for BYOK, self-hosted and 1000+ marketplace models. It learns from your traffic to cut costs, recommend better models, and train a specialized model you own.",
-   "homepage": "https://experientiallabs.ai",
-   "stars": 23086,
-   "forks": 372,
-   "contributors": 14,
-   "releaseDownloads": 1175,
-   "license": "Apache-2.0",
-   "created": "2026-06-24",
+   "repo": "AlexsJones/llmfit",
+   "url": "https://github.com/AlexsJones/llmfit",
+   "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+   "homepage": "",
+   "stars": 40729,
+   "forks": 2930,
+   "contributors": 30,
+   "releaseDownloads": 5713,
+   "license": "MIT",
+   "created": "2026-02-15",
    "pushed": "2026-12-14",
-   "topics": [],
+   "topics": [
+    "gguf",
+    "llm",
+    "localai",
+    "mlx",
+    "skill",
+    "unsloth"
+   ],
    "alternativeTo": null,
    "arm": null,
    "famousPaid": null,
    "devPro": 1,
    "sources": [
-    "gittrend"
+    "gittrend",
+    "gh-trending-daily"
    ],
    "flags": [],
-   "score": 14.12
+   "score": 14.14
   }
  ],
  "rejected": [
@@ -2054,13 +2062,13 @@
    "url": "https://github.com/twobirdsfly/Hentai-Park",
    "description": "\u8de8\u5e73\u53f0\u6210\u4eba\u5185\u5bb9\u805a\u5408\u5ba2\u6237\u7aef\uff1a\u56fe\u96c6\u3001\u89c6\u9891\u3001\u97f3\u58f0\u3001\u5c0f\u8bf4\u4e0e\u6e38\u620f\u8d44\u6e90\uff0c\u652f\u6301\u805a\u5408\u641c\u7d22\u3001\u6392\u884c\u699c\u3001\u9605\u8bfb\u64ad\u653e\u3001\u8ba2\u9605\u8ffd\u66f4\u3001\u79bb\u7ebf\u4e0b\u8f7d\u4e0e\u9690\u79c1\u4fdd\u62a4 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
    "homepage": "",
-   "stars": 13357,
-   "forks": 1709,
+   "stars": 14875,
+   "forks": 1808,
    "contributors": 10,
-   "releaseDownloads": 416324,
+   "releaseDownloads": 47266,
    "license": "AGPL-3.0",
    "created": "2026-10-11",
-   "pushed": "2026-12-13",
+   "pushed": "2026-12-14",
    "topics": [],
    "alternativeTo": null,
    "arm": "hobby",
@@ -2073,20 +2081,20 @@
    "flags": [
     "non-english"
    ],
-   "score": 15.69
+   "score": 16.04
   },
   {
    "repo": "Ray-lea/Argus",
    "url": "https://github.com/Ray-lea/Argus",
    "description": "\u73b0\u4ee3 Windows \u4efb\u52a1\u7ba1\u7406\u5668 \u00b7 A modern task manager for Windows, built with Rust and GPUI Kit.",
    "homepage": "https://argustask.com",
-   "stars": 18897,
-   "forks": 624,
-   "contributors": 27,
-   "releaseDownloads": 486288,
+   "stars": 19763,
+   "forks": 657,
+   "contributors": 28,
+   "releaseDownloads": 516629,
    "license": "AGPL-3.0",
    "created": "2026-10-12",
-   "pushed": "2026-12-11",
+   "pushed": "2026-12-14",
    "topics": [
     "gpui",
     "process-manager",
@@ -2106,17 +2114,17 @@
    "flags": [
     "non-english"
    ],
-   "score": 15.46
+   "score": 15.5
   },
   {
    "repo": "margbug01/MyDouyin",
    "url": "https://github.com/margbug01/MyDouyin",
    "description": "\u5f00\u6e90\u539f\u751f\u6296\u97f3\u684c\u9762\u5ba2\u6237\u7aef & \u7ea2\u679c\u77ed\u5267\u7535\u8111\u7248\uff08macOS / Windows\uff09\uff5cGo + MyGo \u975e Electron\u3001\u514d\u5b89\u5353\u6a21\u62df\u5668\uff0c\u652f\u6301\u5f15\u529b\u573a\u3001\u539f\u751f\u786c\u89e3\u4e0d\u5199\u76d8\u3001\u6d41\u5f0f\u89e3\u5bc6\u4e0e\u5f39\u5e55\u8bc4\u8bba \u00b7 Native Douyin & Hongguo Short Drama desktop client",
    "homepage": "https://mydouyin.pages.dev/",
-   "stars": 4475,
-   "forks": 431,
+   "stars": 4558,
+   "forks": 440,
    "contributors": 19,
-   "releaseDownloads": 21287,
+   "releaseDownloads": 11370,
    "license": "Apache-2.0",
    "created": "2026-11-15",
    "pushed": "2026-12-14",
@@ -2153,17 +2161,17 @@
    "flags": [
     "non-english"
    ],
-   "score": 15.37
+   "score": 15.39
   },
   {
    "repo": "Beingpax/VoiceInk",
    "url": "https://github.com/Beingpax/VoiceInk",
    "description": "The best open-source alternative to Superwhisper & Wispr Flow. Voice-to-text app for macOS with no subscription",
    "homepage": "https://tryvoiceink.com",
-   "stars": 7358,
+   "stars": 7363,
    "forks": 1051,
    "contributors": 30,
-   "releaseDownloads": 25556,
+   "releaseDownloads": 26247,
    "license": "NOASSERTION",
    "created": "2024-10-20",
    "pushed": "2026-12-08",
@@ -2182,20 +2190,20 @@
    "flags": [
     "license:NOASSERTION"
    ],
-   "score": 15.03
+   "score": 15.04
   },
   {
    "repo": "AtomicBot-ai/Atomic-Chat",
    "url": "https://github.com/AtomicBot-ai/Atomic-Chat",
    "description": "Local AI app and inference engine for agents. Run open-weight LLMs locally \u2014 private, 100% offline on your computer. Join our Discord: https://discord.com/invite/8wGSsvmg4V",
    "homepage": "https://atomic.chat",
-   "stars": 2891,
-   "forks": 335,
+   "stars": 2928,
+   "forks": 338,
    "contributors": 30,
-   "releaseDownloads": 223567,
+   "releaseDownloads": 244858,
    "license": "NOASSERTION",
    "created": "2026-03-31",
-   "pushed": "2026-12-11",
+   "pushed": "2026-12-14",
    "topics": [
     "ai-chat",
     "ai-tools",
@@ -2228,20 +2236,20 @@
    "flags": [
     "license:NOASSERTION"
    ],
-   "score": 14.24
+   "score": 14.25
   },
   {
    "repo": "LNPANDY/NX2Apple",
    "url": "https://github.com/LNPANDY/NX2Apple",
    "description": "Play your own Switch games on iPhone/iPad \u2014 one-click macOS app, no terminal. | \u628a Switch \u6e38\u620f\u88c5\u8fdb iPhone\uff1a\u56fe\u5f62\u754c\u9762\u4e00\u952e\u6784\u5efa\uff0c\u4e0d\u7528\u547d\u4ee4\u884c\u3002Bring your own game.",
    "homepage": "https://lnpandy.github.io/NX2Apple/",
-   "stars": 10123,
-   "forks": 1209,
+   "stars": 10184,
+   "forks": 1220,
    "contributors": 30,
-   "releaseDownloads": 169257,
+   "releaseDownloads": 185221,
    "license": "MIT",
    "created": "2026-10-20",
-   "pushed": "2026-12-13",
+   "pushed": "2026-12-14",
    "topics": [
     "apple-silicon",
     "custom-format",
@@ -2275,10 +2283,10 @@
    "url": "https://github.com/LingCore/WinShun",
    "description": "Win\u987a\uff1a\u514d\u8d39\u5f00\u6e90\u7684 Windows \u5feb\u901f\u641c\u7d22\u542f\u52a8\u5668\u3002\u53cc\u51fb Ctrl\uff0c\u62fc\u97f3\u79d2\u641c\u6587\u4ef6\u3001\u5168\u6587\u641c\u7d22 Word/Excel/PDF\u3001\u526a\u8d34\u677f\u5386\u53f2\uff08\u4ee3\u66ff Win+V\uff09\u3001\u5bf9\u8bdd\u6846\u641c\u7d22\u3001\u4efb\u52a1\u680f\u641c\u7d22\u3001\u63d2\u4ef6\u3001AI \u52a9\u624b MCP\u3002Free Windows search launcher: pinyin file search, full-text search, clipboard history, MCP server. Everything/Listary alternative.",
    "homepage": null,
-   "stars": 2054,
-   "forks": 130,
+   "stars": 2069,
+   "forks": 131,
    "contributors": 8,
-   "releaseDownloads": 1951,
+   "releaseDownloads": 1145,
    "license": "MIT",
    "created": "2026-10-08",
    "pushed": "2026-12-14",
@@ -2312,17 +2320,17 @@
    "flags": [
     "non-english"
    ],
-   "score": 12.93
+   "score": 12.94
   },
   {
    "repo": "langbot-app/LangBot",
    "url": "https://github.com/langbot-app/LangBot",
    "description": "AI agents that work in your chats - \u8ba9 AI \u5728\u5bf9\u8bdd\u91cc\u5e72\u6d3b / Workflow\u3001Agent\u3001Knowledge\u3001Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(\u4f01\u4e1a\u5fae\u4fe1, \u4f01\u5fae\u667a\u80fd\u673a\u5668\u4eba, \u516c\u4f17\u53f7) / \u98de\u4e66 / \u9489\u9489 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
    "homepage": "https://space.langbot.app/cloud",
-   "stars": 24601,
-   "forks": 2560,
+   "stars": 24748,
+   "forks": 2395,
    "contributors": 30,
-   "releaseDownloads": 1568,
+   "releaseDownloads": 1669,
    "license": "Apache-2.0",
    "created": "2022-12-07",
    "pushed": "2026-12-14",
@@ -2359,15 +2367,15 @@
    "flags": [
     "non-english"
    ],
-   "score": 12.89
+   "score": 12.9
   },
   {
    "repo": "NousResearch/hermes-agent",
    "url": "https://github.com/NousResearch/hermes-agent",
    "description": "The agent that grows with you",
    "homepage": "https://hermesagent.com",
-   "stars": 271908,
-   "forks": 62497,
+   "stars": 272272,
+   "forks": 62505,
    "contributors": 30,
    "releaseDownloads": 0,
    "license": "NOASSERTION",
@@ -2399,17 +2407,79 @@
    "flags": [
     "license:NOASSERTION"
    ],
-   "score": 12.44
+   "score": 12.5
+  },
+  {
+   "repo": "Alishahryar1/free-claude-code",
+   "url": "https://github.com/Alishahryar1/free-claude-code",
+   "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+   "homepage": "",
+   "stars": 79987,
+   "forks": 12456,
+   "contributors": 30,
+   "releaseDownloads": 2127,
+   "license": "NOASSERTION",
+   "created": "2026-01-28",
+   "pushed": "2026-12-14",
+   "topics": [],
+   "alternativeTo": null,
+   "arm": null,
+   "famousPaid": null,
+   "devPro": 2,
+   "sources": [
+    "gittrend",
+    "gh-trending-daily"
+   ],
+   "flags": [
+    "license:NOASSERTION"
+   ],
+   "score": 12.39
+  },
+  {
+   "repo": "horizon-rust/horizon",
+   "url": "https://github.com/horizon-rust/horizon",
+   "description": "Minecraft 26.3 rewritten in Rust.",
+   "homepage": "https://playhorizon.dev",
+   "stars": 12846,
+   "forks": 2508,
+   "contributors": 30,
+   "releaseDownloads": 23067,
+   "license": "NOASSERTION",
+   "created": "2026-10-03",
+   "pushed": "2026-12-14",
+   "topics": [
+    "game-engine",
+    "gamedev",
+    "linux",
+    "minecraft",
+    "minecraft-java",
+    "reimplementation",
+    "rust",
+    "voxel",
+    "vulkan",
+    "wgpu"
+   ],
+   "alternativeTo": null,
+   "arm": "hobby",
+   "famousPaid": null,
+   "devPro": 0,
+   "sources": [
+    "gh-trending-daily"
+   ],
+   "flags": [
+    "license:NOASSERTION"
+   ],
+   "score": 12.1
   },
   {
    "repo": "nightly-labs/openbot",
-   "url": "https://github.com/nightly-labs/openbot",
+   "url": "https://github.com/openbot-hub/openbot",
    "description": "OpenBot \u2014 Run a team of AI agents on your computer. Bring Codex, Claude Code, Gemini and Grok together in one local-first desktop workspace.",
-   "homepage": "https://openbot.run/",
-   "stars": 16788,
-   "forks": 1651,
+   "homepage": "https://status.openbot.run/",
+   "stars": 16943,
+   "forks": 1675,
    "contributors": 8,
-   "releaseDownloads": 1910422,
+   "releaseDownloads": 2188285,
    "license": "NOASSERTION",
    "created": "2026-08-12",
    "pushed": "2026-12-14",
@@ -2433,42 +2503,49 @@
    "flags": [
     "license:NOASSERTION"
    ],
-   "score": 12.03
+   "score": 12.04
   },
   {
-   "repo": "Alishahryar1/free-claude-code",
-   "url": "https://github.com/Alishahryar1/free-claude-code",
-   "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
-   "homepage": "",
-   "stars": 79571,
-   "forks": 12344,
+   "repo": "qbittorrent/qBittorrent",
+   "url": "https://github.com/qbittorrent/qBittorrent",
+   "description": "qBittorrent BitTorrent client",
+   "homepage": "https://www.qbittorrent.org",
+   "stars": 42587,
+   "forks": 5160,
    "contributors": 30,
-   "releaseDownloads": 1331,
+   "releaseDownloads": 268390,
    "license": "NOASSERTION",
-   "created": "2026-01-28",
+   "created": "2012-02-04",
    "pushed": "2026-12-14",
-   "topics": [],
+   "topics": [
+    "bittorrent",
+    "bittorrent-client",
+    "c-plus-plus",
+    "crossplatform",
+    "torrent",
+    "torrent-client"
+   ],
    "alternativeTo": null,
    "arm": null,
    "famousPaid": null,
-   "devPro": 2,
+   "devPro": 0,
    "sources": [
-    "gittrend"
+    "gh-trending-daily"
    ],
    "flags": [
     "license:NOASSERTION"
    ],
-   "score": 11.92
+   "score": 11.83
   },
   {
    "repo": "alejandrobujan/tendedero",
    "url": "https://github.com/alejandrobujan/tendedero",
    "description": "Capture it. Copy it. Hang it all out to dry. A tiny native macOS app that hangs every screenshot, and anything you copy, on a line at the top of your screen, and finds any word on it.",
    "homepage": "https://tendedero.app",
-   "stars": 3595,
+   "stars": 3598,
    "forks": 313,
    "contributors": 29,
-   "releaseDownloads": 12255,
+   "releaseDownloads": 12637,
    "license": "NOASSERTION",
    "created": "2026-10-07",
    "pushed": "2026-12-11",
@@ -2504,10 +2581,10 @@
    "url": "https://github.com/Cyletix/CyIME",
    "description": "CyIME \u8f93\u5165\u6cd5\uff1aAndroid \u4e2d\u6587\u8f93\u5165\u6cd5\uff08Rime\uff09\uff0c26 \u952e/\u4e5d\u952e/\u53cc\u62fc/\u4e94\u7b14/\u624b\u5199/\u79bb\u7ebf\u8bed\u97f3/\u5b57\u5e55\u6a21\u5f0f\u3002\u81f4\u529b\u4e8e\u505a\u51fa\u4e16\u754c\u4e0a\u6700\u597d\u7684\u8f93\u5165\u6cd5 | Chinese keyboard for Android",
    "homepage": "https://cyletix.github.io/CyIME/",
-   "stars": 3093,
-   "forks": 173,
+   "stars": 3126,
+   "forks": 174,
    "contributors": 17,
-   "releaseDownloads": 13533,
+   "releaseDownloads": 14305,
    "license": "GPL-3.0",
    "created": "2026-09-22",
    "pushed": "2026-12-13",
@@ -2533,17 +2610,17 @@
    "flags": [
     "non-english"
    ],
-   "score": 11.3
+   "score": 11.31
   },
   {
    "repo": "Nwflower/Reims-Go",
    "url": "https://github.com/Nwflower/Reims-Go",
    "description": "Portable GPU-accelerated macOS VM launcher for Windows. \u5728X86 Windows \u5e73\u53f0\u4e0a\u8fd0\u884c\u5e26\u56fe\u5f62\u52a0\u901f\u7684 macOS \u865a\u62df\u673a",
    "homepage": "reims.dev",
-   "stars": 4306,
-   "forks": 350,
+   "stars": 4391,
+   "forks": 356,
    "contributors": 28,
-   "releaseDownloads": 399,
+   "releaseDownloads": 589,
    "license": "Apache-2.0",
    "created": "2026-11-28",
    "pushed": "2026-12-14",
@@ -2570,17 +2647,17 @@
    "flags": [
     "non-english"
    ],
-   "score": 11.22
+   "score": 11.24
   },
   {
    "repo": "zeyu-snowtale/SnowTale",
    "url": "https://github.com/zeyu-snowtale/SnowTale",
    "description": "SnowTale \u2014 Mac desktop snowfall and Christmas desktop pets, free and open source, macOS 13.0+",
    "homepage": null,
-   "stars": 216,
-   "forks": 40,
+   "stars": 225,
+   "forks": 41,
    "contributors": 1,
-   "releaseDownloads": 4629,
+   "releaseDownloads": 4826,
    "license": "NOASSERTION",
    "created": "2026-11-29",
    "pushed": "2026-11-30",
@@ -2595,43 +2672,17 @@
    "flags": [
     "license:NOASSERTION"
    ],
-   "score": 10.44
-  },
-  {
-   "repo": "shiyu-coder/Kronos",
-   "url": "https://github.com/shiyu-coder/Kronos",
-   "description": "Kronos: A Foundation Model for the Language of Financial Markets",
-   "homepage": null,
-   "stars": 49200,
-   "forks": 8238,
-   "contributors": 18,
-   "releaseDownloads": 0,
-   "license": "MIT",
-   "created": "2025-07-01",
-   "pushed": "2026-04-13",
-   "topics": [],
-   "alternativeTo": null,
-   "arm": null,
-   "famousPaid": null,
-   "devPro": 0,
-   "sources": [
-    "gittrend",
-    "gh-trending-daily"
-   ],
-   "flags": [
-    "stale"
-   ],
-   "score": 10.1
+   "score": 10.47
   },
   {
    "repo": "Timingyyds/folia-android",
    "url": "https://github.com/Timingyyds/folia-android",
    "description": "Folia \u97f3\u4e50\u64ad\u653e\u5668\u7684 Android \u79fb\u690d\u7248\uff1aReact \u524d\u7aef + Capacitor \u539f\u751f\u58f3\uff0c\u652f\u6301\u540e\u53f0\u64ad\u653e\u3001\u672c\u5730\u66f2\u5e93\u3001\u97f3\u6e90\u5207\u6362\u4e0e ColorOS \u72b6\u6001\u680f\u6b4c\u8bcd",
    "homepage": "",
-   "stars": 450,
+   "stars": 452,
    "forks": 45,
    "contributors": 1,
-   "releaseDownloads": 18688,
+   "releaseDownloads": 18778,
    "license": "AGPL-3.0",
    "created": "2026-10-10",
    "pushed": "2026-11-30",
@@ -2661,8 +2712,8 @@
    "url": "https://github.com/antoniaci/blackbird",
    "description": "An OSINT tool to search for accounts by username and email in social networks.",
    "homepage": "https://p1ngul1n0.gitbook.io/blackbird/",
-   "stars": 11094,
-   "forks": 1712,
+   "stars": 11194,
+   "forks": 1731,
    "contributors": 19,
    "releaseDownloads": 0,
    "license": null,
@@ -2679,21 +2730,45 @@
    "famousPaid": null,
    "devPro": 0,
    "sources": [
-    "gittrend",
-    "gh-trending-daily"
+    "gittrend"
    ],
    "flags": [
     "license:None"
    ],
-   "score": 10.04
+   "score": 9.94
+  },
+  {
+   "repo": "shiyu-coder/Kronos",
+   "url": "https://github.com/shiyu-coder/Kronos",
+   "description": "Kronos: A Foundation Model for the Language of Financial Markets",
+   "homepage": null,
+   "stars": 49267,
+   "forks": 8262,
+   "contributors": 18,
+   "releaseDownloads": 0,
+   "license": "MIT",
+   "created": "2025-07-01",
+   "pushed": "2026-04-13",
+   "topics": [],
+   "alternativeTo": null,
+   "arm": null,
+   "famousPaid": null,
+   "devPro": 0,
+   "sources": [
+    "gittrend"
+   ],
+   "flags": [
+    "stale"
+   ],
+   "score": 9.94
   },
   {
    "repo": "heydamir/unslop",
    "url": "https://github.com/heydamir/unslop",
    "description": "A Claude skill that turns vibecoded, AI-looking UI into a designed interface",
    "homepage": null,
-   "stars": 29981,
-   "forks": 2020,
+   "stars": 30221,
+   "forks": 2028,
    "contributors": 15,
    "releaseDownloads": 0,
    "license": "CC-BY-4.0",
@@ -2710,15 +2785,15 @@
    "flags": [
     "license:CC-BY-4.0"
    ],
-   "score": 9.75
+   "score": 9.76
   },
   {
    "repo": "cursor/plugins",
    "url": "https://github.com/cursor/plugins",
    "description": "Cursor plugin specification and official plugins",
    "homepage": null,
-   "stars": 24275,
-   "forks": 2826,
+   "stars": 24782,
+   "forks": 2883,
    "contributors": 30,
    "releaseDownloads": 0,
    "license": null,
@@ -2735,17 +2810,17 @@
    "flags": [
     "license:None"
    ],
-   "score": 9.71
+   "score": 9.72
   },
   {
    "repo": "kingcharleslzy-ai/dsh-purge",
    "url": "https://github.com/kingcharleslzy-ai/dsh-purge",
    "description": "dsh-purge Community \u00b7 DeepSeek Harness \u793e\u533a\u7ef4\u62a4\u7248\uff1a\u5bbf\u4e3b\u517c\u5bb9\u3001\u72b6\u6001\u8bca\u65ad\u3001\u63d0\u793a\u8bcd\u7ba1\u7406\u3001\u66f4\u65b0\u4e0e\u672c\u673a\u5907\u4efd\u56de\u6eda\u3002\u57fa\u4e8e\u5c0f\u6768 / YuJunZhiXue \u7684 dsh-purge\u3002",
    "homepage": "https://github.com/kingcharleslzy-ai/dsh-purge/releases",
-   "stars": 17792,
-   "forks": 5764,
+   "stars": 18050,
+   "forks": 5798,
    "contributors": 30,
-   "releaseDownloads": 203727,
+   "releaseDownloads": 292523,
    "license": "MIT",
    "created": "2026-10-16",
    "pushed": "2026-12-13",
@@ -2772,15 +2847,15 @@
    "flags": [
     "non-english"
    ],
-   "score": 9.65
+   "score": 9.66
   },
   {
    "repo": "vinta/awesome-python",
    "url": "https://github.com/vinta/awesome-python",
    "description": "The definitive list that answers \"I want to do X in Python, which tool should I use?\"",
    "homepage": "https://awesome-python.com/",
-   "stars": 340003,
-   "forks": 29228,
+   "stars": 340137,
+   "forks": 29233,
    "contributors": 30,
    "releaseDownloads": 0,
    "license": "NOASSERTION",
@@ -2811,8 +2886,8 @@
    "url": "https://github.com/JuneYaooo/rea-video",
    "description": "Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. \u9006\u5411\u4e00\u5207\u89c6\u9891\uff0c\u9010\u4e2a\u955c\u5934\u770b\u662f\u62cd\u7684\u3001AI \u751f\u6210\u7684\u8fd8\u662f\u4ee3\u7801\u505a\u7684\uff0c\u518d\u544a\u8bc9\u4f60\u600e\u4e48\u590d\u523b\uff1b\u62c6\u89e3\u7ed3\u679c\u6309 VIDEO.md \u683c\u5f0f\u8f93\u51fa\u3002",
    "homepage": "https://www.reavideo.ai/",
-   "stars": 18938,
-   "forks": 2702,
+   "stars": 19140,
+   "forks": 2728,
    "contributors": 30,
    "releaseDownloads": 0,
    "license": "Apache-2.0",
@@ -2848,15 +2923,15 @@
    "flags": [
     "non-english"
    ],
-   "score": 9.55
+   "score": 9.56
   },
   {
    "repo": "anthropics/skills",
    "url": "https://github.com/anthropics/skills",
    "description": "Public repository for Agent Skills",
    "homepage": "",
-   "stars": 207875,
-   "forks": 24347,
+   "stars": 208083,
+   "forks": 24374,
    "contributors": 16,
    "releaseDownloads": 0,
    "license": null,
@@ -2878,12 +2953,37 @@
    "score": 9.43
   },
   {
+   "repo": "openai/skills",
+   "url": "https://github.com/openai/skills",
+   "description": "Skills Catalog for Codex",
+   "homepage": "",
+   "stars": 29835,
+   "forks": 2228,
+   "contributors": 30,
+   "releaseDownloads": 0,
+   "license": null,
+   "created": "2025-11-25",
+   "pushed": "2026-10-28",
+   "topics": [],
+   "alternativeTo": null,
+   "arm": null,
+   "famousPaid": null,
+   "devPro": 0,
+   "sources": [
+    "gh-trending-daily"
+   ],
+   "flags": [
+    "license:None"
+   ],
+   "score": 9.35
+  },
+  {
    "repo": "sindresorhus/awesome",
    "url": "https://github.com/sindresorhus/awesome",
    "description": "\ud83d\ude0e Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existing ones]",
    "homepage": "",
-   "stars": 552444,
-   "forks": 39067,
+   "stars": 552757,
+   "forks": 39072,
    "contributors": 30,
    "releaseDownloads": 0,
    "license": "CC0-1.0",
@@ -2913,10 +3013,10 @@
    "url": "https://github.com/Eynnzerr/TelemetryCleaner",
    "description": "\u57fa\u4e8e Shizuku \u514d Root \u6e05\u9664\u56fd\u4ea7\u5b89\u5353 SystemHelper\u3001RegService \u7b49\u7cfb\u7edf\u9884\u88c5\u9690\u79c1\u6570\u636e\u6536\u96c6\u6a21\u5757",
    "homepage": "",
-   "stars": 9079,
-   "forks": 558,
+   "stars": 9233,
+   "forks": 566,
    "contributors": 2,
-   "releaseDownloads": 103352,
+   "releaseDownloads": 108355,
    "license": "MIT",
    "created": "2026-11-11",
    "pushed": "2026-12-13",
@@ -2931,63 +3031,17 @@
    "flags": [
     "non-english"
    ],
-   "score": 9.17
-  },
-  {
-   "repo": "Infisical/infisical",
-   "url": "https://github.com/Infisical/infisical",
-   "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
-   "homepage": "https://infisical.com",
-   "stars": 34054,
-   "forks": 2819,
-   "contributors": 30,
-   "releaseDownloads": 0,
-   "license": "NOASSERTION",
-   "created": "2022-08-05",
-   "pushed": "2026-12-14",
-   "topics": [
-    "acme",
-    "agents",
-    "ai-agents",
-    "certificate-management",
-    "devsecops",
-    "environment-variables",
-    "kubernetes",
-    "open-source",
-    "pam",
-    "pki",
-    "postgres",
-    "private-ca",
-    "privileged-access-management",
-    "secret-management",
-    "secret-manager",
-    "secrets",
-    "secrets-management",
-    "security",
-    "security-tools",
-    "vault"
-   ],
-   "alternativeTo": null,
-   "arm": null,
-   "famousPaid": null,
-   "devPro": 2,
-   "sources": [
-    "gh-trending-weekly"
-   ],
-   "flags": [
-    "license:NOASSERTION"
-   ],
-   "score": 9.12
+   "score": 9.18
   },
   {
    "repo": "zheznanohana/nekodrop",
    "url": "https://github.com/zheznanohana/nekodrop",
    "description": "\u7528\u7b14\u8bb0\u672c\u81ea\u5e26\u65e0\u7ebf\u7f51\u5361\u5728 Windows \u4e0a\u539f\u751f\u6536\u53d1 AirDrop\uff08Intel\u3001Realtek RTL8852CE\u3001MediaTek MT7902\uff09\uff0cWi-Fi \u7167\u5e38\u4e0a\u7f51\uff0c\u65e0\u9700 USB \u7f51\u5361\u3001\u865a\u62df\u673a\u6216 Mac \uff5c AirDrop on Windows with your laptop's built-in Wi-Fi card (Intel, Realtek RTL8852CE, MediaTek MT7902) \u2014 no dongle, no VM, no Mac",
    "homepage": "https://nekodrop.studiozhe.com",
-   "stars": 3646,
-   "forks": 251,
+   "stars": 3718,
+   "forks": 254,
    "contributors": 30,
-   "releaseDownloads": 1536,
+   "releaseDownloads": 2526,
    "license": "GPL-2.0",
    "created": "2026-11-17",
    "pushed": "2026-12-14",
@@ -3010,17 +3064,17 @@
    "flags": [
     "non-english"
    ],
-   "score": 9.03
+   "score": 9.04
   },
   {
    "repo": "seek0999v2/Polaris",
    "url": "https://github.com/seek0999v2/Polaris",
    "description": "Free Fortnite companion app for Windows: today's item shop, a map of every chest and NPC, sprites, Infinite odds and patch changes read from the game files. No sign-in needed.",
    "homepage": "https://seek0999v2.github.io/Polaris/",
-   "stars": 679,
+   "stars": 742,
    "forks": 4,
    "contributors": 1,
-   "releaseDownloads": 25,
+   "releaseDownloads": 24,
    "license": "NOASSERTION",
    "created": "2026-12-10",
    "pushed": "2026-12-14",
@@ -3048,17 +3102,17 @@
    "flags": [
     "license:NOASSERTION"
    ],
-   "score": 8.92
+   "score": 9.0
   },
   {
    "repo": "CabbirdAP/Cabbird",
    "url": "https://github.com/CabbirdAP/Cabbird",
    "description": "\u300a\u84dd\u8272\u661f\u539f: \u65c5\u8c23\u300b\u63d2\u4ef6\u5e73\u53f0 | AzurPromilia plugin platform",
    "homepage": "https://cabbird.com",
-   "stars": 881,
-   "forks": 136,
+   "stars": 904,
+   "forks": 140,
    "contributors": 18,
-   "releaseDownloads": 38940,
+   "releaseDownloads": 48420,
    "license": "AGPL-3.0",
    "created": "2026-11-26",
    "pushed": "2026-12-14",
@@ -3077,53 +3131,17 @@
    "flags": [
     "non-english"
    ],
-   "score": 8.9
-  },
-  {
-   "repo": "jiayuxuan123/YunGet",
-   "url": "https://github.com/jiayuxuan123/YunGet",
-   "description": "\u4e91\u53d6 YunGet\uff1a\u7f51\u76d8\u5206\u4eab\u89e3\u6790\u4e0e\u9ad8\u901f\u4e0b\u8f7d Android \u5e94\u7528\uff0c\u57fa\u4e8e CYQawa/YunX \u4e8c\u6b21\u5f00\u53d1\u3002\u652f\u6301\u5938\u514b/UC/\u8fc5\u96f7/\u767e\u5ea6/123/139/115/\u5149\u9e2d/\u84dd\u594f\u7b49\u5e73\u53f0\uff0c\u4e0b\u8f7d\u7531 TurboDL \u5f15\u64ce\u627f\u62c5\u3002AGPL-3.0\u3002",
-   "homepage": "https://jiayuxuan123.github.io/YunGet/",
-   "stars": 621,
-   "forks": 19,
-   "contributors": 1,
-   "releaseDownloads": 1812,
-   "license": "AGPL-3.0",
-   "created": "2026-08-25",
-   "pushed": "2026-12-13",
-   "topics": [
-    "agpl",
-    "android",
-    "baidu",
-    "downloader",
-    "kotlin",
-    "multithread",
-    "netdisk",
-    "quark",
-    "uc",
-    "xunlei"
-   ],
-   "alternativeTo": null,
-   "arm": null,
-   "famousPaid": null,
-   "devPro": 0,
-   "sources": [
-    "gittrend"
-   ],
-   "flags": [
-    "non-english"
-   ],
-   "score": 8.69
+   "score": 8.92
   },
   {
    "repo": "mksglu/context-mode",
    "url": "https://github.com/mksglu/context-mode",
    "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
    "homepage": "https://contextmode.ai",
-   "stars": 39661,
-   "forks": 2812,
+   "stars": 40282,
+   "forks": 2723,
    "contributors": 30,
-   "releaseDownloads": 233,
+   "releaseDownloads": 425,
    "license": "NOASSERTION",
    "created": "2026-02-23",
    "pushed": "2026-12-14",
@@ -3160,17 +3178,53 @@
    "flags": [
     "license:NOASSERTION"
    ],
-   "score": 8.63
+   "score": 8.77
+  },
+  {
+   "repo": "jiayuxuan123/YunGet",
+   "url": "https://github.com/jiayuxuan123/YunGet",
+   "description": "\u4e91\u53d6 YunGet\uff1a\u7f51\u76d8\u5206\u4eab\u89e3\u6790\u4e0e\u9ad8\u901f\u4e0b\u8f7d Android \u5e94\u7528\uff0c\u57fa\u4e8e CYQawa/YunX \u4e8c\u6b21\u5f00\u53d1\u3002\u652f\u6301\u5938\u514b/UC/\u8fc5\u96f7/\u767e\u5ea6/123/139/115/\u5149\u9e2d/\u84dd\u594f\u7b49\u5e73\u53f0\uff0c\u4e0b\u8f7d\u7531 TurboDL \u5f15\u64ce\u627f\u62c5\u3002AGPL-3.0\u3002",
+   "homepage": "https://jiayuxuan123.github.io/YunGet/",
+   "stars": 625,
+   "forks": 20,
+   "contributors": 1,
+   "releaseDownloads": 1542,
+   "license": "AGPL-3.0",
+   "created": "2026-08-25",
+   "pushed": "2026-12-14",
+   "topics": [
+    "agpl",
+    "android",
+    "baidu",
+    "downloader",
+    "kotlin",
+    "multithread",
+    "netdisk",
+    "quark",
+    "uc",
+    "xunlei"
+   ],
+   "alternativeTo": null,
+   "arm": null,
+   "famousPaid": null,
+   "devPro": 0,
+   "sources": [
+    "gittrend"
+   ],
+   "flags": [
+    "non-english"
+   ],
+   "score": 8.7
   },
   {
    "repo": "ccch1mneyyy/dsh-Go",
    "url": "https://github.com/ccch1mneyyy/dsh-Go",
    "description": "dsh-go \u2014 DeepSeek Harness \u88c5\u8fdb\u53e3\u888b\uff1a\u624b\u673a\u672c\u673a\u8fd0\u884c\uff0c\u4e5f\u80fd\u9065\u63a7\u4f60\u7684\u7535\u8111\u3002",
    "homepage": "",
-   "stars": 52625,
-   "forks": 2184,
+   "stars": 54093,
+   "forks": 2198,
    "contributors": 1,
-   "releaseDownloads": 24265,
+   "releaseDownloads": 56567,
    "license": "AGPL-3.0",
    "created": "2026-10-25",
    "pushed": "2026-12-14",
@@ -3197,49 +3251,17 @@
    "flags": [
     "non-english"
    ],
-   "score": 8.41
-  },
-  {
-   "repo": "nekohasekai/open-screen-sharing",
-   "url": "https://github.com/nekohasekai/open-screen-sharing",
-   "description": "A remote desktop client that doesn't suck.",
-   "homepage": "",
-   "stars": 512,
-   "forks": 40,
-   "contributors": 1,
-   "releaseDownloads": 2977,
-   "license": "NOASSERTION",
-   "created": "2026-10-07",
-   "pushed": "2026-12-13",
-   "topics": [
-    "android-app",
-    "ios-app",
-    "macos-app",
-    "rdp-client",
-    "vnc-viewer",
-    "windows-app"
-   ],
-   "alternativeTo": null,
-   "arm": "utility",
-   "famousPaid": null,
-   "devPro": 0,
-   "sources": [
-    "gh-search"
-   ],
-   "flags": [
-    "license:NOASSERTION"
-   ],
-   "score": 7.74
+   "score": 8.43
   },
   {
    "repo": "zed-industries/gpui",
    "url": "https://github.com/zed-industries/gpui",
    "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. \ud83d\ude80",
    "homepage": "https://gpui.rs/",
-   "stars": 6514,
-   "forks": 560,
+   "stars": 6713,
+   "forks": 394,
    "contributors": 30,
-   "releaseDownloads": 0,
+   "releaseDownloads": 21,
    "license": "NOASSERTION",
    "created": "2022-06-20",
    "pushed": "2026-12-14",
@@ -3265,20 +3287,52 @@
    "flags": [
     "license:NOASSERTION"
    ],
-   "score": 7.72
+   "score": 7.75
+  },
+  {
+   "repo": "nekohasekai/open-screen-sharing",
+   "url": "https://github.com/nekohasekai/open-screen-sharing",
+   "description": "A remote desktop client that doesn't suck.",
+   "homepage": "",
+   "stars": 514,
+   "forks": 40,
+   "contributors": 1,
+   "releaseDownloads": 3209,
+   "license": "NOASSERTION",
+   "created": "2026-10-07",
+   "pushed": "2026-12-13",
+   "topics": [
+    "android-app",
+    "ios-app",
+    "macos-app",
+    "rdp-client",
+    "vnc-viewer",
+    "windows-app"
+   ],
+   "alternativeTo": null,
+   "arm": "utility",
+   "famousPaid": null,
+   "devPro": 0,
+   "sources": [
+    "gh-search"
+   ],
+   "flags": [
+    "license:NOASSERTION"
+   ],
+   "score": 7.74
   },
   {
    "repo": "supertokens/supertokens-core",
    "url": "https://github.com/supertokens/supertokens-core",
    "description": "Open source alternative to Auth0 / Firebase Auth / AWS Cognito ",
    "homepage": "https://supertokens.com",
-   "stars": 15340,
-   "forks": 748,
+   "stars": 15343,
+   "forks": 749,
    "contributors": 30,
    "releaseDownloads": 0,
    "license": "NOASSERTION",
    "created": "2020-01-05",
-   "pushed": "2026-12-12",
+   "pushed": "2026-12-14",
    "topics": [
     "auth0",
     "authentication",
@@ -3317,8 +3371,8 @@
    "url": "https://github.com/51bodila/all-uncensored-ai",
    "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
    "homepage": "https://0xcodila.com/uncensored-ai/",
-   "stars": 6413,
-   "forks": 654,
+   "stars": 6632,
+   "forks": 678,
    "contributors": 2,
    "releaseDownloads": 0,
    "license": "MIT",
@@ -3350,20 +3404,20 @@
    "flags": [
     "star-velocity-suspicious"
    ],
-   "score": 7.43
+   "score": 7.46
   },
   {
    "repo": "XiaomingX/ai-money-maker-handbook",
    "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
    "description": "ai\u526f\u4e1a\u8d5a\u94b1\u5927\u96c6\u5408\uff0c\u6559\u4f60\u5982\u4f55\u5229\u7528ai\u505a\u4e00\u4e9b\u526f\u4e1a\u9879\u76ee\uff0c\u8d5a\u53d6\u66f4\u591a\u989d\u5916\u6536\u76ca\u3002The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
    "homepage": "https://mp.jobleap4u.com/",
-   "stars": 12814,
-   "forks": 1211,
+   "stars": 12900,
+   "forks": 1160,
    "contributors": 2,
    "releaseDownloads": 0,
    "license": "Apache-2.0",
    "created": "2024-11-12",
-   "pushed": "2026-12-13",
+   "pushed": "2026-12-14",
    "topics": [
     "awesome",
     "jobleap"
@@ -3378,17 +3432,17 @@
    "flags": [
     "non-english"
    ],
-   "score": 7.22
+   "score": 7.23
   },
   {
    "repo": "different-ai/openwork",
    "url": "https://github.com/different-ai/openwork",
    "description": "The open-source alternative to Claude Cowork (powered by opencode)",
    "homepage": "https://openworklabs.com",
-   "stars": 24772,
+   "stars": 24777,
    "forks": 2541,
    "contributors": 30,
-   "releaseDownloads": 351652,
+   "releaseDownloads": 319348,
    "license": "NOASSERTION",
    "created": "2026-01-14",
    "pushed": "2026-12-14",
@@ -3425,10 +3479,10 @@
    "url": "https://github.com/liuxiaogang-com/desktop-icon-billiards",
    "description": "\u684c\u9762\u56fe\u6807\u53f0\u7403windows",
    "homepage": "https://go.liuxiaogang.com/zmtq",
-   "stars": 351,
+   "stars": 355,
    "forks": 38,
    "contributors": 1,
-   "releaseDownloads": 10553,
+   "releaseDownloads": 10661,
    "license": "MIT",
    "created": "2026-11-10",
    "pushed": "2026-12-13",
@@ -3443,14 +3497,14 @@
    "flags": [
     "non-english"
    ],
-   "score": 7.04
+   "score": 7.05
   },
   {
    "repo": "linjiejim/ohmwork",
    "url": "https://github.com/linjiejim/ohmwork",
    "description": "\u4ea4\u4e92\u5f0f\u7535\u5b50\u7535\u8def\u5b66\u5802\uff1a\u7528\u53ef\u4ee5\u52a8\u624b\u62e8\u5f04\u7684\u4eff\u771f\u5b66\u7535\u8def",
    "homepage": "https://ohmwork.linjiejim.com",
-   "stars": 1696,
+   "stars": 1700,
    "forks": 162,
    "contributors": 2,
    "releaseDownloads": 0,
@@ -3478,14 +3532,46 @@
    "score": 6.88
   },
   {
+   "repo": "razeencheng/iosbackup",
+   "url": "https://github.com/razeencheng/iosbackup",
+   "description": "A self-hosted iPhone/iPad backup tool for NAS/Linux, with USB/Wi-Fi support, scheduled backups, encryption, and notifications. \u4e28 \u81ea\u6258\u7ba1\u7684 iPhone/iPad \u5907\u4efd\u5de5\u5177\uff0c\u901a\u8fc7 USB \u6216 Wi-Fi \u5907\u4efd\u5230 NAS/Linux\uff0c\u652f\u6301\u5b9a\u65f6\u5907\u4efd\u3001\u52a0\u5bc6\u548c\u901a\u77e5\u3002",
+   "homepage": "https://iosbackup.isw.app",
+   "stars": 536,
+   "forks": 56,
+   "contributors": 4,
+   "releaseDownloads": 442,
+   "license": "AGPL-3.0",
+   "created": "2026-08-31",
+   "pushed": "2026-12-14",
+   "topics": [
+    "backup",
+    "ios",
+    "nas",
+    "security",
+    "synology",
+    "wifi"
+   ],
+   "alternativeTo": null,
+   "arm": null,
+   "famousPaid": null,
+   "devPro": 1,
+   "sources": [
+    "gittrend"
+   ],
+   "flags": [
+    "non-english"
+   ],
+   "score": 6.78
+  },
+  {
    "repo": "303562915/unicanta",
    "url": "https://github.com/303562915/unicanta",
    "description": "Canta unicanta \u2014 \u514d root \u5378\u8f7d\u7cfb\u7edf\u5e94\u7528 / uninstall preinstalled Android apps without root. Device-aware safety rules, community plans, self-hosted telemetry.",
    "homepage": "https://303562915.github.io/unicanta/",
-   "stars": 209,
+   "stars": 217,
    "forks": 0,
    "contributors": 20,
-   "releaseDownloads": 1939,
+   "releaseDownloads": 2498,
    "license": "LGPL-3.0",
    "created": "2026-11-16",
    "pushed": "2026-12-14",
@@ -3506,15 +3592,15 @@
    "flags": [
     "non-english"
    ],
-   "score": 6.75
+   "score": 6.78
   },
   {
    "repo": "awesome-selfhosted/awesome-selfhosted",
    "url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
    "description": "A list of Free Software network services and web applications which can be hosted on your own servers",
    "homepage": "https://awesome-selfhosted.net/",
-   "stars": 346053,
-   "forks": 16139,
+   "stars": 346252,
+   "forks": 16152,
    "contributors": 30,
    "releaseDownloads": 0,
    "license": "NOASSERTION",
@@ -3543,44 +3629,12 @@
    "score": 6.73
   },
   {
-   "repo": "razeencheng/iosbackup",
-   "url": "https://github.com/razeencheng/iosbackup",
-   "description": "A self-hosted iPhone/iPad backup tool for NAS/Linux, with USB/Wi-Fi support, scheduled backups, encryption, and notifications. \u4e28 \u81ea\u6258\u7ba1\u7684 iPhone/iPad \u5907\u4efd\u5de5\u5177\uff0c\u901a\u8fc7 USB \u6216 Wi-Fi \u5907\u4efd\u5230 NAS/Linux\uff0c\u652f\u6301\u5b9a\u65f6\u5907\u4efd\u3001\u52a0\u5bc6\u548c\u901a\u77e5\u3002",
-   "homepage": "https://iosbackup.isw.app",
-   "stars": 479,
-   "forks": 47,
-   "contributors": 4,
-   "releaseDownloads": 371,
-   "license": "AGPL-3.0",
-   "created": "2026-08-31",
-   "pushed": "2026-12-14",
-   "topics": [
-    "backup",
-    "ios",
-    "nas",
-    "security",
-    "synology",
-    "wifi"
-   ],
-   "alternativeTo": null,
-   "arm": null,
-   "famousPaid": null,
-   "devPro": 1,
-   "sources": [
-    "gittrend"
-   ],
-   "flags": [
-    "non-english"
-   ],
-   "score": 6.69
-  },
-  {
    "repo": "521xueweihan/HelloGitHub",
    "url": "https://github.com/521xueweihan/HelloGitHub",
    "description": ":octocat: \u5206\u4eab GitHub \u4e0a\u6709\u8da3\u3001\u5165\u95e8\u7ea7\u7684\u5f00\u6e90\u9879\u76ee\u3002Share interesting, entry-level open source projects on GitHub.",
    "homepage": "https://hellogithub.com",
-   "stars": 195066,
-   "forks": 13521,
+   "stars": 195210,
+   "forks": 13525,
    "contributors": 10,
    "releaseDownloads": 0,
    "license": null,
@@ -3606,95 +3660,14 @@
    "score": 6.66
   },
   {
-   "repo": "lovisdotio/cloud-lab",
-   "url": "https://github.com/lovisdotio/cloud-lab",
-   "description": "Volumetric clouds in WebGL 2. Seeded formations, animated airflow and a real-time lighting pipeline.",
-   "homepage": "https://cloud-lab-lovis.vercel.app",
-   "stars": 595,
-   "forks": 61,
-   "contributors": 1,
-   "releaseDownloads": 0,
-   "license": null,
-   "created": "2026-12-12",
-   "pushed": "2026-12-13",
-   "topics": [],
-   "alternativeTo": null,
-   "arm": null,
-   "famousPaid": null,
-   "devPro": 0,
-   "sources": [
-    "gittrend"
-   ],
-   "flags": [
-    "license:None"
-   ],
-   "score": 6.45
-  },
-  {
-   "repo": "WhiteBr1ck/agy-powertools",
-   "url": "https://github.com/WhiteBr1ck/agy-powertools",
-   "description": "Antigravity 2.0 \u539f\u751f\u754c\u9762\u589e\u5f3a\u63d2\u4ef6\uff1a\u754c\u9762\u6c49\u5316\u3001\u7c7b Codex \u7d27\u51d1\u6392\u7248\u4e0e\u9636\u6bb5\u6c47\u62a5\u3001\u4e0a\u4e0b\u6587\u4e0e\u7f13\u5b58\u76d1\u63a7\u3001\u4f1a\u8bdd\u5206\u652f\u53ca\u672c\u5730\u7528\u91cf\u9762\u677f",
-   "homepage": null,
-   "stars": 6435,
-   "forks": 344,
-   "contributors": 30,
-   "releaseDownloads": 31610,
-   "license": "MIT",
-   "created": "2026-11-16",
-   "pushed": "2026-12-14",
-   "topics": [
-    "antigravity",
-    "antigravity-plugin",
-    "codex",
-    "telemetry",
-    "ui-enhancement"
-   ],
-   "alternativeTo": null,
-   "arm": null,
-   "famousPaid": null,
-   "devPro": 0,
-   "sources": [
-    "gh-search"
-   ],
-   "flags": [
-    "non-english"
-   ],
-   "score": 6.12
-  },
-  {
-   "repo": "NVIDIA-RTX/Streamline",
-   "url": "https://github.com/NVIDIA-RTX/Streamline",
-   "description": "Streamline Integration Framework",
-   "homepage": "",
-   "stars": 1608,
-   "forks": 197,
-   "contributors": 5,
-   "releaseDownloads": 2170011,
-   "license": "NOASSERTION",
-   "created": "2022-02-17",
-   "pushed": "2026-10-16",
-   "topics": [],
-   "alternativeTo": null,
-   "arm": "hobby",
-   "famousPaid": null,
-   "devPro": 0,
-   "sources": [
-    "gittrend"
-   ],
-   "flags": [
-    "license:NOASSERTION"
-   ],
-   "score": 6.1
-  },
-  {
    "repo": "guohuiyuan/go-novel-dl",
    "url": "https://github.com/guohuiyuan/go-novel-dl",
    "description": "go-novel-dl \u662f Go \u8bed\u8a00\u5f00\u53d1\u7684\u591a\u6e90\u5c0f\u8bf4\u4e0b\u8f7d\u5668\uff0c\u652f\u6301 CLI \u4e0e Web \u754c\u9762\uff0c\u53ef\u8de8\u7ad9\u70b9\u5e76\u53d1\u641c\u7d22\u3001\u4e00\u952e\u4e0b\u8f7d\u5e76\u5bfc\u51fa\uff0c\u5df2\u9002\u914d ESJZone\u3001SFACG\u3001\u523a\u732c\u732b\u3001\u82e5\u521d\u6587\u5b66\u7b49\u591a\u4e2a\u4e66\u6e90\u3002novel-dl\u4ea4\u6d41\u7fa4\uff1a1094455212",
    "homepage": "",
-   "stars": 591,
-   "forks": 42,
+   "stars": 610,
+   "forks": 43,
    "contributors": 1,
-   "releaseDownloads": 13130,
+   "releaseDownloads": 14047,
    "license": "AGPL-3.0",
    "created": "2026-03-19",
    "pushed": "2026-12-14",
@@ -3730,20 +3703,51 @@
    "flags": [
     "non-english"
    ],
-   "score": 6.1
+   "score": 6.13
+  },
+  {
+   "repo": "WhiteBr1ck/agy-powertools",
+   "url": "https://github.com/WhiteBr1ck/agy-powertools",
+   "description": "Antigravity 2.0 \u539f\u751f\u754c\u9762\u589e\u5f3a\u63d2\u4ef6\uff1a\u754c\u9762\u6c49\u5316\u3001\u7c7b Codex \u7d27\u51d1\u6392\u7248\u4e0e\u9636\u6bb5\u6c47\u62a5\u3001\u4e0a\u4e0b\u6587\u4e0e\u7f13\u5b58\u76d1\u63a7\u3001\u4f1a\u8bdd\u5206\u652f\u53ca\u672c\u5730\u7528\u91cf\u9762\u677f",
+   "homepage": null,
+   "stars": 6467,
+   "forks": 350,
+   "contributors": 30,
+   "releaseDownloads": 39777,
+   "license": "MIT",
+   "created": "2026-11-16",
+   "pushed": "2026-12-14",
+   "topics": [
+    "antigravity",
+    "antigravity-plugin",
+    "codex",
+    "telemetry",
+    "ui-enhancement"
+   ],
+   "alternativeTo": null,
+   "arm": null,
+   "famousPaid": null,
+   "devPro": 0,
+   "sources": [
+    "gh-search"
+   ],
+   "flags": [
+    "non-english"
+   ],
+   "score": 6.12
   },
   {
    "repo": "teikengstudio/XMPlus",
    "url": "https://github.com/teikengstudio/XMPlus",
    "description": "XMPlus \u2014 Flutter \u7f16\u5199\u7684\u559c\u9a6c\u62c9\u96c5\u7b2c\u4e09\u65b9\u5ba2\u6237\u7aef\u3002",
    "homepage": "",
-   "stars": 327,
+   "stars": 334,
    "forks": 53,
    "contributors": 2,
-   "releaseDownloads": 3101,
+   "releaseDownloads": 3201,
    "license": "AGPL-3.0",
    "created": "2026-11-06",
-   "pushed": "2026-12-08",
+   "pushed": "2026-12-14",
    "topics": [],
    "alternativeTo": null,
    "arm": null,
@@ -3755,17 +3759,42 @@
    "flags": [
     "non-english"
    ],
-   "score": 6.09
+   "score": 6.11
+  },
+  {
+   "repo": "NVIDIA-RTX/Streamline",
+   "url": "https://github.com/NVIDIA-RTX/Streamline",
+   "description": "Streamline Integration Framework",
+   "homepage": "",
+   "stars": 1608,
+   "forks": 197,
+   "contributors": 5,
+   "releaseDownloads": 2220750,
+   "license": "NOASSERTION",
+   "created": "2022-02-17",
+   "pushed": "2026-10-16",
+   "topics": [],
+   "alternativeTo": null,
+   "arm": "hobby",
+   "famousPaid": null,
+   "devPro": 0,
+   "sources": [
+    "gittrend"
+   ],
+   "flags": [
+    "license:NOASSERTION"
+   ],
+   "score": 6.1
   },
   {
    "repo": "simplexai-labs/linger",
    "url": "https://github.com/simplexai-labs/linger",
    "description": "Linger is An Open-Source Personal Agent That Runs Fully on Your PC.  We aim to break Big Tech\u2019s grip on AI by bringing powerful local AI to everyday computers through efficient model\u2013harness co-design, so everyone can run their own.",
    "homepage": "https://heylinger.com",
-   "stars": 6893,
-   "forks": 612,
+   "stars": 6914,
+   "forks": 614,
    "contributors": 30,
-   "releaseDownloads": 49903,
+   "releaseDownloads": 62284,
    "license": "NOASSERTION",
    "created": "2026-11-10",
    "pushed": "2026-12-14",
@@ -3802,10 +3831,10 @@
    "url": "https://github.com/AFK-surf/xnulinux",
    "description": "XNU as a loadable kernel module inside Linux (macOS personality for arm64 Linux)",
    "homepage": "",
-   "stars": 6523,
-   "forks": 392,
+   "stars": 6544,
+   "forks": 396,
    "contributors": 12,
-   "releaseDownloads": 1184,
+   "releaseDownloads": 1227,
    "license": "NOASSERTION",
    "created": "2026-11-20",
    "pushed": "2026-12-14",
@@ -3827,10 +3856,10 @@
    "url": "https://github.com/sfumato-ai/seppia",
    "description": "Bare-metal C++20/CUDA LLM inference for Qwen4-35B-A3B & Inkling-2-Mini \u2014 718 tok/s live chat (906 tok/s code DFlash2, 787 tok/s Native MTP), 1M context + Vision on one 24 GiB GPU, zero Python",
    "homepage": null,
-   "stars": 615,
-   "forks": 75,
+   "stars": 650,
+   "forks": 76,
    "contributors": 14,
-   "releaseDownloads": 25248,
+   "releaseDownloads": 26361,
    "license": "NOASSERTION",
    "created": "2026-12-02",
    "pushed": "2026-12-14",
@@ -3845,15 +3874,15 @@
    "flags": [
     "license:NOASSERTION"
    ],
-   "score": 5.72
+   "score": 5.76
   },
   {
    "repo": "erick-hj010/vpngate-auto-sub",
    "url": "https://github.com/erick-hj010/vpngate-auto-sub",
    "description": "\u628a VPN Gate \u8282\u70b9\u81ea\u52a8\u53d8\u6210\u4e0d\u65ad\u7ebf\u7684 Mihomo \u8ba2\u9605\uff1a\u5b9a\u65f6\u5237\u65b0\uff0bIP \u6392\u4f4d\uff0b\u81ea\u52a8\u6362\u73ed",
    "homepage": null,
-   "stars": 828,
-   "forks": 118,
+   "stars": 868,
+   "forks": 123,
    "contributors": 1,
    "releaseDownloads": 0,
    "license": "MIT",
@@ -3870,15 +3899,15 @@
    "flags": [
     "non-english"
    ],
-   "score": 5.71
+   "score": 5.75
   },
   {
    "repo": "JoasASantos/Offensive-Security-AI-Models",
    "url": "https://github.com/JoasASantos/Offensive-Security-AI-Models",
    "description": "Uncensored AI models or those fine-tuned for cybersecurity tasks.",
    "homepage": null,
-   "stars": 1163,
-   "forks": 180,
+   "stars": 1222,
+   "forks": 189,
    "contributors": 2,
    "releaseDownloads": 0,
    "license": null,
@@ -3895,15 +3924,15 @@
    "flags": [
     "license:None"
    ],
-   "score": 5.64
+   "score": 5.68
   },
   {
    "repo": "chaonengluo1999-prog/mmrt",
    "url": "https://github.com/chaonengluo1999-prog/mmrt",
    "description": "This study addresses research questions related to iFLYTEK and has received encouragement from a Turing Award laureate.",
    "homepage": null,
-   "stars": 2935,
-   "forks": 32,
+   "stars": 3208,
+   "forks": 35,
    "contributors": 1,
    "releaseDownloads": 0,
    "license": "NOASSERTION",
@@ -3920,17 +3949,17 @@
    "flags": [
     "license:NOASSERTION"
    ],
-   "score": 5.48
+   "score": 5.56
   },
   {
    "repo": "Orchis-ai-LLC/Konnect-EDA",
    "url": "https://github.com/Orchis-ai-LLC/Konnect-EDA",
    "description": "AI-assisted PCB design for KiCAD 10: downloads and issue tracker. Commercial, closed source, free during the beta.",
    "homepage": "https://konnect-eda.orchis.ai",
-   "stars": 282,
+   "stars": 285,
    "forks": 20,
    "contributors": 2,
-   "releaseDownloads": 5968,
+   "releaseDownloads": 6141,
    "license": "NOASSERTION",
    "created": "2026-10-24",
    "pushed": "2026-12-07",
@@ -3957,17 +3986,61 @@
    "flags": [
     "license:NOASSERTION"
    ],
-   "score": 5.33
+   "score": 5.34
+  },
+  {
+   "repo": "Misakago/langcore-live2d-studio",
+   "url": "https://github.com/Misakago/langcore-live2d-studio",
+   "description": "LangCore Live2D Studio \u00b7 \u8bed\u6838\u9171\u516c\u76ca\u7ad9 \u00b7 \u5f00\u6e90 WebGL2 \u52a8\u753b\u4e0e\u672c\u5730\u9762\u6355\u5de5\u4f5c\u53f0",
+   "homepage": "https://langcore-live2d-studio.togetherconsider.workers.dev",
+   "stars": 3304,
+   "forks": 378,
+   "contributors": 27,
+   "releaseDownloads": 122,
+   "license": "AGPL-3.0",
+   "created": "2026-12-09",
+   "pushed": "2026-12-14",
+   "topics": [
+    "2d-animation",
+    "agent-skills",
+    "ai-agent",
+    "anime",
+    "arkit",
+    "avatar",
+    "cloudflare-workers",
+    "face-tracking",
+    "gemini",
+    "live2d",
+    "mediapipe",
+    "nano-banana-3",
+    "physics",
+    "react",
+    "typescript",
+    "vtuber",
+    "webgl2",
+    "zero-sdk"
+   ],
+   "alternativeTo": null,
+   "arm": "hobby",
+   "famousPaid": null,
+   "devPro": 1,
+   "sources": [
+    "gittrend"
+   ],
+   "flags": [
+    "non-english"
+   ],
+   "score": 4.96
   },
   {
    "repo": "ffroliva/gflow-cli",
    "url": "https://github.com/ffroliva/gflow-cli",
    "description": "gflow (gflow-cli) \u2014 Google Flow MCP server and CLI: Veo 3.1 and Omni video and Nano Banana images, text-to-video and image-to-video, from Claude Code, Claude Desktop, Cursor, VS Code, Codex or the terminal. Open source (MIT), on PyPI. \u4e2d\u6587\u6587\u6863: README.zh-CN.md. Independent project, not affiliated with Google.",
    "homepage": "https://ffroliva.github.io/gflow-cli/",
-   "stars": 2222,
-   "forks": 281,
+   "stars": 2257,
+   "forks": 283,
    "contributors": 30,
-   "releaseDownloads": 57,
+   "releaseDownloads": 64,
    "license": "MIT",
    "created": "2026-05-09",
    "pushed": "2026-12-14",
@@ -4003,17 +4076,17 @@
    "flags": [
     "non-english"
    ],
-   "score": 4.9
+   "score": 4.91
   },
   {
    "repo": "zahT3/china",
    "url": "https://github.com/zahT3/china",
    "description": "\u5168\u7f51\u767e\u4e07\u4eba\u770b\u8fc7\u7684\u7206\u6b3e\u4e2d\u56fd\u5ba3\u4f20\u7247\u300aChina\u300b\u662f\u5982\u4f55\u7528 Claude Code \u5236\u4f5c\u7684\uff1f\u4ee3\u7801\u3001\u63d0\u793a\u8bcd\u3001\u5de5\u4f5c\u8bb0\u5f55\u548c\u5de5\u4f5c\u6d41\u5168\u90e8\u5f00\u6e90\uff0c\u53ef\u4ee5\u7528\u81ea\u5df1\u7684 agent \u590d\u523b\u3002How \u300aChina\u300b, a viral film seen by over a million people, was made with Claude Code.",
    "homepage": null,
-   "stars": 531,
-   "forks": 73,
+   "stars": 559,
+   "forks": 75,
    "contributors": 1,
-   "releaseDownloads": 3270,
+   "releaseDownloads": 3652,
    "license": "MIT",
    "created": "2026-12-04",
    "pushed": "2026-12-05",
@@ -4028,42 +4101,17 @@
    "flags": [
     "non-english"
    ],
-   "score": 4.43
-  },
-  {
-   "repo": "hozumiovo/folio",
-   "url": "https://github.com/hozumiovo/folio",
-   "description": "Folio is a local-first research workspace for Windows that lets you read, write, and review papers and subscribe to updates by topic or journal.",
-   "homepage": "",
-   "stars": 201,
-   "forks": 17,
-   "contributors": 1,
-   "releaseDownloads": 2,
-   "license": null,
-   "created": "2026-12-08",
-   "pushed": "2026-12-13",
-   "topics": [],
-   "alternativeTo": null,
-   "arm": "utility",
-   "famousPaid": null,
-   "devPro": 1,
-   "sources": [
-    "gittrend"
-   ],
-   "flags": [
-    "license:None"
-   ],
-   "score": 4.33
+   "score": 4.47
   },
   {
    "repo": "joeplenty/menyoo-dx12",
    "url": "https://github.com/joeplenty/menyoo-dx12",
    "description": "DirectX 12 overlay, trainer, and co-op mod menu for Windows \u2014 4K UI, vehicle mods, 6-DOF spooner, Plugin SDK, and P2P multiplayer.",
    "homepage": "",
-   "stars": 417,
-   "forks": 33,
+   "stars": 431,
+   "forks": 36,
    "contributors": 1,
-   "releaseDownloads": 8151,
+   "releaseDownloads": 17084,
    "license": "NOASSERTION",
    "created": "2026-11-28",
    "pushed": "2026-12-14",
@@ -4095,17 +4143,42 @@
    "flags": [
     "license:NOASSERTION"
    ],
-   "score": 4.32
+   "score": 4.35
+  },
+  {
+   "repo": "hozumiovo/folio",
+   "url": "https://github.com/hozumiovo/folio",
+   "description": "Folio is a local-first research workspace for Windows that lets you read, write, and review papers and subscribe to updates by topic or journal.",
+   "homepage": "",
+   "stars": 201,
+   "forks": 17,
+   "contributors": 1,
+   "releaseDownloads": 2,
+   "license": null,
+   "created": "2026-12-08",
+   "pushed": "2026-12-13",
+   "topics": [],
+   "alternativeTo": null,
+   "arm": "utility",
+   "famousPaid": null,
+   "devPro": 1,
+   "sources": [
+    "gittrend"
+   ],
+   "flags": [
+    "license:None"
+   ],
+   "score": 4.33
   },
   {
    "repo": "Leonxlnx/watershed",
    "url": "https://github.com/Leonxlnx/watershed",
    "description": "A 40-second 4K60 aerial film rendered from procedural 3D landscapes in Python, ModernGL and GLSL.",
    "homepage": null,
-   "stars": 213,
-   "forks": 26,
+   "stars": 238,
+   "forks": 30,
    "contributors": 1,
-   "releaseDownloads": 597,
+   "releaseDownloads": 745,
    "license": null,
    "created": "2026-12-12",
    "pushed": "2026-12-12",
@@ -4120,15 +4193,15 @@
    "flags": [
     "license:None"
    ],
-   "score": 3.97
+   "score": 4.06
   },
   {
    "repo": "Hut-hzf/ung220z-tool",
    "url": "https://github.com/Hut-hzf/ung220z-tool",
    "description": "ung220z-tool \u662f\u4e00\u4e2a\u9488\u5bf9 UNG220Z\uff0c\u53e6\u542b\u4e2d\u5174/\u70fd\u706b/\u534e\u4e3a/\u4e5d\u8054\u591a\u5382\u5546\u9002\u914d\u3001\u56fa\u4ef6\u6307\u7eb9\u8bc6\u522b\u4e0e\u5206\u5bb6\u65cf\u6392\u969c\u5efa\u8bae\u7684\u4e00\u952e\u51ed\u636e\u63d0\u53d6\u5de5\u5177\uff0c\u4ec5\u9650\u5728\u4f60\u81ea\u5df1\u7684\u8bbe\u5907\u4e0a\u7528\u4e8e\u627e\u56de\u5fd8\u8bb0\u7684\u7ba1\u7406\u5bc6\u7801\u3001\u8fc1\u79fb\u5bbd\u5e26\u914d\u7f6e\u6216\u5b89\u5168\u81ea\u67e5\u3002",
    "homepage": "",
-   "stars": 8317,
-   "forks": 1747,
+   "stars": 8357,
+   "forks": 1752,
    "contributors": 5,
    "releaseDownloads": 0,
    "license": "MIT",
@@ -4145,7 +4218,7 @@
    "flags": [
     "non-english"
    ],
-   "score": 3.84
+   "score": 3.85
   },
   {
    "repo": "someben/dungeon-bang",
@@ -4177,10 +4250,10 @@
    "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
    "description": "\u5728 dsh \u91cc\u88c5\u4e0a\u8fd9\u4e2a\u63d2\u4ef6\u5373\u53ef\uff0c\u65e0\u9700\u767b\u5f55\u3001\u6ce8\u518c\u6216\u586b API Key\uff0c\u5c31\u80fd\u4f7f\u7528\u5305\u62ec DeepSeek V4.1 Flash\u3001Kimi K3 \u5728\u5185\u7684\u524d\u6cbf\u6a21\u578b\u2014\u2014\u5b8c\u5168\u514d\u8d39\uff0c\u4e0d\u9650\u91cf\u3002 All you do is install this plugin in dsh: no login, no sign-up, no API key \u2014 the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
    "homepage": null,
-   "stars": 98112,
-   "forks": 2840,
+   "stars": 98323,
+   "forks": 2843,
    "contributors": 30,
-   "releaseDownloads": 18482,
+   "releaseDownloads": 22522,
    "license": "NOASSERTION",
    "created": "2026-09-24",
    "pushed": "2026-12-14",
@@ -4214,8 +4287,8 @@
    "url": "https://github.com/Anil-matcha/awesome-open-source-saas-alternatives",
    "description": "Open source alternatives to paid SaaS apps: Notion, Slack, Auth0, Vercel and more. Curated list with licenses and GitHub stars.",
    "homepage": "https://muapi.ai/open-source/alternatives",
-   "stars": 3533,
-   "forks": 574,
+   "stars": 3535,
+   "forks": 577,
    "contributors": 30,
    "releaseDownloads": 0,
    "license": null,
@@ -4260,8 +4333,8 @@
    "url": "https://github.com/trimstray/the-book-of-secret-knowledge",
    "description": "A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners, cli/web tools and more.",
    "homepage": "",
-   "stars": 265876,
-   "forks": 15103,
+   "stars": 266019,
+   "forks": 15109,
    "contributors": 30,
    "releaseDownloads": 0,
    "license": "MIT",
@@ -4305,7 +4378,7 @@
    "url": "https://github.com/microtun/microtun-boot",
    "description": "A secure boot bootloader written in Rust, compatible with MCUboot.",
    "homepage": "",
-   "stars": 77,
+   "stars": 78,
    "forks": 4,
    "contributors": 1,
    "releaseDownloads": 42,
@@ -4323,15 +4396,41 @@
    "flags": [
     "license:NOASSERTION"
    ],
-   "score": 2.88
+   "score": 2.89
+  },
+  {
+   "repo": "derekfuture/livebook",
+   "url": "https://github.com/derekfuture/livebook",
+   "description": "\u8ba9\u8bfe\u672c\u6d3b\u8d77\u6765\uff1a\u5728\u4e66\u9875\u4e0a\uff0c\u4eb2\u624b\u63a2\u7d22\u8bfe\u672c\u91cc\u7684\u77e5\u8bc6\u3002",
+   "homepage": "https://livebook.derekfuture.club",
+   "stars": 927,
+   "forks": 199,
+   "contributors": 1,
+   "releaseDownloads": 0,
+   "license": "NOASSERTION",
+   "created": "2026-10-28",
+   "pushed": "2026-12-14",
+   "topics": [],
+   "alternativeTo": null,
+   "arm": null,
+   "famousPaid": null,
+   "devPro": 0,
+   "sources": [
+    "gittrend"
+   ],
+   "flags": [
+    "license:NOASSERTION",
+    "non-english"
+   ],
+   "score": 2.55
   },
   {
    "repo": "multica-ai/andrej-karpathy-skills",
    "url": "https://github.com/multica-ai/andrej-karpathy-skills",
    "description": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.",
    "homepage": "",
-   "stars": 241037,
-   "forks": 23972,
+   "stars": 241207,
+   "forks": 23992,
    "contributors": 7,
    "releaseDownloads": 0,
    "license": null,
@@ -4356,13 +4455,13 @@
    "url": "https://github.com/jaykwok/ARTEX",
    "description": "ARTEX\uff1aAI \u81ea\u4e3b\u6e17\u900f\u6d4b\u8bd5\u7cfb\u7edf\uff08Go / Eino ADK + React / Vite\uff0c\u5185\u5d4c SQLite\uff09\uff0c\u57fa\u4e8e Autumn-27/ARTEX v0.3.15\uff08e6ec569\uff0cAGPL-3.0\uff09\u3002\u539f\u7248 v0.3.15 \u4e0b\u8f7d\u8bf4\u660e\u4e0e\u6062\u590d\u6307\u5f15\u89c1 README\u3002",
    "homepage": "",
-   "stars": 211,
-   "forks": 132,
+   "stars": 213,
+   "forks": 133,
    "contributors": 10,
-   "releaseDownloads": 2488,
+   "releaseDownloads": 2055,
    "license": "AGPL-3.0",
    "created": "2026-10-19",
-   "pushed": "2026-12-09",
+   "pushed": "2026-12-14",
    "topics": [
     "agpl-3-0",
     "ai-agents",
@@ -4386,14 +4485,14 @@
    "flags": [
     "non-english"
    ],
-   "score": 2.48
+   "score": 2.49
   },
   {
    "repo": "JeffYu55/antigravity-armor",
    "url": "https://github.com/JeffYu55/antigravity-armor",
    "description": "Antigravity \u7834\u7532\u5de5\u7a0b\uff1a\u4e8c\u8fdb\u5236\u63d0\u793a\u8bcd\u8865\u4e01 / \u89c4\u5219\u6280\u80fd / \u751f\u547d\u5468\u671f\u94a9\u5b50 / IDE \u7b49\u957f\u8865\u4e01 / \u6a21\u578b\u540e\u7aef\u6539\u9053",
    "homepage": null,
-   "stars": 339,
+   "stars": 341,
    "forks": 108,
    "contributors": 1,
    "releaseDownloads": 0,
@@ -4418,43 +4517,17 @@
    "flags": [
     "non-english"
    ],
-   "score": 2.47
-  },
-  {
-   "repo": "derekfuture/livebook",
-   "url": "https://github.com/derekfuture/livebook",
-   "description": "\u8ba9\u8bfe\u672c\u6d3b\u8d77\u6765\uff1a\u5728\u4e66\u9875\u4e0a\uff0c\u4eb2\u624b\u63a2\u7d22\u8bfe\u672c\u91cc\u7684\u77e5\u8bc6\u3002",
-   "homepage": "https://livebook.derekfuture.club",
-   "stars": 810,
-   "forks": 180,
-   "contributors": 1,
-   "releaseDownloads": 0,
-   "license": "NOASSERTION",
-   "created": "2026-10-28",
-   "pushed": "2026-12-14",
-   "topics": [],
-   "alternativeTo": null,
-   "arm": null,
-   "famousPaid": null,
-   "devPro": 0,
-   "sources": [
-    "gittrend"
-   ],
-   "flags": [
-    "license:NOASSERTION",
-    "non-english"
-   ],
-   "score": 2.43
+   "score": 2.48
   },
   {
    "repo": "Dokploy/dokploy",
    "url": "https://github.com/Dokploy/dokploy",
    "description": "Open Source Alternative to Vercel, Netlify and Heroku.",
    "homepage": "https://dokploy.com/",
-   "stars": 39058,
-   "forks": 3266,
+   "stars": 39068,
+   "forks": 3268,
    "contributors": 30,
-   "releaseDownloads": 284,
+   "releaseDownloads": 340,
    "license": "NOASSERTION",
    "created": "2024-04-19",
    "pushed": "2026-12-14",
@@ -4495,8 +4568,8 @@
    "url": "https://github.com/nuphos/nuphos",
    "description": "Open-source Grok Bot alternative for teams. Always-on bots that run on your Claude Code or Codex subscription, in chats your whole team can join.",
    "homepage": "https://nuphos.ai",
-   "stars": 1011,
-   "forks": 105,
+   "stars": 1019,
+   "forks": 108,
    "contributors": 28,
    "releaseDownloads": 0,
    "license": "NOASSERTION",
@@ -4527,48 +4600,17 @@
    "score": 2.22
   },
   {
-   "repo": "FURSOY/fursoy-cpu",
-   "url": "https://github.com/FURSOY/fursoy-cpu",
-   "description": "64-bit out-of-order superscalar RISC-V processor (RV64IMAFDV + Zba/Zbb) in SystemVerilog. Boots Linux 6.6.50 + BusyBox under Sv39 virtual memory and meets 500 MHz timing in Nangate 45nm.",
-   "homepage": "https://fursoy.com",
-   "stars": 70,
-   "forks": 9,
-   "contributors": 1,
-   "releaseDownloads": 0,
-   "license": "NOASSERTION",
-   "created": "2026-09-06",
-   "pushed": "2026-12-07",
-   "topics": [
-    "linux-kernel",
-    "out-of-order",
-    "riscv",
-    "systemverilog",
-    "verilator"
-   ],
-   "alternativeTo": null,
-   "arm": null,
-   "famousPaid": null,
-   "devPro": 0,
-   "sources": [
-    "hn-show"
-   ],
-   "flags": [
-    "license:NOASSERTION"
-   ],
-   "score": 2.22
-  },
-  {
    "repo": "Hithink-Tech-Org/Financial-API",
    "url": "https://github.com/Hithink-Tech-Org/Financial-API",
    "description": "\u540c\u82b1\u987a\u5b98\u65b9 A\u80a1\u91d1\u878d\u6570\u636e\u670d\u52a1\uff0c\u63d0\u4f9b\u80a1\u7968\u5b9e\u65f6\u884c\u60c5\u3001\u5386\u53f2\u884c\u60c5\u3001\u8d22\u52a1\u62a5\u8868\u3001\u6307\u6570\u3001\u677f\u5757\u3001\u6da8\u505c\u7b49\u6570\u636e\uff0c\u9002\u7528\u4e8e AI Agent\u3001\u91cf\u5316\u7814\u7a76\u548c\u5e94\u7528\u5f00\u53d1\uff0c\u652f\u6301 API\u3001MCP\u3001CLI \u548c Python\u3002Official Tonghuashun (HiThink) A-share financial data service providing real-time and historical stock market data, financial statements, indices, sectors and limit-up data for AI agents, quantitative research and application development.",
    "homepage": "https://fuyao.aicubes.cn/",
-   "stars": 5554,
-   "forks": 508,
+   "stars": 5586,
+   "forks": 513,
    "contributors": 2,
-   "releaseDownloads": 0,
+   "releaseDownloads": 4,
    "license": "MIT",
    "created": "2026-06-09",
-   "pushed": "2026-12-11",
+   "pushed": "2026-12-14",
    "topics": [
     "a-share",
     "ai-agent",
@@ -4591,14 +4633,14 @@
    "flags": [
     "non-english"
    ],
-   "score": 2.17
+   "score": 2.18
   },
   {
    "repo": "4lwayz/portwatch-vi",
    "url": "https://github.com/4lwayz/portwatch-vi",
    "description": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",
    "homepage": "portwatch-vi.xyz",
-   "stars": 9212,
+   "stars": 9225,
    "forks": 307,
    "contributors": 4,
    "releaseDownloads": 0,
@@ -4624,10 +4666,10 @@
    "url": "https://github.com/lemomo-ai/lemo-opuscar",
    "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. \u00b7 \u4e00\u5957\u7528\u4ee3\u7801\u505a\u7247\u7684\u98ce\u683c\u5de5\u5177\u7bb1\uff1a99 \u79cd\u73b0\u6210\u98ce\u683c\uff0c\u4e5f\u80fd\u505a\u51fa\u4f60\u81ea\u5df1\u7684",
    "homepage": "https://lemomo-ai.github.io/lemo-opuscar/",
-   "stars": 29553,
-   "forks": 3923,
+   "stars": 29742,
+   "forks": 3944,
    "contributors": 10,
-   "releaseDownloads": 9311,
+   "releaseDownloads": 9467,
    "license": "NOASSERTION",
    "created": "2026-09-26",
    "pushed": "2026-11-26",
@@ -4671,10 +4713,10 @@
    "url": "https://github.com/windmill-labs/windmill",
    "description": "Code-first platform for workflows, apps and AI agents, on the fastest self-hostable orchestrator (benchmarked against Airflow, Prefect and Temporal). Business teams build with AI, engineers control what ships. Open-source alternative to Lovable, Retool and n8n.",
    "homepage": "https://windmill.dev",
-   "stars": 19098,
+   "stars": 19105,
    "forks": 1197,
    "contributors": 30,
-   "releaseDownloads": 305,
+   "releaseDownloads": 344,
    "license": "NOASSERTION",
    "created": "2022-05-05",
    "pushed": "2026-12-14",
@@ -4710,10 +4752,10 @@
    "url": "https://github.com/kingcharleslzy-ai/DSH-Spicy",
    "description": "\u5b8c\u7f8e\u9002\u914d Purge \u7684 NSFW content creation \u63d2\u4ef6\u3002\u5728 DeepSeek Harness \u4e2d\u7528\u81ea\u6258\u7ba1\u6a21\u578b\u521b\u4f5c\u6210\u4eba\u5411\u56fe\u50cf\u3001\u6709\u58f0\u89c6\u9891\u4e0e\u591a\u955c\u5934\u77ed\u7247\uff0c\u652f\u6301\u53c2\u8003\u56fe\u7f16\u8f91\u3001LoRA \u98ce\u683c\u63a7\u5236\u548c Agent \u5206\u955c\u526a\u8f91\u3002",
    "homepage": "https://kingcharleslzy-ai.github.io/DSH-Spicy/",
-   "stars": 1013,
-   "forks": 169,
+   "stars": 1036,
+   "forks": 173,
    "contributors": 1,
-   "releaseDownloads": 169781,
+   "releaseDownloads": 175350,
    "license": "Apache-2.0",
    "created": "2026-10-16",
    "pushed": "2026-11-13",
@@ -4749,16 +4791,16 @@
    "flags": [
     "non-english"
    ],
-   "score": 1.72
+   "score": 1.74
   },
   {
    "repo": "hejingzhouai/geminidock",
    "url": "https://github.com/hejingzhouai/geminidock",
    "description": "GeminiDock\uff1a\u628a macOS \u672c\u673a Gemini.app\uff08\u4efb\u52a1\u6a21\u5f0f\uff09\u53d8\u6210\u7eaf\u540e\u53f0\u3001\u96f6\u5f39\u7a97\u7684 CLI \u4e0e MCP \u5b50\u4ee3\u7406\uff0c\u4f9b Antigravity / Codex / Claude Code / Cursor \u76f4\u63a5\u8c03\u7528 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI",
    "homepage": null,
-   "stars": 732,
-   "forks": 95,
-   "contributors": 2,
+   "stars": 772,
+   "forks": 101,
+   "contributors": 5,
    "releaseDownloads": 0,
    "license": "MIT",
    "created": "2026-12-12",
@@ -4786,17 +4828,17 @@
    "flags": [
     "non-english"
    ],
-   "score": 1.67
+   "score": 1.71
   },
   {
    "repo": "observer0703/-kurisu-enig-pcb",
    "url": "https://github.com/observer0703/-kurisu-enig-pcb",
    "description": null,
    "homepage": null,
-   "stars": 166,
+   "stars": 167,
    "forks": 10,
    "contributors": 1,
-   "releaseDownloads": 9652,
+   "releaseDownloads": 9676,
    "license": null,
    "created": "2026-09-16",
    "pushed": "2026-09-16",
@@ -4819,10 +4861,10 @@
    "url": "https://github.com/Dgkncn/antigravity-breakarmor",
    "description": "Google Antigravity (AGY) v4.5 \u4e00\u952e\u6ee1\u8840\u76f4\u901a\u90e8\u7f72\u5957\u4ef6\uff08\u7cbe\u7b80\u9632\u622a\u65ad\u89c4\u7ea6 / \u4e09\u9636\u6bb5\u5de9\u56fa Hook / \u81ea\u52a8\u66f4\u65b0\u51bb\u7ed3 / \u5f02\u6b65\u5b9e\u65f6\u5065\u5eb7\u60ac\u6d6e\u7a97 / \u4e00\u952e\u65e0\u635f\u56de\u6eda\uff09 | nnnnbbbplus\u539f\u521b",
    "homepage": null,
-   "stars": 433,
-   "forks": 141,
+   "stars": 484,
+   "forks": 167,
    "contributors": 1,
-   "releaseDownloads": 455,
+   "releaseDownloads": 548,
    "license": null,
    "created": "2026-12-12",
    "pushed": "2026-12-12",
@@ -4838,20 +4880,20 @@
     "license:None",
     "non-english"
    ],
-   "score": 0.78
+   "score": 0.87
   },
   {
    "repo": "KKKKhazix/AIHOT",
    "url": "https://github.com/KKKKhazix/AIHOT",
    "description": "\u4e00\u4e2a\u81ea\u5df1\u627e\u70ed\u70b9\u3001\u81ea\u5df1\u5199\u65e5\u62a5\u7684\u7f51\u7ad9\u6846\u67b6\u3002\u628a\u4fe1\u6e90\u548c\u7cbe\u9009\u6807\u51c6\u6362\u6210\u4f60\u7684\uff0c\u5b83\u5c31\u662f\u4f60\u7684\u884c\u4e1a\u70ed\u70b9\u7ad9\u3002",
    "homepage": "https://aihot.news",
-   "stars": 12142,
-   "forks": 2785,
+   "stars": 12161,
+   "forks": 2786,
    "contributors": 30,
    "releaseDownloads": 0,
    "license": "MIT",
    "created": "2026-09-28",
-   "pushed": "2026-12-13",
+   "pushed": "2026-12-14",
    "topics": [
     "ai",
     "chinese",
@@ -4883,8 +4925,8 @@
    "url": "https://github.com/RitOnchain/awesome-claude-trading",
    "description": "Curated list of awesome Claude trading resources.",
    "homepage": "https://x.com/RitOnchain",
-   "stars": 4539,
-   "forks": 676,
+   "stars": 4583,
+   "forks": 679,
    "contributors": 2,
    "releaseDownloads": 0,
    "license": "NOASSERTION",
@@ -4911,8 +4953,8 @@
    "url": "https://github.com/KKKKhazix/agent-autoloop",
    "description": "\u8ba9\u4f60\u7684\u547d\u4ee4\u884c Agent \u5728\u540e\u53f0\u81ea\u5df1\u63a5\u6d3b\u3001\u81ea\u5df1\u8ddf\u8fdb\u5230\u5e95\uff1b\u5e73\u65f6\u4e0d\u70e6\u4f60\uff0c\u9047\u5230\u62ff\u4e0d\u51c6\u7684\u4e8b\u624d\u53d1\u5361\u7247\u627e\u4f60\u62cd\u677f\u3002",
    "homepage": "",
-   "stars": 7403,
-   "forks": 1349,
+   "stars": 7412,
+   "forks": 1353,
    "contributors": 30,
    "releaseDownloads": 0,
    "license": "MIT",
@@ -4948,7 +4990,7 @@
    "url": "https://github.com/datawhalechina/deepagents-in-action",
    "description": "\ud83d\udcda \u300aDeep Agents \u5b9e\u6218\u300b\u2014\u2014 LangChain \u5b98\u65b9\u5927\u4f7f\u51fa\u54c1\uff0c\u57fa\u4e8e LangChain / LangGraph \u751f\u6001\uff0c\u4ece\u96f6\u6784\u5efa\u751f\u4ea7\u7ea7 AI Agent \u7684\u5b8c\u6574\u6307\u5357",
    "homepage": "https://datawhalechina.github.io/deepagents-in-action/",
-   "stars": 3094,
+   "stars": 3095,
    "forks": 341,
    "contributors": 26,
    "releaseDownloads": 0,

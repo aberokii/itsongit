@@ -1,0 +1,29 @@
+{
+  "title": "Notesnook: free Evernote alternative",
+  "video": "FINAL.mp4",
+  "thumbnail": "FINAL_thumbnail.png",
+  "repo_url": "https://github.com/streetwriters/notesnook",
+  "keyword": "NOTES",
+  "caption": "Evernote charges $99/year to sync your notes. Notesnook does it for free \ud83d\udcdd\n\n\u2705 End-to-end encrypted, only you can read your notes\n\u2705 Tasks, tables, code and images in one clean editor\n\u2705 Unlimited notes synced across all your devices\n\u2705 Imports your notes from Evernote\n\n\ud83d\udcbb Mac \u00b7 Windows \u00b7 Linux \u00b7 iPhone \u00b7 Android\n\u2139\ufe0f The free plan has no time limit; paid plans (from $1.99/month) add more storage, bigger files and higher limits\n\nComment \"NOTES\" and I'll DM you the link \ud83d\udd17\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #notetaking #evernote #privacy #productivity #freeapps #techtips",
+  "dm_pitch": "Notesnook, the free open-source Evernote alternative \ud83d\udcdd",
+  "install": "brew install --cask notesnook",
+  "dm_on_any_comment": true,
+  "follow_gate": true,
+  "slot": 1,
+  "price_source": "https://evernote.com/compare-plans",
+  "experiment": {
+    "format": "classic",
+    "hook": "demo",
+    "topic": "subscription",
+    "window": "evening"
+  },
+  "idempotencyKey": "6032783b-e655-47a8-b55a-e831abc4dd5f",
+  "zernio": {
+    "postId": "6b20829d787fd7fc27c6e632",
+    "status": "scheduled",
+    "scheduledFor": "2026-12-15T18:43:00.000Z",
+    "url": null,
+    "automationId": "6b20829fe28fe83346461b15",
+    "slot": 1
+  }
+}
