@@ -1,0 +1,105 @@
+{
+  "repo": "OrcaSlicer/OrcaSlicer",
+  "name": "OrcaSlicer",
+  "title": "OrcaSlicer: free Simplify3D alternative",
+  "slot": 2,
+  "keyword": "PRINT",
+  "topic_arm": "hobby",
+  "format": "classic",
+  "paid": {
+    "name": "Simplify3D",
+    "price": "$129",
+    "per": "/year",
+    "anchor": "hundred",
+    "source": "https://www.simplify3d.com/buy-now/"
+  },
+  "icon": "https://www.orcaslicer.com/images/favicon/android-chrome-512x512.png",
+  "hook": "Simplify3D charges you a hundred and twenty nine dollars a year to slice your 3D prints. This app does it for free.",
+  "job": "Turns 3D models into prints",
+  "platforms": [
+    "Windows",
+    "Mac",
+    "Linux"
+  ],
+  "demo": {
+    "images": [
+      "https://www.orcaslicer.com/images/screenshots/prepare.png",
+      "https://www.orcaslicer.com/images/screenshots/preview.png"
+    ]
+  },
+  "features": [
+    {
+      "say": "Ready-made profiles for hundreds of printers.",
+      "images": [
+        "https://www.orcaslicer.com/images/screenshots/prepare.png"
+      ],
+      "chips": [
+        {
+          "label": "🖨 Hundreds of printers",
+          "anchor": "hundreds"
+        }
+      ]
+    },
+    {
+      "say": "Preview every move, with print time and filament use.",
+      "images": [
+        "https://www.orcaslicer.com/images/screenshots/preview.png"
+      ],
+      "chips": [
+        {
+          "label": "⏱ Print time",
+          "anchor": "time"
+        },
+        {
+          "label": "🧵 Filament use",
+          "anchor": "filament"
+        }
+      ]
+    },
+    {
+      "say": "Built-in calibration tools, and it sends jobs to Klipper or OctoPrint.",
+      "images": [
+        "https://www.orcaslicer.com/images/screenshots/multi-tool.png"
+      ],
+      "chips": [
+        {
+          "label": "🎯 Calibration",
+          "anchor": "calibration"
+        },
+        {
+          "label": "📡 Network printing",
+          "anchor": "sends"
+        }
+      ]
+    }
+  ],
+  "nolist": [
+    {
+      "say": "No subscription.",
+      "label": "Subscription"
+    },
+    {
+      "say": "No license key.",
+      "label": "License key"
+    },
+    {
+      "say": "No locked features.",
+      "label": "Locked features"
+    }
+  ],
+  "install": "brew install --cask orcaslicer",
+  "install_url": "https://www.orcaslicer.com/",
+  "caption": "Simplify3D charges $129/year to slice your 3D prints. OrcaSlicer does it for free 🖨️\n\n✅ Ready-made profiles for hundreds of printers (Bambu Lab, Prusa, Creality, Voron)\n✅ Preview every move with print time and filament use\n✅ Built-in calibration tools\n✅ Sends jobs to Klipper, PrusaLink and OctoPrint printers\n\n💻 Windows · Mac · Linux\nℹ️ It's a slicer, so you still need a 3D printer to print with it\n\nComment \"PRINT\" and I'll DM you the link 🔗\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #3dprinting #3dprinter #slicer #bambulab #maker #freeapps",
+  "dm_pitch": "OrcaSlicer, the free open-source Simplify3D alternative 🖨️",
+  "thumb": {
+    "big": "FREE",
+    "line1": "Simplify3D",
+    "line2": "alternative"
+  },
+  "hook_style": "demo",
+  "window": "night",
+  "publish": {
+    "date": "2026-12-16",
+    "time": "22:11"
+  }
+}

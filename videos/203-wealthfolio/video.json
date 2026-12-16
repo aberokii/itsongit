@@ -1,0 +1,117 @@
+{
+  "repo": "wealthfolio/wealthfolio",
+  "name": "Wealthfolio",
+  "title": "Wealthfolio: free Monarch Money alternative",
+  "slot": 0,
+  "keyword": "MONEY",
+  "topic_arm": "subscription",
+  "format": "classic",
+  "paid": {
+    "name": "Monarch Core",
+    "price": "$99.99",
+    "per": "/year",
+    "anchor": "ninety",
+    "source": "https://www.monarchmoney.com/pricing"
+  },
+  "icon": "https://raw.githubusercontent.com/wealthfolio/wealthfolio/main/apps/frontend/public/app-icon-512.png",
+  "hook": "Monarch charges you ninety nine dollars a year to track your money. This app does it for free.",
+  "job": "Tracks all your investments",
+  "platforms": [
+    "Mac",
+    "Windows",
+    "Linux",
+    "iPhone",
+    "Android"
+  ],
+  "demo": {
+    "images": [
+      "https://assets.wealthfolio.app/images/landing/hero/investment-tracking.png",
+      "https://assets.wealthfolio.app/images/landing/hero/net-worth.png"
+    ]
+  },
+  "features": [
+    {
+      "say": "See all your investments in one dashboard, with real returns.",
+      "images": [
+        "https://assets.wealthfolio.app/images/landing/hero/investment-tracking.png"
+      ],
+      "chips": [
+        {
+          "label": "📊 One dashboard",
+          "anchor": "dashboard"
+        },
+        {
+          "label": "📈 Real returns",
+          "anchor": "returns"
+        }
+      ]
+    },
+    {
+      "say": "Add your loans and your home, and it shows your total net worth.",
+      "images": [
+        "https://assets.wealthfolio.app/images/landing/hero/net-worth.png"
+      ],
+      "chips": [
+        {
+          "label": "🏠 Home + loans",
+          "anchor": "home"
+        },
+        {
+          "label": "💰 Net worth",
+          "anchor": "net"
+        }
+      ]
+    },
+    {
+      "say": "Plan your goals and retirement, and track your spending.",
+      "images": [
+        "https://assets.wealthfolio.app/images/landing/hero/planning.png",
+        "https://assets.wealthfolio.app/images/landing/hero/spending.png"
+      ],
+      "swap_anchor": "spending",
+      "chips": [
+        {
+          "label": "🎯 Goals",
+          "anchor": "goals"
+        },
+        {
+          "label": "🏖 Retirement",
+          "anchor": "retirement"
+        },
+        {
+          "label": "💳 Spending",
+          "anchor": "spending"
+        }
+      ]
+    }
+  ],
+  "nolist": [
+    {
+      "say": "No account needed.",
+      "label": "Account"
+    },
+    {
+      "say": "No cloud database.",
+      "label": "Cloud database"
+    },
+    {
+      "say": "No tracking.",
+      "label": "Tracking"
+    }
+  ],
+  "install": "brew install --cask wealthfolio",
+  "install_url": "https://wealthfolio.app/",
+  "caption": "Monarch charges $99.99/year to track all your money. Wealthfolio does it for free 💰\n\n✅ Every investment account in one dashboard, with real returns\n✅ Net worth with your loans, home and other assets\n✅ Goals, retirement planning and spending tracking\n✅ Your data stays on your device, no account needed\n\n💻 Mac · Windows · Linux · iPhone · Android\nℹ️ The app is free forever; automatic brokerage syncing is an optional paid service (Wealthfolio Connect), and manual entry or CSV import costs nothing\n\nComment \"MONEY\" and I'll DM you the link 🔗\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #personalfinance #investing #networth #moneytips #freeapps #techtips",
+  "dm_pitch": "Wealthfolio, the free open-source Monarch Money alternative 💰",
+  "thumb": {
+    "big": "FREE",
+    "line1": "Monarch",
+    "line2": "alternative"
+  },
+  "hook_style": "price",
+  "window": "midday",
+  "publish": {
+    "date": "2026-12-16",
+    "time": "11:20"
+  }
+}

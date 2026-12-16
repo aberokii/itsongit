@@ -1,0 +1,225 @@
+{
+ "repo": "veracrypt/VeraCrypt",
+ "name": "VeraCrypt",
+ "title": "VeraCrypt: free BitLocker alternative",
+ "slot": 1,
+ "keyword": "LOCK",
+ "paid": {
+  "name": "Windows 11 Pro",
+  "price": "$99.99",
+  "per": " upgrade",
+  "anchor": "ninety",
+  "source": "https://www.bestbuy.com/site/microsoft-windows-11-pro-upgrade-from-windows-11-home-english-digital-english/6496033.p"
+ },
+ "icon": "assets/icon.png",
+ "job": "Locks drives with a password",
+ "platforms": [
+  "Windows",
+  "Mac",
+  "Linux"
+ ],
+ "install": "Download from GitHub Releases",
+ "install_url": "https://veracrypt.io",
+ "caption": "Windows 11 Home has no BitLocker, and the Pro upgrade costs $99.99. VeraCrypt password-locks your drives for free 🔒\n\n✅ Lock a USB stick or external drive with one password\n✅ Make an encrypted container that opens like a normal drive\n✅ Encrypt your whole Windows drive, password before boot\n✅ Hidden volume: a second secret vault behind a different password\n\n💻 Windows · Mac · Linux\nℹ️ On Mac it needs the free macFUSE or FUSE-T add-on, and there's no password recovery, so don't forget yours.\n\nComment \"LOCK\" and I'll DM you the link 🔗\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #privacy #encryption #windows11 #pctips #freeapps #techtips",
+ "dm_pitch": "VeraCrypt, the free open-source BitLocker alternative 🔒",
+ "thumb": {
+  "big": "FREE",
+  "line1": "BitLocker",
+  "line2": "alternative"
+ },
+ "topic_arm": "utility",
+ "format": "story",
+ "demo": {
+  "images": [
+   "assets/password.png",
+   "assets/format.png"
+  ]
+ },
+ "_research": {
+  "facts": [
+   {
+    "fact": "On-the-fly encryption: files are encrypted right before saving and decrypted right after loading, no user intervention; the entire file system is encrypted (file names, folder names, contents, free space, metadata).",
+    "source": "docs Introduction (veracrypt.jp/en/Introduction.html, doc/html/en/Introduction.html in repo)"
+   },
+   {
+    "fact": "A volume can live in a file (container), a partition or a whole drive; a mounted volume shows up as a virtual disk and you copy files in by drag and drop.",
+    "source": "docs Beginner's Tutorial; Introduction"
+   },
+   {
+    "fact": "Volume Creation Wizard offers three options: encrypted file container ('recommended for inexperienced users'), encrypt a non-system partition/drive (e.g. a flash drive), encrypt the system partition or entire system drive.",
+    "source": "Wizard screenshot (Beginner's Tutorial_Image_002.jpg)"
+   },
+   {
+    "fact": "System encryption: encrypts the partition/drive Windows boots from; everyone must enter the password before Windows starts (pre-boot authentication). Can encrypt an existing system in place while you keep using the PC.",
+    "source": "docs System Encryption"
+   },
+   {
+    "fact": "Hidden volume: a second volume inside the free space of the first, so you can hand over the outer password under pressure; the hidden volume cannot be proven to exist. Which volume opens depends on the password you type.",
+    "source": "docs Hidden Volume, Plausible Deniability"
+   },
+   {
+    "fact": "Tutorial: pick a size, choose a password (20+ characters recommended), move the mouse randomly until the randomness bar is green, click Format, then Mount with the password; it appears as a drive letter.",
+    "source": "docs Beginner's Tutorial steps 9-20"
+   },
+   {
+    "fact": "Platforms: Windows 11 and Windows 10 1809+ (x64 and ARM64), macOS 12+, Linux (x86, x64, ARM64), FreeBSD, OpenBSD, Raspberry Pi OS.",
+    "source": "docs Supported Operating Systems"
+   },
+   {
+    "fact": "No backdoor: if you forget the password there is no way to recover the files; the developers say they cannot.",
+    "source": "docs FAQ 'I forgot my password'"
+   },
+   {
+    "fact": "Based on TrueCrypt 7.1a with security enhancements; can mount and convert TrueCrypt volumes.",
+    "source": "repo README.md; docs FAQ"
+   },
+   {
+    "fact": "Latest release VeraCrypt 1.26.31 (2026-11-02). Release assets include Windows Setup/Portable .exe and MSI (x64, arm64), macOS .dmg (macFUSE build) and FUSE-T .dmg, Linux deb/rpm/AppImage.",
+    "source": "gh api releases/latest"
+   },
+   {
+    "fact": "Install: winget id IDRIX.VeraCrypt (manifest 1.26.31 exists in microsoft/winget-pkgs); brew cask 'veracrypt' 1.26.31 exists and depends_on cask macfuse. A separate cask 'veracrypt-fuse-t' exists; downloads page recommends the FUSE-T build for Apple silicon.",
+    "source": "gh api winget-pkgs; formulae.brew.sh/api/cask/veracrypt.json; veracrypt.jp/en/Downloads.html"
+   },
+   {
+    "fact": "Microsoft's Windows 11 Home vs Pro comparison table lists 'BitLocker Drive Encryption' with a check mark in the Pro column only (Home column empty).",
+    "source": "https://www.microsoft.com/en-us/windows/compare-windows-11-home-vs-pro-versions"
+   },
+   {
+    "fact": "'Unlike BitLocker Drive Encryption, which is available on Windows Pro, Enterprise, or Education editions, Device Encryption is available on a wider range of devices, including those running Windows Home.' Device Encryption turns on automatically only with a Microsoft account and supported hardware.",
+    "source": "https://support.microsoft.com/en-us/windows/device-encryption-in-windows-cf7e2b6f-3e70-4882-9532-18633605b7df"
+   },
+   {
+    "fact": "BitLocker To Go = BitLocker on removable drives: encrypts USB flash drives, SD cards, external hard drives, unlocked with a password.",
+    "source": "learn.microsoft.com BitLocker overview (windows/security/operating-system-security/data-protection/bitlocker)"
+   },
+   {
+    "fact": "Home to Pro upgrade goes through Settings > System > Activation > Open Store (signed in with a Microsoft account). A full Windows 11 Pro license on microsoft.com is $199.99 (download).",
+    "source": "support.microsoft.com upgrade-windows-home-to-windows-pro article; microsoft.com/en-us/d/windows-11-pro-upgrade/dg7gmgf0d8h4 (buy box shows $199.99)"
+   }
+  ],
+  "screenshots": [
+   {
+    "url": "assets/password.png",
+    "desc": "Volume Password step of the wizard: Password and Confirm filled with dots, Next highlighted (official docs, Beginner's Tutorial_Image_010)"
+   },
+   {
+    "url": "assets/format.png",
+    "desc": "Volume Format step: random pool, 'move your mouse' note, green Randomness bar, Format button (Image_011)"
+   },
+   {
+    "url": "assets/mounted.png",
+    "desc": "Main window with C:\\Data\\MyVolume.hc mounted as drive M:, 249 MiB, AES, Normal (Image_020)"
+   },
+   {
+    "url": "assets/wizard.png",
+    "desc": "Volume Creation Wizard start: file container / non-system partition or drive / system drive, padlock artwork (Image_002)"
+   }
+  ],
+  "stars": 12353,
+  "contributors": "129 (idrassi 2,622 commits, next 42, 41, 39, 35)",
+  "downloads": "about 2.7 million across GitHub release assets (1.26.31 alone: ~885k in 2 weeks; 1.26.29: ~1.28M). Many users also download from veracrypt.fr/.io, so real number is higher.",
+  "created": "2014-11-08 repo created (TrueCrypt fork); latest release 1.26.31 on 2026-11-02, pushed 2026-12-14",
+  "doubts": [
+   "PRICE NOT ON AN OFFICIAL PRICE PAGE: the $99 Home-to-Pro upgrade price comes from a Microsoft Q&A answer by a volunteer 'Independent Advisor' (learn.microsoft.com/en-us/answers/questions/3991686) and many third-party sites; the upgrade offer is only shown inside the Microsoft Store app. paid.source is Microsoft's official support page that describes the Store upgrade route, but that page itself does NOT state $99. The only price I fetched from microsoft.com is $199.99 for a full Windows 11 Pro license (windows-11-pro-upgrade product page). Check the Store app price (could be $99.99 or tax added) before posting; consider saying 'about $99' or using $199.99 full license.",
+   "Home is not totally without encryption: it has 'Device encryption' on supported hardware (needs a Microsoft account sign-in/TPM). Don't say Home has 'no encryption at all'; say Home lacks BitLocker. Windows Home can also not create BitLocker To Go drives; I did not find an official sentence saying Home can open them, so avoid claiming it.",
+   "BitLocker To Go Pro-only is inferred from the compare table plus the Device Encryption page ('BitLocker is available on Pro, Enterprise, Education'); Microsoft has no single sentence saying 'To Go needs Pro'.",
+   "VeraCrypt GitHub README.md is only a developer/build document (source archive readme), not a feature pitch. Feature claims come from the official docs shipped in the repo (doc/html/en), same as veracrypt.jp/.fr.",
+   "System encryption is Windows (and per docs on some other OSes with limits); on Mac/Linux you cannot encrypt the boot drive with VeraCrypt. Don't say 'whole system drive' for Mac/Linux.",
+   "Mac needs macFUSE (brew cask depends on it) or the FUSE-T build; the macFUSE install needs approving a system extension. Keep this as the single catch or choose the forget-password catch (caption mentions both in one line).",
+   "Hidden volumes / plausible deniability are real but advanced; docs say it only works if you follow the security precautions. Keep wording to 'a hidden volume inside a volume', not 'unbreakable'.",
+   "Docs screenshots are from Windows 7/10-era UI (C:\\Data, drive M:), still the current look of the Windows app; not a new design.",
+   "License is custom (Apache 2.0 plus TrueCrypt License 3.0); GitHub says NOASSERTION. Source is public, free to use; no license talk in the caption.",
+   "Icon is the official 512px logo (RGBA, white background around the VC mark)."
+  ]
+ },
+ "beats": [
+  {
+   "say": "Windows charges you ninety nine bucks just to password-lock a USB stick.",
+   "scene": "slam",
+   "text": "$99 to lock a USB?",
+   "accent": "lock",
+   "sub": "Windows Home → Pro upgrade",
+   "mood": "shock"
+  },
+  {
+   "say": "Wait, Windows Home can't even do that?",
+   "scene": "character",
+   "text": "Wait, that's paywalled?! 😾",
+   "mood": "worried",
+   "select": "Home"
+  },
+  {
+   "say": "Windows Pro costs ninety nine dollars. VeraCrypt costs zero.",
+   "scene": "versus",
+   "mood": "point",
+   "accent": "zero",
+   "select": "VeraCrypt"
+  },
+  {
+   "say": "Pick a drive, pick a password, and it's locked.",
+   "scene": "app",
+   "image": "assets/wizard_crop.png",
+   "text": "Pick a drive",
+   "mood": "excited",
+   "accent": "locked",
+   "select": "password"
+  },
+  {
+   "say": "Type it in, and your files open like a normal drive.",
+   "scene": "app",
+   "image": "assets/mounted_crop.png",
+   "text": "Opens like a drive",
+   "mood": "smug",
+   "select": "normal"
+  },
+  {
+   "say": "It locks USB sticks, external drives, even your whole Windows drive.",
+   "scene": "list",
+   "text": "It locks",
+   "items": [
+    {
+     "label": "🔑 USB sticks",
+     "anchor": "usb"
+    },
+    {
+     "label": "💽 External drives",
+     "anchor": "external"
+    },
+    {
+     "label": "🪟 Your Windows drive",
+     "anchor": "whole"
+    }
+   ],
+   "mood": "excited",
+   "accent": "whole"
+  },
+  {
+   "say": "And it gets better: a hidden vault behind a second password.",
+   "scene": "slam",
+   "text": "A hidden vault",
+   "accent": "hidden",
+   "sub": "behind a second password",
+   "mood": "shock",
+   "select": "second"
+  },
+  {
+   "say": "It's BitLocker, minus the ninety nine bucks.",
+   "scene": "slam",
+   "text": "BitLocker, $0",
+   "accent": "BitLocker",
+   "mood": "smug"
+  },
+  {
+   "say": "Comment Lock, and I'll send you the link.",
+   "scene": "cta",
+   "mood": "point"
+  }
+ ],
+ "hook_style": "story",
+ "window": "evening",
+ "publish": {
+  "date": "2026-12-16",
+  "time": "19:04"
+ }
+}

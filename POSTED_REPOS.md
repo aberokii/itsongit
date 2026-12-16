@@ -201,6 +201,9 @@ The scout (`pipeline/scout.py`) skips these automatically via `data/posted.json`
 | 194 | [westpoint-io/mimik](https://github.com/westpoint-io/mimik) | 197-mimik | GUIDE | published | 2026-12-14T11:24 | https://www.instagram.com/reel/Dg7VqEWBnw9/ |
 | 195 | [ACE-Music/ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash) | 198-acemusic | MUSIC | published | 2026-12-14T18:42 | https://www.instagram.com/reel/Dg8HySQtuXX/ |
 | 196 | [genspark-ai/genoffice](https://github.com/genspark-ai/genoffice) | 199-genoffice | OFFICE | published | 2026-12-14T20:39 | https://www.instagram.com/reel/Dg8VLICTTU-/ |
-| 197 | [RawTherapee/RawTherapee](https://github.com/RawTherapee/RawTherapee) | 200-rawtherapee | RAW | scheduled | 2026-12-15T10:26 |  |
-| 198 | [streetwriters/notesnook](https://github.com/streetwriters/notesnook) | 201-notesnook | NOTES | scheduled | 2026-12-15T18:43 |  |
-| 199 | [krezio/roomy](https://github.com/krezio/roomy) | 202-roomy | SPACE | scheduled | 2026-12-15T20:56 |  |
+| 197 | [RawTherapee/RawTherapee](https://github.com/RawTherapee/RawTherapee) | 200-rawtherapee | RAW | published | 2026-12-15T10:27 | https://www.instagram.com/reel/Dg9z8h2hoQt/ |
+| 198 | [streetwriters/notesnook](https://github.com/streetwriters/notesnook) | 201-notesnook | NOTES | published | 2026-12-15T18:44 | https://www.instagram.com/reel/Dg-szamPMF1/ |
+| 199 | [krezio/roomy](https://github.com/krezio/roomy) | 202-roomy | SPACE | published | 2026-12-15T20:57 | https://www.instagram.com/reel/Dg-8ByuNRU1/ |
+| 200 | [wealthfolio/wealthfolio](https://github.com/wealthfolio/wealthfolio) | 203-wealthfolio | MONEY | scheduled | 2026-12-16T10:20 |  |
+| 201 | [veracrypt/VeraCrypt](https://github.com/veracrypt/VeraCrypt) | 204-veracrypt | LOCK | scheduled | 2026-12-16T18:04 |  |
+| 202 | [OrcaSlicer/OrcaSlicer](https://github.com/OrcaSlicer/OrcaSlicer) | 205-orcaslicer | PRINT | scheduled | 2026-12-16T21:11 |  |

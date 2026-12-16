@@ -1,0 +1,29 @@
+{
+  "title": "Wealthfolio: free Monarch Money alternative",
+  "video": "FINAL.mp4",
+  "thumbnail": "FINAL_thumbnail.png",
+  "repo_url": "https://github.com/wealthfolio/wealthfolio",
+  "keyword": "MONEY",
+  "caption": "Monarch charges $99.99/year to track all your money. Wealthfolio does it for free \ud83d\udcb0\n\n\u2705 Every investment account in one dashboard, with real returns\n\u2705 Net worth with your loans, home and other assets\n\u2705 Goals, retirement planning and spending tracking\n\u2705 Your data stays on your device, no account needed\n\n\ud83d\udcbb Mac \u00b7 Windows \u00b7 Linux \u00b7 iPhone \u00b7 Android\n\u2139\ufe0f The app is free forever; automatic brokerage syncing is an optional paid service (Wealthfolio Connect), and manual entry or CSV import costs nothing\n\nComment \"MONEY\" and I'll DM you the link \ud83d\udd17\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #personalfinance #investing #networth #moneytips #freeapps #techtips",
+  "dm_pitch": "Wealthfolio, the free open-source Monarch Money alternative \ud83d\udcb0",
+  "install": "brew install --cask wealthfolio",
+  "dm_on_any_comment": true,
+  "follow_gate": true,
+  "slot": 0,
+  "price_source": "https://www.monarchmoney.com/pricing",
+  "experiment": {
+    "format": "classic",
+    "hook": "price",
+    "topic": "subscription",
+    "window": "midday"
+  },
+  "idempotencyKey": "5c1eda92-9ec0-4df3-bb5c-65243aa7c579",
+  "zernio": {
+    "postId": "6b21f272c6d8987e760e7cef",
+    "status": "scheduled",
+    "scheduledFor": "2026-12-16T10:20:00.000Z",
+    "url": null,
+    "automationId": "6b21f273129c9e57ae762808",
+    "slot": 0
+  }
+}

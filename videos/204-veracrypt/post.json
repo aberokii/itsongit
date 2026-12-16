@@ -1,0 +1,29 @@
+{
+  "title": "VeraCrypt: free BitLocker alternative",
+  "video": "FINAL.mp4",
+  "thumbnail": "FINAL_thumbnail.png",
+  "repo_url": "https://github.com/veracrypt/VeraCrypt",
+  "keyword": "LOCK",
+  "caption": "Windows 11 Home has no BitLocker, and the Pro upgrade costs $99.99. VeraCrypt password-locks your drives for free \ud83d\udd12\n\n\u2705 Lock a USB stick or external drive with one password\n\u2705 Make an encrypted container that opens like a normal drive\n\u2705 Encrypt your whole Windows drive, password before boot\n\u2705 Hidden volume: a second secret vault behind a different password\n\n\ud83d\udcbb Windows \u00b7 Mac \u00b7 Linux\n\u2139\ufe0f On Mac it needs the free macFUSE or FUSE-T add-on, and there's no password recovery, so don't forget yours.\n\nComment \"LOCK\" and I'll DM you the link \ud83d\udd17\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #privacy #encryption #windows11 #pctips #freeapps #techtips",
+  "dm_pitch": "VeraCrypt, the free open-source BitLocker alternative \ud83d\udd12",
+  "install": "Download from GitHub Releases",
+  "dm_on_any_comment": true,
+  "follow_gate": true,
+  "slot": 1,
+  "price_source": "https://www.bestbuy.com/site/microsoft-windows-11-pro-upgrade-from-windows-11-home-english-digital-english/6496033.p",
+  "experiment": {
+    "format": "story",
+    "hook": "story",
+    "topic": "utility",
+    "window": "evening"
+  },
+  "idempotencyKey": "08296bf6-5849-4ced-871f-fd5b0407463f",
+  "zernio": {
+    "postId": "6b21f278528344176aa5e12c",
+    "status": "scheduled",
+    "scheduledFor": "2026-12-16T18:04:00.000Z",
+    "url": null,
+    "automationId": "6b21f2798b1afc9446364475",
+    "slot": 1
+  }
+}

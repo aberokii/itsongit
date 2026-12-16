@@ -1,0 +1,29 @@
+{
+  "title": "OrcaSlicer: free Simplify3D alternative",
+  "video": "FINAL.mp4",
+  "thumbnail": "FINAL_thumbnail.png",
+  "repo_url": "https://github.com/OrcaSlicer/OrcaSlicer",
+  "keyword": "PRINT",
+  "caption": "Simplify3D charges $129/year to slice your 3D prints. OrcaSlicer does it for free \ud83d\udda8\ufe0f\n\n\u2705 Ready-made profiles for hundreds of printers (Bambu Lab, Prusa, Creality, Voron)\n\u2705 Preview every move with print time and filament use\n\u2705 Built-in calibration tools\n\u2705 Sends jobs to Klipper, PrusaLink and OctoPrint printers\n\n\ud83d\udcbb Windows \u00b7 Mac \u00b7 Linux\n\u2139\ufe0f It's a slicer, so you still need a 3D printer to print with it\n\nComment \"PRINT\" and I'll DM you the link \ud83d\udd17\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #3dprinting #3dprinter #slicer #bambulab #maker #freeapps",
+  "dm_pitch": "OrcaSlicer, the free open-source Simplify3D alternative \ud83d\udda8\ufe0f",
+  "install": "brew install --cask orcaslicer",
+  "dm_on_any_comment": true,
+  "follow_gate": true,
+  "slot": 2,
+  "price_source": "https://www.simplify3d.com/buy-now/",
+  "experiment": {
+    "format": "classic",
+    "hook": "demo",
+    "topic": "hobby",
+    "window": "night"
+  },
+  "idempotencyKey": "8974bd73-6286-4e61-bdc5-f9dc4e2f5a39",
+  "zernio": {
+    "postId": "6b21f27d10d525303972f94a",
+    "status": "scheduled",
+    "scheduledFor": "2026-12-16T21:11:00.000Z",
+    "url": null,
+    "automationId": "6b21f27fee1b68e7b32fa890",
+    "slot": 2
+  }
+}
