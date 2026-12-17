@@ -1,0 +1,29 @@
+{
+  "title": "GB Studio: free RPG Maker alternative",
+  "video": "FINAL.mp4",
+  "thumbnail": "FINAL_thumbnail.png",
+  "repo_url": "https://github.com/chrismaltby/gb-studio",
+  "keyword": "RETRO",
+  "caption": "RPG Maker MZ charges $79.99 to make your own retro game. GB Studio does it for free \ud83c\udfae\n\n\u2705 Drag and drop scenes, characters and events, no programming knowledge needed\n\u2705 Hit play to test your game right in the app\n\u2705 Export a ROM, a web version or an Analogue Pocket file\n\u2705 Built-in music editor\n\n\ud83d\udcbb Mac \u00b7 Windows \u00b7 Linux\n\u2139\ufe0f Games are made for the Game Boy, so they have its 160\u00d7144 screen and its limits\n\nComment \"RETRO\" and I'll DM you the link \ud83d\udd17\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #gamedev #retrogaming #gameboy #indiedev #nocode #freeapps",
+  "dm_pitch": "GB Studio, the free open-source retro game maker \ud83c\udfae",
+  "install": "brew install --cask gb-studio",
+  "dm_on_any_comment": true,
+  "follow_gate": true,
+  "slot": 1,
+  "price_source": "https://store.steampowered.com/app/1096900/RPG_Maker_MZ/",
+  "experiment": {
+    "format": "classic",
+    "hook": "price",
+    "topic": "hobby",
+    "window": "evening"
+  },
+  "idempotencyKey": "d7336fbc-31bb-4037-936a-ac15d1905255",
+  "zernio": {
+    "postId": "6b23a29a0c6ae2170ecef377",
+    "status": "scheduled",
+    "scheduledFor": "2026-12-17T17:29:00.000Z",
+    "url": null,
+    "automationId": "6b23a29cdfc1ae1214b725f5",
+    "slot": 1
+  }
+}

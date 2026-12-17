@@ -1,0 +1,237 @@
+{
+  "repo": "FreeTubeApp/FreeTube",
+  "name": "FreeTube",
+  "title": "FreeTube: free YouTube Premium alternative",
+  "slot": 2,
+  "keyword": "TUBE",
+  "paid": {
+    "name": "YouTube Premium Lite",
+    "price": "$8.99",
+    "per": "/month",
+    "anchor": "nine",
+    "source": "https://www.youtube.com/premium"
+  },
+  "icon": "assets/icon.png",
+  "job": "Watch YouTube with zero ads",
+  "platforms": [
+    "Windows",
+    "Mac",
+    "Linux"
+  ],
+  "install": "Download from GitHub Releases",
+  "install_url": "https://freetubeapp.io",
+  "caption": "YouTube Premium Lite costs $8.99 a month just to remove most ads. FreeTube plays YouTube with zero ads, for free 📺\n\n✅ Watch videos with no ads, no account needed\n✅ Subscribe to channels and get a feed, saved on your own computer\n✅ Import your YouTube subscriptions in a few clicks\n✅ Built-in SponsorBlock skips sponsor segments\n\n💻 Windows · Mac · Linux\nℹ️ It's desktop-only and still in beta, so expect the odd bug.\n\nComment \"TUBE\" and I'll DM you the link 🔗\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #youtube #adblock #privacy #freeapps #pctips #techtips",
+  "dm_pitch": "FreeTube, the free open-source way to watch YouTube without ads 📺",
+  "thumb": {
+    "big": "FREE",
+    "line1": "YouTube Premium",
+    "line2": "alternative"
+  },
+  "topic_arm": "subscription",
+  "format": "story",
+  "demo": {
+    "images": [
+      "assets/video.png",
+      "assets/history.png"
+    ]
+  },
+  "_research": {
+    "facts": [
+      {
+        "fact": "FreeTube is an open source desktop YouTube player built with privacy in mind: use YouTube without advertisements and prevent Google from tracking you with their cookies and JavaScript.",
+        "source": "repo README.md"
+      },
+      {
+        "fact": "Available for Windows (10 and later), Mac (macOS 13 and later) and Linux (Electron). Desktop only: the FAQ says there are zero plans to port to Android/iOS (an unofficial Android fork, FreeTubeAndroid, exists).",
+        "source": "README.md; https://docs.freetubeapp.io/faq/"
+      },
+      {
+        "fact": "Subscribe to channels without an account; subscriptions, playlists and history are stored locally on your computer and never sent out.",
+        "source": "README Features + How does it work?"
+      },
+      {
+        "fact": "Import subscriptions from YouTube (Google Takeout subscriptions.csv, then Settings > Data Settings > Import Subscriptions), from Invidious (OPML), NewPipe, or another FreeTube. Export too. Needs the exported file, not a login.",
+        "source": "https://docs.freetubeapp.io/usage/importing-subscriptions/"
+      },
+      {
+        "fact": "Gets data with a built-in extractor (Local API, default) or optionally an Invidious instance; it does not use any official YouTube APIs. YouTube can still see your video requests (your IP), but not track you with cookies/JavaScript. README recommends a VPN or Tor.",
+        "source": "README How does it work?; https://docs.freetubeapp.io/usage/privacy/ and /usage/local-api/"
+      },
+      {
+        "fact": "YouTube does not count views made through FreeTube and can't see watching habits, because tracking is done through YouTube's own player and FreeTube uses its own player.",
+        "source": "https://docs.freetubeapp.io/usage/privacy/ (Tracking)"
+      },
+      {
+        "fact": "Subscription feed: shows latest videos from every channel you follow (Videos, Shorts, Live, Posts tabs) but must be refreshed manually and can be slow with many subscriptions; profiles let you split subscriptions into focused feeds.",
+        "source": "https://docs.freetubeapp.io/usage/subscriptions/; README"
+      },
+      {
+        "fact": "SponsorBlock is built in (off by default, enable in Settings); it sends a hash of the video ID to the SponsorBlock server. DeArrow (better titles/thumbnails) is also built in, optional.",
+        "source": "https://docs.freetubeapp.io/usage/sponsorblock/; docs privacy page; README Features"
+      },
+      {
+        "fact": "Feature list: playlists, history, profiles, trending, chapters, full theme support, mini player (Picture-in-Picture), screenshot of a video, multiple windows, keyboard shortcuts, external player support, distraction-free settings, family-friendly filter, browser-extension link redirect (LibRedirect/RedirectTube).",
+        "source": "README Features"
+      },
+      {
+        "fact": "README does NOT list downloading videos for offline, nor background play (mobile concept); do not claim them.",
+        "source": "README Features (absence)"
+      },
+      {
+        "fact": "README note: FreeTube is currently in Beta, bugs and missing features remain. All releases are tagged -beta (latest v0.26.1-beta, 2026-12-11), so GitHub's 'latest release' endpoint 404s.",
+        "source": "README; gh api releases"
+      },
+      {
+        "fact": "Release assets: Windows setup/portable (x64, arm64), macOS dmg (arm64, x64), Linux AppImage/deb/rpm/pacman/portable. Also Flatpak on Flathub.",
+        "source": "gh api releases; README Download Links"
+      },
+      {
+        "fact": "Install: winget id FreeTube.FreeTube exists (manifest 0.26.0). Homebrew cask 'freetube' exists but is flagged disable! 2026-09-01 (fails Gatekeeper check), so brew install will not work. FAQ: Windows/Mac may warn because the app is unsigned/not from a verified publisher.",
+        "source": "gh api microsoft/winget-pkgs; Homebrew/homebrew-cask Casks/f/freetube.rb; FAQ"
+      },
+      {
+        "fact": "YouTube Premium Individual: $15.99/month, 1-month trial, shown on the official page for US (hl=en, gl=US). Premium Lite: $8.99/month. Student $8.99/month.",
+        "source": "https://www.youtube.com/premium (page data fetched 2026-12-17, en-US)"
+      },
+      {
+        "fact": "Premium Lite: watch most YouTube and YouTube Kids videos ad-free, with downloads and background play. Ads may still appear on music content, Shorts, and when you search or browse. Does not include YouTube Music Premium, continue watching, jump ahead, queuing, high quality audio/video. Available in select locations.",
+        "source": "https://support.google.com/youtube/answer/15968883"
+      },
+      {
+        "fact": "Premium (Individual) benefits: ad-free, background play, downloads for offline, plus YouTube Music Premium.",
+        "source": "https://support.google.com/youtube/answer/6308116; youtube.com/premium"
+      }
+    ],
+    "screenshots": [
+      {
+        "url": "assets/video.png",
+        "desc": "FreeTube window (Linux/GNOME title bar) playing 'Japan in 8K ULTRA HD' (a travel nature video, a big torii gate at sunset) with sidebar (Subscriptions, Channels, Trending, Playlists, History) and a 'japan in 8k' search; no ads visible. 997x697, from the official site's Flathub screenshots (FreeTubeApp.io repo)."
+      },
+      {
+        "url": "assets/subs.png",
+        "desc": "Subscriptions feed with tabs Videos/Shorts/Live/Posts, 'Videos feed last updated: 4 minutes ago', cards from Nano and fern. Contains a political thumbnail (Macron/Putin) in the top right; use subs_crop.png or accept it. 997x697."
+      },
+      {
+        "url": "assets/subs_crop.png",
+        "desc": "Left 520px crop of the subscriptions feed: sidebar, Subscriptions heading, first card 'We Never Stood a Chance' (Nano), second card partly visible. Window edge is cut on the right, so only usable with a card crop. 520x697."
+      },
+      {
+        "url": "assets/playlists.png",
+        "desc": "'Your Playlists' page: Favorites (106 videos) and Watch Later, search box, sort dropdown. 997x697. Thumbnails are mild."
+      },
+      {
+        "url": "assets/history.png",
+        "desc": "History page: 'Japan in 8K ULTRA HD' and a lofi hip hop radio card, with sidebar. Mild thumbnails, good for 'saved on your own computer'. 997x697."
+      },
+      {
+        "url": "assets/icon.png",
+        "desc": "Official app icon from _icons/iconColor.png: red F with a blue play triangle, transparent background, 512x512."
+      }
+    ],
+    "stars": 22733,
+    "contributors": "273 (dependabot 1,637 commits, absidue 841, PrestonN 784, PikachuEXE 257)",
+    "downloads": "about 9.28 million across all GitHub release assets (v0.26.0-beta: ~277k, v0.25.3-beta: ~391k; v0.26.1-beta only 6 days old: ~84k)",
+    "created": "2018-02-28 repo created; latest release v0.26.1-beta on 2026-12-11; pushed 2026-12-17; not archived; license AGPL-3.0",
+    "doubts": [
+      "PRICE CHOICE: paid is YouTube Premium Individual $15.99/month (youtube.com/premium page data, US). Honest comparison: FreeTube only matches the ad-free-video part. Premium Lite is $8.99/month in the US and also removes ads on most non-music videos (with downloads and background play), but ads still show on music, Shorts, and when you search or browse; FreeTube has no ads anywhere in the app. So 'ad-free YouTube' strictly costs $8.99 (Lite), not $15.99. Premium Individual also gives YouTube Music Premium, background play on phone and offline downloads, which FreeTube does not (desktop only, no downloads listed). Suggest the script says 'ads' not 'everything Premium does'; consider $8.99 Lite if you want the 'cheapest tier that does the same job' rule.",
+      "The youtube.com/premium page is JavaScript-rendered; the prices were read from its page data (en-US). They match press reports (Variety: Individual $13.99 to $15.99, Lite $7.99 to $8.99 in 2026). Re-check in the browser before posting.",
+      "FreeTube does NOT sign you in with a Google account, so no YouTube watch history sync, recommendations, comments posting or likes. Say 'no account needed', not 'same as YouTube'.",
+      "Beta: README says it's in Beta; every release is a -beta. YouTube changes can break it ('not rare for something to break', Local API docs).",
+      "Privacy claim must stay precise: YouTube can still see your IP and requests; only cookies/JS tracking is blocked. README recommends a VPN. Avoid 'completely private' or 'YouTube can't see you'.",
+      "Ads: README says 'Watch videos without ads'. It is not an official YouTube feature, so it's a grey area vs YouTube's terms; no license/legal talk in the caption.",
+      "Install: brew cask 'freetube' is disabled (since 2026-09-01) so no brew one-liner; winget install FreeTube.FreeTube works on Windows only, so install is 'Download from GitHub Releases' (Mac builds are unsigned, FAQ mentions OS warnings; Mac needs macOS 13+).",
+      "Screenshots: the app's UI is clean and legible, but the sample feeds show real creators' thumbnails (Nano, fern, one political Macron/Putin thumbnail, a Watch History thumbnail in the full 1920 site screenshot, which I did not keep). video.png and history.png are the safest. Site screenshots are from the Linux/GNOME build.",
+      "No demo GIF or video exists in the README or website; demo uses two images.",
+      "DEMO/AD claim: the screenshots show no ads but do not themselves prove 'zero ads'; the claim rests on the README.",
+      "Docs site (docs.freetubeapp.io) says the docs footer is MIT while the app is AGPL-3.0; irrelevant for the reel."
+    ]
+  },
+  "beats": [
+    {
+      "say": "You're paying nine bucks a month just to skip YouTube ads.",
+      "scene": "slam",
+      "text": "$9 a month",
+      "accent": "ads",
+      "sub": "just to skip ads",
+      "mood": "shock"
+    },
+    {
+      "say": "And there's a free app with zero ads.",
+      "scene": "character",
+      "text": "Wait, zero ads?! 🙀",
+      "mood": "shock",
+      "select": "free"
+    },
+    {
+      "say": "Premium Lite costs nine a month. FreeTube costs nothing.",
+      "scene": "versus",
+      "mood": "point",
+      "accent": "nothing",
+      "select": "FreeTube"
+    },
+    {
+      "say": "It plays any YouTube video on your computer, with no ads.",
+      "scene": "app",
+      "image": "assets/video.png",
+      "text": "No ads. At all.",
+      "mood": "excited",
+      "accent": "no",
+      "select": "computer"
+    },
+    {
+      "say": "Subscribe to channels without a Google account. It all stays on your computer.",
+      "scene": "app",
+      "image": "assets/subs_crop.png",
+      "text": "No account needed",
+      "mood": "smug",
+      "accent": "without",
+      "select": "account"
+    },
+    {
+      "say": "And it gets better: it can skip the sponsor reads too.",
+      "scene": "slam",
+      "text": "Skips sponsors",
+      "accent": "sponsors",
+      "mood": "shock",
+      "select": "sponsor"
+    },
+    {
+      "say": "Import your subscriptions, make playlists, pop out a mini player.",
+      "scene": "list",
+      "text": "It also does",
+      "items": [
+        {
+          "label": "📥 Import subs",
+          "anchor": "import"
+        },
+        {
+          "label": "📃 Playlists",
+          "anchor": "playlists"
+        },
+        {
+          "label": "🪟 Mini player",
+          "anchor": "mini"
+        }
+      ],
+      "mood": "excited"
+    },
+    {
+      "say": "It's YouTube Premium, minus the bill.",
+      "scene": "slam",
+      "text": "Premium, $0",
+      "accent": "Premium",
+      "mood": "smug"
+    },
+    {
+      "say": "Comment Tube, and I'll send you the link.",
+      "scene": "cta",
+      "mood": "point"
+    }
+  ],
+  "hook_style": "story",
+  "window": "night",
+  "publish": {
+    "date": "2026-12-17",
+    "time": "22:19"
+  }
+}

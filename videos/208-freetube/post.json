@@ -1,0 +1,29 @@
+{
+  "title": "FreeTube: free YouTube Premium alternative",
+  "video": "FINAL.mp4",
+  "thumbnail": "FINAL_thumbnail.png",
+  "repo_url": "https://github.com/FreeTubeApp/FreeTube",
+  "keyword": "TUBE",
+  "caption": "YouTube Premium Lite costs $8.99 a month just to remove most ads. FreeTube plays YouTube with zero ads, for free \ud83d\udcfa\n\n\u2705 Watch videos with no ads, no account needed\n\u2705 Subscribe to channels and get a feed, saved on your own computer\n\u2705 Import your YouTube subscriptions in a few clicks\n\u2705 Built-in SponsorBlock skips sponsor segments\n\n\ud83d\udcbb Windows \u00b7 Mac \u00b7 Linux\n\u2139\ufe0f It's desktop-only and still in beta, so expect the odd bug.\n\nComment \"TUBE\" and I'll DM you the link \ud83d\udd17\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #youtube #adblock #privacy #freeapps #pctips #techtips",
+  "dm_pitch": "FreeTube, the free open-source way to watch YouTube without ads \ud83d\udcfa",
+  "install": "Download from GitHub Releases",
+  "dm_on_any_comment": true,
+  "follow_gate": true,
+  "slot": 2,
+  "price_source": "https://www.youtube.com/premium",
+  "experiment": {
+    "format": "story",
+    "hook": "story",
+    "topic": "subscription",
+    "window": "night"
+  },
+  "idempotencyKey": "35ac7be7-f94c-488b-a7e6-885f104f6638",
+  "zernio": {
+    "postId": "6b23a2a1133541262a4bef00",
+    "status": "scheduled",
+    "scheduledFor": "2026-12-17T21:19:00.000Z",
+    "url": null,
+    "automationId": "6b23a2a3951911770cc11d81",
+    "slot": 2
+  }
+}

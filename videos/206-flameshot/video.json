@@ -1,0 +1,207 @@
+{
+  "repo": "flameshot-org/flameshot",
+  "name": "Flameshot",
+  "title": "Flameshot: free Snagit alternative",
+  "slot": 0,
+  "keyword": "SHOT",
+  "topic_arm": "utility",
+  "format": "story",
+  "paid": {
+    "name": "Snagit",
+    "price": "$39",
+    "per": "/year",
+    "anchor": "thirty",
+    "source": "https://www.techsmith.com/store/snagit"
+  },
+  "icon": "assets/icon.png",
+  "job": "Marks up your screenshots",
+  "platforms": [
+    "Windows",
+    "Mac",
+    "Linux"
+  ],
+  "install": "winget install Flameshot.Flameshot",
+  "install_url": "https://flameshot.org",
+  "caption": "Snagit costs $39/year. Flameshot takes and marks up your screenshots for free 📸\n\n✅ Draw arrows, boxes, text and highlights right on the shot\n✅ Blur or pixelate passwords and faces in one click\n✅ Add numbered markers for step-by-step guides\n✅ Copy, save or upload it instantly, no subscription\n\n💻 Windows · Mac · Linux\nℹ️ On Mac it isn't signed, so the first launch needs \"Open Anyway\" in Privacy & Security settings.\n\nComment \"SHOT\" and I'll DM you the link 🔗\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #screenshot #windows #macos #productivity #freeapps #techtips",
+  "dm_pitch": "Flameshot, the free open-source Snagit alternative 📸",
+  "thumb": {
+    "big": "FREE",
+    "line1": "Snagit",
+    "line2": "alternative"
+  },
+  "demo": {
+    "images": [
+      "assets/gif_annotated.png",
+      "assets/annotate_crop.png"
+    ]
+  },
+  "_research": {
+    "facts": [
+      {
+        "fact": "Flameshot is a free and open-source, cross-platform screenshot tool with many built-in features to save you time.",
+        "source": "https://flameshot.org"
+      },
+      {
+        "fact": "Built-in editing tools: add an arrow, highlight text, blur or pixelate an area, add text, draw freehand, add a rectangle or circle border, add an incrementing counter number, add a solid colour box.",
+        "source": "https://flameshot.org"
+      },
+      {
+        "fact": "README feature list: customizable appearance, easy to use, in-app screenshot editing, DBus interface, upload to Imgur.",
+        "source": "README.md Features"
+      },
+      {
+        "fact": "Shortcut keys listed in the app: Mouse selects the area, Ctrl+S saves to a file, Ctrl+C copies the selection to the clipboard, mouse wheel changes tool size, right click shows the colour picker, Esc exits.",
+        "source": "docs/images/help_screen.png (README/docs screenshot)"
+      },
+      {
+        "fact": "Hotkeys: Windows Prt Sc (fixed) and Win+Shift+X (changeable); macOS Cmd+Shift+X (changeable); Linux needs a one-time shortcut set-up.",
+        "source": "README.md Keyboard shortcuts"
+      },
+      {
+        "fact": "README: 'Flameshot can be installed on Linux, Microsoft Windows, and macOS.' Prebuilt packages are on the GitHub release page; also Scoop on Windows, Homebrew/MacPorts on macOS, many Linux distro packages, Snap, Flatpak, AppImage.",
+        "source": "README.md Installation"
+      },
+      {
+        "fact": "winget manifest Flameshot.Flameshot version 15.0.0 exists in microsoft/winget-pkgs (latest). Release 15.0.0 (2026-11-07) ships win64.msi and zip, macOS arm64 and intel .dmg, Linux AppImage/deb/rpm/flatpak/snap.",
+        "source": "gh api microsoft/winget-pkgs manifests/f/Flameshot/Flameshot/15.0.0; gh api releases/latest"
+      },
+      {
+        "fact": "macOS: because of macOS security features you may not be able to open Flameshot when installed with brew; on macOS 15+ go to System Settings > Privacy & Security and click 'Open Anyway' (or open it the first time with the command in the README).",
+        "source": "README.md macOS section"
+      },
+      {
+        "fact": "Linux Wayland: 'Experimental Gnome Wayland and Plasma Wayland support'; GNOME needs the AppIndicator extension to show the tray icon.",
+        "source": "README.md Considerations"
+      },
+      {
+        "fact": "Snagit Individual is $39.00 per user per year, billed yearly (snagit-individual-yearly); personal subscriptions are non-transferable.",
+        "source": "https://www.techsmith.com/store/snagit (official buy page, fetched 2026-12-17)"
+      },
+      {
+        "fact": "Perpetual licence: TechSmith moved Snagit/Camtasia to annual subscription pricing in 2025; perpetual upgrade licences for 2025 versions can no longer be bought. Snagit 2024 perpetual copies may linger at third-party/team channels (~$62.99) but get no updates.",
+        "source": "https://support.techsmith.com/hc/en-us/articles/27009223314701-TechSmith-Transition-to-Annual-Subscription-Pricing-Model-in-2025 (via search summary; page itself returned 403 to curl)"
+      }
+    ],
+    "screenshots": [
+      {
+        "url": "assets/gif_annotated.png",
+        "desc": "Still from the official README GIF (animatedUsage.gif, frame ~40s): selection over a docs page with red freehand scribble, red 'Drawing Tools' text, red arrow, red box, green highlight, a pixelated strip; purple toolbar below with pencil/line/arrow/box/circle/marker/text/pixelate/counter/move/undo/redo/copy/save buttons; pin/upload/close on the right. Cropped 720x380."
+      },
+      {
+        "url": "assets/annotate_crop.png",
+        "desc": "docs/images/large_demo.png cropped to 860x489: GNU GPLv3 web page with orange selection; cyan arrow + purple underline on the author name, pink highlight, pixelated words, blue rectangle, pink ellipse around the GPL logo with 'Very interesting License' text and arrow, colour wheel with a green numbered marker; orange round toolbar along the bottom. Very legible, strongest card."
+      },
+      {
+        "url": "assets/alignment.png",
+        "desc": "docs/images/alignment.png (macOS, dark): red numbered arrows (1, 2), 'The quick brown fox jumped over the lazy dog' highlighted text editing, side panel with tool size, colour wheel and text-alignment buttons, purple toolbar with pin/upload/close/save/copy, Flameshot logo in the shot. Busy but real, 1502x746."
+      },
+      {
+        "url": "assets/small_demo.png",
+        "desc": "docs/images/small_demo.png (519x353): orange toolbar with pixelated block, pink rectangle, pink arrow and numbered '1' marker over a dark photo; side toolbar with save/close/upload/pin. Small, low resolution."
+      },
+      {
+        "url": "assets/large_demo.png",
+        "desc": "Uncropped original of annotate_crop.png (1143x489)."
+      },
+      {
+        "url": "assets/icon.png",
+        "desc": "Official 1024px logo: purple circle with yellow/orange/pink flame (data/img/app/org.flameshot.Flameshot-1024.png), RGBA, transparent corners."
+      }
+    ],
+    "demo_gif": "https://raw.githubusercontent.com/flameshot-org/flameshot/master/data/img/preview/animatedUsage.gif (880x480 GIF, ~56 s at 1 fps; annotations visible from about 12 s; fine as demo.url with start ~15, but local stills were used instead)",
+    "stars": 31922,
+    "contributors": "328",
+    "downloads": "about 3.71 million across all GitHub release assets (v15.0.0 about 142k in 6 weeks, v14.0.0 about 342k)",
+    "created": "2017-05-10 repo created; latest release v15.0.0 on 2026-11-07; last push 2026-12-16; not archived",
+    "doubts": [
+      "Homebrew cask 'flameshot' in homebrew/cask is marked disable! (date 2026-09-01, fails_gatekeeper_check) on macOS, so 'brew install --cask flameshot' will not work for Mac users; the README instead uses a custom tap plus 'brew trust'. That is why install uses winget (Windows). Mac users must download the .dmg and approve it in Privacy & Security.",
+      "Mac build is unsigned/not notarised (the catch line in the caption). Linux Wayland is only 'experimental' per README; Linux hotkeys need manual set-up.",
+      "'Pin to screen' appears in the toolbar icons (pushpin) but is not described in the README/flameshot.org text I read, so it is not claimed in the caption; the upload button is described (Imgur) in the README.",
+      "Snagit's feature set is broader (screen video recording, scrolling capture, templates); Flameshot is screenshot + annotate only, no video and no built-in scrolling capture. Keep the comparison to screenshots and markup.",
+      "Snagit perpetual: the TechSmith transition article returned 403 to curl, so that part comes from a search summary of it plus third-party sites; the official buy page itself shows only the $39/year subscription and no perpetual option. Snagit 2024 perpetual (~$62.99) may still be sold via Amazon/App Store/team store, but no longer updated. $39 is also the price in the Camtasia-bundle selector, i.e. standalone Snagit Individual is $39.",
+      "Docs screenshots are from different OSes (Linux and macOS) and some UI colours differ (orange toolbar older, purple toolbar current). The purple one (gif_annotated, alignment) matches the current look.",
+      "License is GPL-3.0; no license talk in caption or voiceover."
+    ]
+  },
+  "beats": [
+    {
+      "say": "Why is anyone still paying thirty nine bucks a year to draw arrows on a screenshot?",
+      "scene": "slam",
+      "text": "$39 for arrows?",
+      "accent": "arrows",
+      "sub": "Snagit, every single year",
+      "mood": "shock"
+    },
+    {
+      "say": "That's what Snagit charges now. Every single year.",
+      "scene": "character",
+      "text": "Every. Single. Year. 😾",
+      "mood": "worried",
+      "select": "year"
+    },
+    {
+      "say": "Snagit costs thirty nine a year. Flameshot costs zero.",
+      "scene": "versus",
+      "mood": "point",
+      "accent": "zero",
+      "select": "Flameshot"
+    },
+    {
+      "say": "Hit Print Screen, drag a box, and draw right on it.",
+      "scene": "app",
+      "image": "assets/gif_annotated.png",
+      "text": "Draw right on it",
+      "mood": "excited",
+      "accent": "draw",
+      "select": "box"
+    },
+    {
+      "say": "Arrows, text, highlights, even numbered steps.",
+      "scene": "list",
+      "text": "One click each",
+      "items": [
+        {
+          "label": "➡️ Arrows",
+          "anchor": "arrows"
+        },
+        {
+          "label": "🔤 Text",
+          "anchor": "text"
+        },
+        {
+          "label": "🔢 Numbered steps",
+          "anchor": "numbered"
+        }
+      ],
+      "mood": "excited"
+    },
+    {
+      "say": "And it gets better: it pixelates your passwords before you share.",
+      "scene": "app",
+      "image": "assets/annotate_crop.png",
+      "text": "Hide anything",
+      "mood": "shock",
+      "accent": "pixelates",
+      "select": "passwords"
+    },
+    {
+      "say": "Copy it, save it, or upload it. It's Snagit, minus the subscription.",
+      "scene": "slam",
+      "text": "Snagit, $0",
+      "accent": "Snagit",
+      "mood": "smug",
+      "select": "subscription"
+    },
+    {
+      "say": "Comment Shot, and I'll send you the link.",
+      "scene": "cta",
+      "mood": "point"
+    }
+  ],
+  "hook_style": "story",
+  "window": "midday",
+  "publish": {
+    "date": "2026-12-17",
+    "time": "12:37"
+  }
+}

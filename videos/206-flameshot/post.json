@@ -1,0 +1,29 @@
+{
+  "title": "Flameshot: free Snagit alternative",
+  "video": "FINAL.mp4",
+  "thumbnail": "FINAL_thumbnail.png",
+  "repo_url": "https://github.com/flameshot-org/flameshot",
+  "keyword": "SHOT",
+  "caption": "Snagit costs $39/year. Flameshot takes and marks up your screenshots for free \ud83d\udcf8\n\n\u2705 Draw arrows, boxes, text and highlights right on the shot\n\u2705 Blur or pixelate passwords and faces in one click\n\u2705 Add numbered markers for step-by-step guides\n\u2705 Copy, save or upload it instantly, no subscription\n\n\ud83d\udcbb Windows \u00b7 Mac \u00b7 Linux\n\u2139\ufe0f On Mac it isn't signed, so the first launch needs \"Open Anyway\" in Privacy & Security settings.\n\nComment \"SHOT\" and I'll DM you the link \ud83d\udd17\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #screenshot #windows #macos #productivity #freeapps #techtips",
+  "dm_pitch": "Flameshot, the free open-source Snagit alternative \ud83d\udcf8",
+  "install": "winget install Flameshot.Flameshot",
+  "dm_on_any_comment": true,
+  "follow_gate": true,
+  "slot": 0,
+  "price_source": "https://www.techsmith.com/store/snagit",
+  "experiment": {
+    "format": "story",
+    "hook": "story",
+    "topic": "utility",
+    "window": "midday"
+  },
+  "idempotencyKey": "0cedf6f7-05d1-40d3-a3d3-0b578a145cf7",
+  "zernio": {
+    "postId": "6b23a2931f7fed96c8c7cf2f",
+    "status": "scheduled",
+    "scheduledFor": "2026-12-17T11:37:00.000Z",
+    "url": null,
+    "automationId": "6b23a295267e28140cf31315",
+    "slot": 0
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "repo": "chrismaltby/gb-studio",
+  "name": "GB Studio",
+  "title": "GB Studio: free RPG Maker alternative",
+  "slot": 1,
+  "keyword": "RETRO",
+  "topic_arm": "hobby",
+  "format": "classic",
+  "paid": {
+    "name": "RPG Maker MZ",
+    "price": "$79.99",
+    "per": " one-time",
+    "anchor": "eighty",
+    "source": "https://store.steampowered.com/app/1096900/RPG_Maker_MZ/"
+  },
+  "icon": "assets/icon.png",
+  "hook": "RPG Maker charges you eighty dollars to make your own retro game without writing code. This app does it for free.",
+  "job": "Makes retro games, no code",
+  "platforms": [
+    "Mac",
+    "Windows",
+    "Linux"
+  ],
+  "demo": {
+    "images": [
+      "assets/scripts.png",
+      "assets/game_crop.png"
+    ]
+  },
+  "features": [
+    {
+      "say": "Drag and drop your scenes, characters and events. No programming knowledge needed.",
+      "images": [
+        "assets/scripts.png"
+      ],
+      "chips": [
+        {
+          "label": "🖱 Drag and drop",
+          "anchor": "drag"
+        },
+        {
+          "label": "🎭 Events",
+          "anchor": "events"
+        }
+      ]
+    },
+    {
+      "say": "Hit play to test it, then export a ROM, a web version, or an Analogue Pocket file.",
+      "images": [
+        "assets/game_crop.png"
+      ],
+      "chips": [
+        {
+          "label": "▶ Instant play",
+          "anchor": "play"
+        },
+        {
+          "label": "🌐 Web export",
+          "anchor": "web"
+        },
+        {
+          "label": "🎮 ROM",
+          "anchor": "ROM"
+        }
+      ]
+    }
+  ],
+  "nolist": [
+    {
+      "say": "No subscription.",
+      "label": "Subscription"
+    },
+    {
+      "say": "No programming.",
+      "label": "Programming"
+    },
+    {
+      "say": "No license key.",
+      "label": "License key"
+    }
+  ],
+  "install": "brew install --cask gb-studio",
+  "install_url": "https://www.gbstudio.dev/",
+  "caption": "RPG Maker MZ charges $79.99 to make your own retro game. GB Studio does it for free 🎮\n\n✅ Drag and drop scenes, characters and events, no programming knowledge needed\n✅ Hit play to test your game right in the app\n✅ Export a ROM, a web version or an Analogue Pocket file\n✅ Built-in music editor\n\n💻 Mac · Windows · Linux\nℹ️ Games are made for the Game Boy, so they have its 160×144 screen and its limits\n\nComment \"RETRO\" and I'll DM you the link 🔗\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #gamedev #retrogaming #gameboy #indiedev #nocode #freeapps",
+  "dm_pitch": "GB Studio, the free open-source retro game maker 🎮",
+  "thumb": {
+    "big": "FREE",
+    "line1": "RPG Maker",
+    "line2": "alternative"
+  },
+  "_research": {
+    "facts": [
+      {
+        "fact": "GB Studio is a drag and drop game creator for making Game Boy games, usable by people with little to no programming knowledge via simple visual scripting.",
+        "source": "https://www.gbstudio.dev/docs/"
+      },
+      {
+        "fact": "You can generate ROM files that run in an emulator, on a web page or on real Game Boy hardware.",
+        "source": "https://www.gbstudio.dev/docs/"
+      },
+      {
+        "fact": "Export ROM, Export Web (HTML5, touch controls on mobile) and Export Pocket (.pocket for Analogue Pocket). Play button builds and runs the game.",
+        "source": "https://www.gbstudio.dev/docs/build"
+      },
+      {
+        "fact": "Built-in music editor with piano roll and tracker modes; also a built-in debugger.",
+        "source": "https://www.gbstudio.dev/"
+      },
+      {
+        "fact": "Available on Windows, Mac and Linux; brew cask gb-studio (4.3.3) exists and winget manifest chrismaltby/gb-studio exists.",
+        "source": "README; formulae.brew.sh/api/cask/gb-studio.json; microsoft/winget-pkgs"
+      },
+      {
+        "fact": "RPG Maker MZ Steam price $79.99 USD (store API, no discount).",
+        "source": "https://store.steampowered.com/app/1096900/RPG_Maker_MZ/"
+      }
+    ],
+    "screenshots": [
+      {
+        "url": "assets/scripts.png",
+        "desc": "Frame from README gbstudio.gif: editor with scene graph, script sidebar (Display Dialogue, Move Relative, Emote) and the game running in a window; low-res, upscaled"
+      },
+      {
+        "url": "assets/game.png",
+        "desc": "Frame from README gbstudio.gif: game window running with dialogue box 'Make real GB Games in minutes!' over the editor; low-res, upscaled"
+      }
+    ],
+    "stars": 9490,
+    "contributors": "about 82 including anonymous (73 on first API page)",
+    "downloads": "about 256k across all GitHub release assets (latest v4.3.3 about 3.5k; main download is on itch.io)",
+    "created": "2019-04-17; latest release v4.3.3 on 2026-12-03",
+    "doubts": [
+      "Screenshots are frames from the 600x399 README GIF (upscaled, soft). Official docs screenshots (project-editor-v420.jpg, debugger-v4.png) have annotation callouts, so not used.",
+      "RPG Maker MZ price comes from Steam store API ($79.99); rpgmakerweb.com page did not expose a price to curl. Verify on rpgmakerweb.com. RPG Maker is 2D JRPG-style with JavaScript and no Game Boy output, so comparison is 'make your own retro game, no code', a looser match than a like-for-like clone.",
+      "Output is Game Boy (160x144, Game Boy limits); caption has the catch line. Primary download is itch.io, GitHub releases are archived there per docs.",
+      "'No license key' is inferred from MIT free app; nolist 'No programming' from 'little to no programming knowledge' docs claim.",
+      "Contributor count includes anonymous; stars lower than typical picks."
+    ]
+  },
+  "hook_style": "price",
+  "window": "evening",
+  "publish": {
+    "date": "2026-12-17",
+    "time": "18:29"
+  }
+}

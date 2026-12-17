@@ -204,6 +204,9 @@ The scout (`pipeline/scout.py`) skips these automatically via `data/posted.json`
 | 197 | [RawTherapee/RawTherapee](https://github.com/RawTherapee/RawTherapee) | 200-rawtherapee | RAW | published | 2026-12-15T10:27 | https://www.instagram.com/reel/Dg9z8h2hoQt/ |
 | 198 | [streetwriters/notesnook](https://github.com/streetwriters/notesnook) | 201-notesnook | NOTES | published | 2026-12-15T18:44 | https://www.instagram.com/reel/Dg-szamPMF1/ |
 | 199 | [krezio/roomy](https://github.com/krezio/roomy) | 202-roomy | SPACE | published | 2026-12-15T20:57 | https://www.instagram.com/reel/Dg-8ByuNRU1/ |
-| 200 | [wealthfolio/wealthfolio](https://github.com/wealthfolio/wealthfolio) | 203-wealthfolio | MONEY | scheduled | 2026-12-16T10:20 |  |
-| 201 | [veracrypt/VeraCrypt](https://github.com/veracrypt/VeraCrypt) | 204-veracrypt | LOCK | scheduled | 2026-12-16T18:04 |  |
-| 202 | [OrcaSlicer/OrcaSlicer](https://github.com/OrcaSlicer/OrcaSlicer) | 205-orcaslicer | PRINT | scheduled | 2026-12-16T21:11 |  |
+| 200 | [wealthfolio/wealthfolio](https://github.com/wealthfolio/wealthfolio) | 203-wealthfolio | MONEY | published | 2026-12-16T10:21 | https://www.instagram.com/reel/DhAYGtRJb-y/ |
+| 201 | [veracrypt/VeraCrypt](https://github.com/veracrypt/VeraCrypt) | 204-veracrypt | LOCK | published | 2026-12-16T18:07 | https://www.instagram.com/reel/DhBNKLVK-9K/ |
+| 202 | [OrcaSlicer/OrcaSlicer](https://github.com/OrcaSlicer/OrcaSlicer) | 205-orcaslicer | PRINT | published | 2026-12-16T21:12 | https://www.instagram.com/reel/DhBiivcP7gW/ |
+| 203 | [flameshot-org/flameshot](https://github.com/flameshot-org/flameshot) | 206-flameshot | SHOT | scheduled | 2026-12-17T11:37 |  |
+| 204 | [chrismaltby/gb-studio](https://github.com/chrismaltby/gb-studio) | 207-gbstudio | RETRO | scheduled | 2026-12-17T17:29 |  |
+| 205 | [FreeTubeApp/FreeTube](https://github.com/FreeTubeApp/FreeTube) | 208-freetube | TUBE | scheduled | 2026-12-17T21:19 |  |
