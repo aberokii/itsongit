@@ -1,0 +1,29 @@
+{
+  "title": "ebook2audiobook: free Audible alternative for your own ebooks",
+  "video": "FINAL.mp4",
+  "thumbnail": "FINAL_thumbnail.png",
+  "repo_url": "https://github.com/DrewThomasson/ebook2audiobook",
+  "keyword": "LISTEN",
+  "caption": "Audible costs $14.95/month. ebook2audiobook turns the ebooks you already own into audiobooks, for free \ud83c\udfa7\n\n\u2705 Converts EPUB, PDF, MOBI and more into audiobooks with chapters\n\u2705 Optional voice cloning from your own voice file\n\u2705 Supports 1696 languages\n\u2705 Saves as M4B, MP3 and other formats, no subscription\n\n\ud83d\udcbb Windows \u00b7 Mac \u00b7 Linux\n\u2139\ufe0f It only works on DRM-free ebooks you own, and it's slow without a GPU.\n\nComment \"LISTEN\" and I'll DM you the link \ud83d\udd17\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #audiobooks #ebooks #ai #freeapps #bookstagram #techtips",
+  "dm_pitch": "ebook2audiobook, the free open-source way to turn your ebooks into audiobooks \ud83c\udfa7",
+  "install": "Download from GitHub",
+  "dm_on_any_comment": true,
+  "follow_gate": true,
+  "slot": 1,
+  "price_source": "https://www.audible.com/ep/memberbenefits",
+  "experiment": {
+    "format": "story",
+    "hook": "story",
+    "topic": "subscription",
+    "window": "evening"
+  },
+  "idempotencyKey": "6668a347-eae1-49e9-8df2-3589d726c289",
+  "zernio": {
+    "postId": "6b24f20cf883bc551e0fe710",
+    "status": "scheduled",
+    "scheduledFor": "2026-12-18T17:47:00.000Z",
+    "url": null,
+    "automationId": "6b24f20eef487a46487c897b",
+    "slot": 1
+  }
+}

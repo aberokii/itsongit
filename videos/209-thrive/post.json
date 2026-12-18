@@ -1,0 +1,29 @@
+{
+  "title": "Thrive: free Spore-inspired evolution game",
+  "video": "FINAL.mp4",
+  "thumbnail": "FINAL_thumbnail.png",
+  "repo_url": "https://github.com/Revolutionary-Games/Thrive",
+  "keyword": "EVOLVE",
+  "caption": "Spore costs $19.99 on Steam. Thrive lets you evolve your own creature from a single cell for free \ud83e\uddec\n\n\u2705 Design your cell organelle by organelle with mutation points\n\u2705 Grow from a microbe into a multicellular body\n\u2705 Specialize your cells to get stronger\n\u2705 Rival species keep evolving on their own\n\n\ud83d\udcbb Windows \u00b7 Linux \u00b7 Mac\n\u2139\ufe0f Thrive is still in development: the microbe and multicellular stages are playable now, later stages are coming. The GitHub download and Thrive Launcher are free; the Steam version costs a few dollars to support the devs\n\nComment \"EVOLVE\" and I'll DM you the link \ud83d\udd17\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #indiegame #evolution #gaming #pcgaming #freegames #sporelike",
+  "dm_pitch": "Thrive, the free open-source evolution game inspired by Spore \ud83e\uddec",
+  "install": "Download from GitHub Releases",
+  "dm_on_any_comment": true,
+  "follow_gate": true,
+  "slot": 0,
+  "price_source": "https://store.steampowered.com/app/17390/Spore/",
+  "experiment": {
+    "format": "classic",
+    "hook": "demo",
+    "topic": "hobby",
+    "window": "midday"
+  },
+  "idempotencyKey": "7cae77f9-3bf2-41cb-b7ad-3e260e47e6e5",
+  "zernio": {
+    "postId": "6b24f11bf883bc551e0fe453",
+    "status": "scheduled",
+    "scheduledFor": "2026-12-18T10:43:00.000Z",
+    "url": null,
+    "automationId": "6b24f11ddcf69cfbfb5e0439",
+    "slot": 0
+  }
+}

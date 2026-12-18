@@ -207,6 +207,9 @@ The scout (`pipeline/scout.py`) skips these automatically via `data/posted.json`
 | 200 | [wealthfolio/wealthfolio](https://github.com/wealthfolio/wealthfolio) | 203-wealthfolio | MONEY | published | 2026-12-16T10:21 | https://www.instagram.com/reel/DhAYGtRJb-y/ |
 | 201 | [veracrypt/VeraCrypt](https://github.com/veracrypt/VeraCrypt) | 204-veracrypt | LOCK | published | 2026-12-16T18:07 | https://www.instagram.com/reel/DhBNKLVK-9K/ |
 | 202 | [OrcaSlicer/OrcaSlicer](https://github.com/OrcaSlicer/OrcaSlicer) | 205-orcaslicer | PRINT | published | 2026-12-16T21:12 | https://www.instagram.com/reel/DhBiivcP7gW/ |
-| 203 | [flameshot-org/flameshot](https://github.com/flameshot-org/flameshot) | 206-flameshot | SHOT | scheduled | 2026-12-17T11:37 |  |
-| 204 | [chrismaltby/gb-studio](https://github.com/chrismaltby/gb-studio) | 207-gbstudio | RETRO | scheduled | 2026-12-17T17:29 |  |
-| 205 | [FreeTubeApp/FreeTube](https://github.com/FreeTubeApp/FreeTube) | 208-freetube | TUBE | scheduled | 2026-12-17T21:19 |  |
+| 203 | [flameshot-org/flameshot](https://github.com/flameshot-org/flameshot) | 206-flameshot | SHOT | published | 2026-12-17T11:38 | https://www.instagram.com/reel/DhDFpLLJhrb/ |
+| 204 | [chrismaltby/gb-studio](https://github.com/chrismaltby/gb-studio) | 207-gbstudio | RETRO | published | 2026-12-17T17:30 | https://www.instagram.com/reel/DhDt7yJtSUj/ |
+| 205 | [FreeTubeApp/FreeTube](https://github.com/FreeTubeApp/FreeTube) | 208-freetube | TUBE | published | 2026-12-17T21:21 | https://www.instagram.com/reel/DhEIVGIhRlP/ |
+| 206 | [Revolutionary-Games/Thrive](https://github.com/Revolutionary-Games/Thrive) | 209-thrive | EVOLVE | scheduled | 2026-12-18T10:43 |  |
+| 207 | [DrewThomasson/ebook2audiobook](https://github.com/DrewThomasson/ebook2audiobook) | 210-ebook2audiobook | LISTEN | scheduled | 2026-12-18T17:47 |  |
+| 208 | [niedev/RTranslator](https://github.com/niedev/RTranslator) | 211-rtranslator | TALK | scheduled | 2026-12-18T20:41 |  |

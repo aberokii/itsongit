@@ -1,0 +1,107 @@
+{
+ "repo": "Revolutionary-Games/Thrive",
+ "name": "Thrive",
+ "title": "Thrive: free Spore-inspired evolution game",
+ "slot": 0,
+ "keyword": "EVOLVE",
+ "topic_arm": "hobby",
+ "paid": {
+  "name": "Spore",
+  "price": "$19.99",
+  "per": "",
+  "anchor": "twenty",
+  "source": "https://store.steampowered.com/app/17390/Spore/"
+ },
+ "icon": "https://github.com/Revolutionary-Games.png?size=512",
+ "hook": "Spore charges you twenty bucks to evolve your own creature from a single cell. This game lets you do it for free.",
+ "job": "Evolve your own creature",
+ "platforms": [
+  "Windows",
+  "Linux",
+  "Mac"
+ ],
+ "demo": {
+  "images": [
+   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1779200/624b18db7d1d1ef8142973f854b3f167b3ab132d/ss_624b18db7d1d1ef8142973f854b3f167b3ab132d.1920x1080.jpg",
+   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1779200/a42a1f65c242fa6d9590419b37ea9e4ea1fdf2a3/ss_a42a1f65c242fa6d9590419b37ea9e4ea1fdf2a3.1920x1080.jpg"
+  ]
+ },
+ "features": [
+  {
+   "say": "Build your cell piece by piece, spending mutation points on new organelles.",
+   "images": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1779200/624b18db7d1d1ef8142973f854b3f167b3ab132d/ss_624b18db7d1d1ef8142973f854b3f167b3ab132d.1920x1080.jpg"
+   ],
+   "chips": [
+    {
+     "label": "🧬 Mutation points",
+     "anchor": "mutation"
+    },
+    {
+     "label": "Organelles",
+     "anchor": "organelles"
+    }
+   ]
+  },
+  {
+   "say": "Then stick cells together into a body, and specialized cells make it stronger.",
+   "images": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1779200/a42a1f65c242fa6d9590419b37ea9e4ea1fdf2a3/ss_a42a1f65c242fa6d9590419b37ea9e4ea1fdf2a3.1920x1080.jpg"
+   ],
+   "chips": [
+    {
+     "label": "🧫 Cell colonies",
+     "anchor": "body"
+    },
+    {
+     "label": "Specialized cells",
+     "anchor": "specialized"
+    }
+   ]
+  },
+  {
+   "say": "Other species keep evolving on their own, so every patch of ocean changes.",
+   "images": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1779200/0eea9f07d22274c20cd095e1ed407cfd3a0b08b5/ss_0eea9f07d22274c20cd095e1ed407cfd3a0b08b5.1920x1080.jpg"
+   ],
+   "chips": [
+    {
+     "label": "🦠 Rival species",
+     "anchor": "species"
+    },
+    {
+     "label": "🌊 Living ocean",
+     "anchor": "ocean"
+    }
+   ]
+  }
+ ],
+ "nolist": [
+  {
+   "say": "No subscription.",
+   "label": "Subscription"
+  },
+  {
+   "say": "No ads.",
+   "label": "Ads"
+  },
+  {
+   "say": "No sign up.",
+   "label": "Sign up"
+  }
+ ],
+ "install": "Download from GitHub Releases",
+ "caption": "Spore costs $19.99 on Steam. Thrive lets you evolve your own creature from a single cell for free 🧬\n\n✅ Design your cell organelle by organelle with mutation points\n✅ Grow from a microbe into a multicellular body\n✅ Specialize your cells to get stronger\n✅ Rival species keep evolving on their own\n\n💻 Windows · Linux · Mac\nℹ️ Thrive is still in development: the microbe and multicellular stages are playable now, later stages are coming. The GitHub download and Thrive Launcher are free; the Steam version costs a few dollars to support the devs\n\nComment \"EVOLVE\" and I'll DM you the link 🔗\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #indiegame #evolution #gaming #pcgaming #freegames #sporelike",
+ "dm_pitch": "Thrive, the free open-source evolution game inspired by Spore 🧬",
+ "thumb": {
+  "big": "FREE",
+  "line1": "Spore",
+  "line2": "inspired"
+ },
+ "hook_style": "demo",
+ "window": "midday",
+ "publish": {
+  "date": "2026-12-18",
+  "time": "11:43"
+ }
+}

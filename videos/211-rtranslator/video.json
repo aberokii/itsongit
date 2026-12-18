@@ -1,0 +1,158 @@
+{
+ "repo": "niedev/RTranslator",
+ "name": "RTranslator",
+ "title": "RTranslator: free offline translator earbuds alternative",
+ "slot": 2,
+ "keyword": "TALK",
+ "topic_arm": "utility",
+ "format": "classic",
+ "paid": {
+  "name": "Timekettle W4",
+  "price": "$349",
+  "per": "",
+  "anchor": "three",
+  "source": "https://timekettle.co/products/w4-ai-interpreter-earbuds"
+ },
+ "icon": "assets/icon.png",
+ "hook": "Translator earbuds cost you three hundred fifty bucks to translate conversations live. This app does it for free.",
+ "job": "Translates speech, offline",
+ "platforms": [
+  "Android"
+ ],
+ "demo": {
+  "images": [
+   "assets/conversation.png",
+   "assets/walkie.png"
+  ]
+ },
+ "features": [
+  {
+   "say": "Connect to someone else's phone, pop in Bluetooth headphones, and talk like they speak your language.",
+   "images": [
+    "assets/conversation.png"
+   ],
+   "chips": [
+    {
+     "label": "📱 Their phone",
+     "anchor": "phone"
+    },
+    {
+     "label": "🎧 Bluetooth",
+     "anchor": "Bluetooth"
+    }
+   ]
+  },
+  {
+   "say": "Walkie Talkie mode needs only your phone, and speaks the translation out loud.",
+   "images": [
+    "assets/walkie.png"
+   ],
+   "chips": [
+    {
+     "label": "☝ One phone",
+     "anchor": "only"
+    },
+    {
+     "label": "🔊 Out loud",
+     "anchor": "loud"
+    }
+   ]
+  },
+  {
+   "say": "After a one time download, it works offline in thirty one languages.",
+   "images": [
+    "assets/text.png"
+   ],
+   "chips": [
+    {
+     "label": "📴 Offline",
+     "anchor": "offline"
+    },
+    {
+     "label": "🌍 31 languages",
+     "anchor": "languages"
+    }
+   ]
+  }
+ ],
+ "nolist": [
+  {
+   "say": "No internet.",
+   "label": "Internet"
+  },
+  {
+   "say": "No ads.",
+   "label": "Ads"
+  },
+  {
+   "say": "No tracking.",
+   "label": "Tracking"
+  }
+ ],
+ "install": "Download from GitHub Releases",
+ "caption": "Translator earbuds like the Timekettle W4 cost $349. RTranslator translates conversations live for free 🌍\n\n✅ Connect to another phone with the app, add Bluetooth headphones and talk as if they spoke your language\n✅ Walkie Talkie mode works with just your phone\n✅ Works offline after a one-time download, 31 languages\n✅ Text translation mode too, no ads\n\n💻 Android\nℹ️ Hands-free Conversation mode needs the app on both phones (Walkie Talkie works with just yours), and you need a phone with 6 GB+ of RAM. First launch downloads about 1.2 GB of models. Install the APK from GitHub Releases\n\nComment \"TALK\" and I'll DM you the link 🔗\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #android #translator #travel #offline #freeapps #techtips",
+ "dm_pitch": "RTranslator, the free offline live translator for Android 🌍",
+ "thumb": {
+  "big": "FREE",
+  "line1": "Translator earbuds",
+  "line2": "alternative"
+ },
+ "_research": {
+  "facts": [
+   {
+    "fact": "Free, offline real-time translation app for Android; Conversation mode connects to someone who has the app, supports Bluetooth headsets",
+    "source": "README"
+   },
+   {
+    "fact": "WalkieTalkie mode works with only one phone; Text translation mode is a classic text translator",
+    "source": "README"
+   },
+   {
+    "fact": "Models (1.2GB) downloaded on first launch, then usable offline; needs phone with at least 6GB RAM; works in background in Conversation/WalkieTalkie modes",
+    "source": "README"
+   },
+   {
+    "fact": "31 supported languages in the main list (counted), more as low quality languages",
+    "source": "README"
+   },
+   {
+    "fact": "Latest stable release 2.1.5 (2026-02-22, ~34k downloads); 3.0.0-beta2 (2026-10-12) is a pre-release",
+    "source": "gh api releases"
+   },
+   {
+    "fact": "Timekettle W4 AI Interpreter Earbuds regular (compare-at) price $349.00 USD, currently $279.20",
+    "source": "https://timekettle.co/products/w4-ai-interpreter-earbuds.json"
+   }
+  ],
+  "screenshots": [
+   {
+    "url": "assets/conversation.png",
+    "desc": "Crop of README Conversation_image.png (middle phone): Conversation screen, chat bubbles Alice/Denise in Spanish, bt-headset mic button"
+   },
+   {
+    "url": "assets/walkie.png",
+    "desc": "Crop of README TextTranslation_and_WalkieTalkie.png (left phone): WalkieTalkie, English/Italian, Italian question and English reply"
+   },
+   {
+    "url": "assets/text.png",
+    "desc": "Crop of same image (right phone): text translation Italian to English, TRANSLATE button, WalkieTalkie/Conversation shortcuts"
+   }
+  ],
+  "stars": 10813,
+  "contributors": "11 (API)",
+  "downloads": "about 1.29M across all release assets; latest stable 2.1.5 about 34k",
+  "created": "2020-03-30; last push 2026-12-17",
+  "doubts": [
+   "Hook rounds $349 to three hundred fifty; the product is on sale at $279.20 right now.",
+   "Not on Play Store/F-Droid yet per README (planned for final 3.0); install is the GitHub APK.",
+   "Screenshots are phone mockups from the README (cropped, soft when upscaled); no demo clip exists.",
+   "Timekettle W4 is a hardware product, comparison is loose (it translates live conversations; RTranslator needs a phone with Bluetooth headphones)."
+  ]
+ },
+ "hook_style": "price",
+ "window": "night",
+ "publish": {
+  "date": "2026-12-18",
+  "time": "21:41"
+ }
+}

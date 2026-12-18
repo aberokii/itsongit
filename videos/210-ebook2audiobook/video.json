@@ -1,0 +1,130 @@
+{
+  "repo": "DrewThomasson/ebook2audiobook",
+  "name": "ebook2audiobook",
+  "title": "ebook2audiobook: free Audible alternative for your own ebooks",
+  "slot": 1,
+  "keyword": "LISTEN",
+  "paid": {
+    "name": "Audible Premium",
+    "price": "$14.95",
+    "per": "/month",
+    "anchor": "fifteen",
+    "source": "https://www.audible.com/ep/memberbenefits"
+  },
+  "icon": "https://raw.githubusercontent.com/DrewThomasson/ebook2audiobook/HEAD/tools/icons/mac/icon-512.png",
+  "job": "Turns any ebook into audio",
+  "platforms": [
+    "Windows",
+    "Mac",
+    "Linux"
+  ],
+  "install": "Download from GitHub",
+  "install_url": "https://github.com/DrewThomasson/ebook2audiobook",
+  "caption": "Audible costs $14.95/month. ebook2audiobook turns the ebooks you already own into audiobooks, for free 🎧\n\n✅ Converts EPUB, PDF, MOBI and more into audiobooks with chapters\n✅ Optional voice cloning from your own voice file\n✅ Supports 1696 languages\n✅ Saves as M4B, MP3 and other formats, no subscription\n\n💻 Windows · Mac · Linux\nℹ️ It only works on DRM-free ebooks you own, and it's slow without a GPU.\n\nComment \"LISTEN\" and I'll DM you the link 🔗\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #audiobooks #ebooks #ai #freeapps #bookstagram #techtips",
+  "dm_pitch": "ebook2audiobook, the free open-source way to turn your ebooks into audiobooks 🎧",
+  "thumb": {
+    "big": "FREE",
+    "line1": "Audible",
+    "line2": "alternative"
+  },
+  "topic_arm": "subscription",
+  "format": "story",
+  "demo": {
+    "url": "https://raw.githubusercontent.com/DrewThomasson/ebook2audiobook/HEAD/assets/demo_web_gui.gif",
+    "start": 8
+  },
+  "_research": {
+    "readme_quotes": [
+      "Supports voice cloning and 1696 languages!",
+      "This tool is intended for use with non-DRM, legally acquired eBooks only.",
+      "Modern TTS engines are very slow on CPU, so use lower quality TTS like YourTTS, Tacotron2 etc..",
+      "2GB RAM min, 8GB recommended. 1GB VRAM min, 4GB recommended."
+    ],
+    "audible": "memberbenefits page 2026-12-18: Premium $14.95/mo after 30 days (1 audiobook a month, yours to keep); Standard $8.99/mo (1 audiobook, listen while subscribed). Page calls the plan Premium, not Premium Plus."
+  },
+  "beats": [
+    {
+      "say": "Audible: fifteen bucks a month. This turns your own ebooks into audiobooks, free.",
+      "scene": "slam",
+      "text": "$15 a month",
+      "sub": "or turn your ebooks into audiobooks",
+      "accent": "free",
+      "tone": "neg",
+      "mood": "shock"
+    },
+    {
+      "say": "Wait, any ebook?",
+      "scene": "character",
+      "text": "Wait… any ebook? 🤯",
+      "mood": "shock"
+    },
+    {
+      "say": "Fifteen bucks a month, versus zero.",
+      "scene": "versus",
+      "mood": "point",
+      "select": "zero"
+    },
+    {
+      "say": "It's called ebook to audiobook. Drop in an EPUB or a PDF, and it reads the whole thing out loud.",
+      "scene": "app",
+      "image": "assets/input.png",
+      "text": "Drop in any ebook",
+      "mood": "excited",
+      "accent": "whole",
+      "select": "PDF"
+    },
+    {
+      "say": "But here's the crazy part.",
+      "scene": "slam",
+      "text": "It clones voices",
+      "accent": "crazy",
+      "mood": "excited"
+    },
+    {
+      "say": "Clone a voice from a short clip, keep the chapters, in over sixteen hundred languages.",
+      "scene": "list",
+      "text": "Your book, your way",
+      "items": [
+        {
+          "label": "🎙 Voice cloning",
+          "anchor": "voice"
+        },
+        {
+          "label": "📑 Chapters",
+          "anchor": "chapters"
+        },
+        {
+          "label": "🌍 1,696 languages",
+          "anchor": "languages"
+        }
+      ],
+      "select": "clip"
+    },
+    {
+      "say": "Then hit play, or save it as an audiobook file.",
+      "scene": "app",
+      "image": "assets/done.png",
+      "text": "Saved as .m4b",
+      "mood": "point",
+      "select": "play"
+    },
+    {
+      "say": "It's Audible, for the books already on your shelf.",
+      "scene": "slam",
+      "text": "Your shelf, out loud",
+      "accent": "shelf",
+      "mood": "smug"
+    },
+    {
+      "say": "Comment Listen, and I'll send you the link.",
+      "scene": "cta",
+      "mood": "point"
+    }
+  ],
+  "hook_style": "story",
+  "window": "evening",
+  "publish": {
+    "date": "2026-12-18",
+    "time": "18:47"
+  }
+}
