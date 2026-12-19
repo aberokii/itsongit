@@ -1,0 +1,144 @@
+{
+  "repo": "Acly/krita-ai-diffusion",
+  "name": "Krita AI Diffusion",
+  "title": "Krita AI Diffusion: free Photoshop Generative Fill alternative",
+  "slot": 2,
+  "keyword": "ART",
+  "paid": {
+    "name": "Photoshop",
+    "price": "$22.99",
+    "per": "/month",
+    "anchor": "twenty",
+    "source": "https://www.adobe.com/products/photoshop/plans.html"
+  },
+  "icon": "https://raw.githubusercontent.com/Acly/krita-ai-diffusion/HEAD/docs/src/assets/logo.png",
+  "job": "Paints in anything you ask",
+  "platforms": [
+    "Windows",
+    "Mac",
+    "Linux"
+  ],
+  "install": "Download from GitHub",
+  "install_url": "https://github.com/Acly/krita-ai-diffusion/releases/latest",
+  "caption": "Photoshop costs $22.99/month. This free plugin gives Krita AI generative fill, for $0 🎨\n\n✅ Inpaint and outpaint: select an area, fill, expand, add or remove objects\n✅ Live painting: the AI redraws your sketch in real time\n✅ Upscales images to 4k, 8k and beyond\n✅ Guide it with sketches, line art, depth maps and poses\n\n💻 Windows · Mac · Linux\nℹ️ Needs the free Krita app and a decent graphics card to run on your own computer. There's also an optional paid cloud service if you don't have one.\n\nComment \"ART\" and I'll DM you the link 🔗\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #krita #digitalart #aiart #generativefill #freeapps #photoshopalternative",
+  "dm_pitch": "Krita AI Diffusion, the free open-source generative fill for Krita 🎨",
+  "thumb": {
+    "big": "FREE",
+    "line1": "Photoshop",
+    "line2": "AI fill"
+  },
+  "topic_arm": "hobby",
+  "format": "story",
+  "demo": {
+    "images": [
+      "assets/inpaint.png",
+      "assets/live.png"
+    ]
+  },
+  "_research": {
+    "readme_quotes": [
+      "Inpainting: Use selections for generative fill, expand, to add or remove objects",
+      "Live Painting: Let AI interpret your canvas in real time for immediate feedback.",
+      "Upscaling: Upscale and enrich images to 4k, 8k and beyond without running out of memory.",
+      "ControlNet: Scribble, Line art, Canny edge, Pose, Depth, Normals, Segmentation, +more",
+      "Regions: Assign individual text descriptions to image areas defined by layers.",
+      "Local, Open, Free. ... run everything local on your hardware. Cloud generation is also available to get started quickly without heavy investment.",
+      "To run locally a powerful graphics card with at least 6 GB VRAM (NVIDIA) is recommended. Otherwise generating images will take very long or may fail due to insufficient memory!",
+      "CPU: supported, but very slow",
+      "Operating System: Windows, Linux, MacOS (Apple Silicon: MPS on macOS 14+)",
+      "If you haven't yet, go and install Krita! Required version: 6.0.1 or newer",
+      "In the plugin docker, click \"Configure\" to start local server installation or connect."
+    ],
+    "facts": "Repo 11k stars, GPL-3.0 (do not mention), 30 contributors, latest release v2.0.1 (2026-12-13) with krita_ai_diffusion-2.0.1.zip, pushed 2026-12-16. Install: Tools > Scripts > Import Python Plugin from File, restart, enable docker Settings > Dockers > AI Image Generation, click Configure to install local server (ComfyUI backend, models 10GB min per docs). Interstice.cloud site: 'Download 100% free on local hardware. No GPU required' (via cloud).",
+    "cloud": "interstice.cloud/service: pay-per-image tokens, packs 10 EUR = 5,000 tokens, 28 EUR = 15,000; ~5 tokens per 1024x1024 image; 'limited number of free tokens' to start (amount not stated); tokens don't expire. Local use is free.",
+    "adobe": "Adobe plans page (fetched 2026-12-19; curl gets 403 from bots, WebFetch worked): Photoshop (Individuals) US$22.99/mo, 'Annual, billed monthly' (US$263.88/yr), 25 generative credits/mo, Generative Fill 'Access with generative credits'. Page lists no month-to-month-only price. Photography plan US$19.99/mo (Lightroom + Photoshop, 1,000 credits) and Firefly Pro US$19.99/mo also on the page; their Photoshop inclusion was not verified, so the named Photoshop plan is used.",
+    "assets": "assets/inpaint.png (jungle.kra: lasso selection, prompt 'jungle snake hiding in the grass', generated variants, Apply), assets/fill.png (lake photo: selection on shoreline, generated variants, layers), assets/live.png (live painting with regions: monkey and chameleon sketches on left, polished render on right). All README media/*.png, 1923x1080 or 1521x837.",
+    "doubts": "README requires Krita 6.0.1+ (not 5.2). Free cloud token amount unknown. Photography plan ($19.99) may include Photoshop and be cheaper; not verified."
+  },
+  "beats": [
+    {
+      "say": "There's a free app that does Photoshop's AI fill, and nobody talks about it.",
+      "scene": "slam",
+      "text": "Photoshop's AI, free",
+      "accent": "free",
+      "sub": "Photoshop: $22.99 a month",
+      "tone": "neg",
+      "mood": "smug"
+    },
+    {
+      "say": "Wait, for real?",
+      "scene": "character",
+      "text": "Wait… free AI fill?! 🤯",
+      "mood": "shock"
+    },
+    {
+      "say": "Photoshop, twenty three bucks a month. This, zero.",
+      "scene": "versus",
+      "mood": "point",
+      "select": "zero"
+    },
+    {
+      "say": "It's called Krita AI Diffusion. Circle a spot, type snake in the grass, and it paints one in.",
+      "scene": "app",
+      "image": "assets/inpaint.png",
+      "text": "Circle. Type. Done.",
+      "mood": "excited",
+      "accent": "paints",
+      "select": "snake"
+    },
+    {
+      "say": "But here's the crazy part.",
+      "scene": "slam",
+      "text": "It paints live",
+      "accent": "crazy",
+      "mood": "excited"
+    },
+    {
+      "say": "Scribble a rough sketch, and it turns it into finished art while you draw.",
+      "scene": "app",
+      "image": "assets/live.png",
+      "text": "Live painting",
+      "mood": "point",
+      "accent": "finished",
+      "select": "sketch"
+    },
+    {
+      "say": "It can upscale to eight K, and follow your poses and line art.",
+      "scene": "list",
+      "text": "And it keeps going",
+      "items": [
+        {
+          "label": "🔍 Upscale to 8K",
+          "anchor": "upscale"
+        },
+        {
+          "label": "🧍 Follows poses",
+          "anchor": "poses"
+        },
+        {
+          "label": "✏️ Line art",
+          "anchor": "line"
+        }
+      ],
+      "select": "poses"
+    },
+    {
+      "say": "It's Photoshop's magic fill, inside a free drawing app.",
+      "scene": "slam",
+      "text": "Photoshop magic, $0",
+      "accent": "magic",
+      "mood": "smug"
+    },
+    {
+      "say": "Comment Art, and I'll send you the link.",
+      "scene": "cta",
+      "mood": "point"
+    }
+  ],
+  "hook_style": "story",
+  "window": "night",
+  "publish": {
+    "date": "2026-12-19",
+    "time": "22:04"
+  }
+}

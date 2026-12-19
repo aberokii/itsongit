@@ -1,0 +1,29 @@
+{
+  "title": "Krita AI Diffusion: free Photoshop Generative Fill alternative",
+  "video": "FINAL.mp4",
+  "thumbnail": "FINAL_thumbnail.png",
+  "repo_url": "https://github.com/Acly/krita-ai-diffusion",
+  "keyword": "ART",
+  "caption": "Photoshop costs $22.99/month. This free plugin gives Krita AI generative fill, for $0 \ud83c\udfa8\n\n\u2705 Inpaint and outpaint: select an area, fill, expand, add or remove objects\n\u2705 Live painting: the AI redraws your sketch in real time\n\u2705 Upscales images to 4k, 8k and beyond\n\u2705 Guide it with sketches, line art, depth maps and poses\n\n\ud83d\udcbb Windows \u00b7 Mac \u00b7 Linux\n\u2139\ufe0f Needs the free Krita app and a decent graphics card to run on your own computer. There's also an optional paid cloud service if you don't have one.\n\nComment \"ART\" and I'll DM you the link \ud83d\udd17\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #krita #digitalart #aiart #generativefill #freeapps #photoshopalternative",
+  "dm_pitch": "Krita AI Diffusion, the free open-source generative fill for Krita \ud83c\udfa8",
+  "install": "Download from GitHub",
+  "dm_on_any_comment": true,
+  "follow_gate": true,
+  "slot": 2,
+  "price_source": "https://www.adobe.com/products/photoshop/plans.html",
+  "experiment": {
+    "format": "story",
+    "hook": "story",
+    "topic": "hobby",
+    "window": "night"
+  },
+  "idempotencyKey": "a734a689-65db-4bac-bc51-332d645e3bca",
+  "zernio": {
+    "postId": "6b263d73777775a25199d7a0",
+    "status": "scheduled",
+    "scheduledFor": "2026-12-19T21:04:00.000Z",
+    "url": null,
+    "automationId": "6b263d748773d3e50e944970",
+    "slot": 2
+  }
+}

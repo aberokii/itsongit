@@ -1,0 +1,143 @@
+{
+  "repo": "Augani/openreel-video",
+  "name": "OpenReel",
+  "title": "OpenReel: free CapCut alternative in your browser",
+  "slot": 0,
+  "keyword": "EDIT",
+  "paid": {
+    "name": "CapCut Pro",
+    "price": "$19.99",
+    "per": "/month",
+    "anchor": "twenty",
+    "source": "https://www.capcut.com/pricing"
+  },
+  "icon": "https://raw.githubusercontent.com/Augani/openreel-video/HEAD/apps/web/public/icons/icon-512.png",
+  "job": "Edits videos in your browser",
+  "platforms": [
+    "any browser"
+  ],
+  "install": "Open it in your browser",
+  "install_url": "https://openreel-3pq.pages.dev/",
+  "caption": "CapCut Pro costs $19.99/month. OpenReel edits your videos in the browser for free ✂️\n\n✅ Multi-track timeline with cut, trim and split\n✅ Effects, transitions and karaoke-style subtitles\n✅ Exports MP4 and WebM up to 4K, no watermarks\n✅ Nothing to install, your files stay on your device\n\n💻 Any browser\nℹ️ It's still in beta, and the optional AI chat needs your own API key.\n\nComment \"EDIT\" and I'll DM you the link 🔗\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #videoediting #capcut #contentcreator #freeapps #reels #techtips",
+  "dm_pitch": "OpenReel, the free open-source video editor that runs in your browser ✂️",
+  "thumb": {
+    "big": "FREE",
+    "line1": "CapCut",
+    "line2": "alternative"
+  },
+  "topic_arm": "subscription",
+  "format": "story",
+  "demo": {
+    "images": [
+      "assets/timeline.png",
+      "assets/effects.png"
+    ]
+  },
+  "_research": {
+    "readme_quotes": [
+      "OpenReel Video is a fully-featured browser-based video editor that runs entirely client-side.",
+      "No Installation - Works in Chrome/Edge. Just open and start editing.",
+      "Free Forever - MIT licensed, no subscriptions, no watermarks.",
+      "Multi-track timeline - Unlimited video, audio, image, text, and graphics tracks",
+      "Precision editing - Frame-accurate scrubbing, cut, trim, split, ripple delete",
+      "Karaoke-style subtitles - Word-by-word highlighting synced to audio",
+      "Noise reduction - 3-pass noise removal (tonal, broadband, rumble)",
+      "Screen recording - Record screen, camera, or both",
+      "MP4 (H.264/H.265) ... Quality presets - 4K @ 60fps, 1080p, 720p, 480p",
+      "Local editing - Standard editing runs on your device. Optional AI chat sends instructions, edit metadata and requested preview frames to your chosen endpoint.",
+      "Browser table: Chrome 94+, Edge 94+, Firefox 130+, Safari 16.4+ all Full support",
+      "Status badge: Beta",
+      "Recommended: 8GB+ RAM (16GB+ recommended for 4K); Dedicated GPU for 4K editing",
+      "Speed control - 0.25x to 4x with audio pitch preservation"
+    ],
+    "pricing": "capcut.com/pricing (fetched 2026-12-19, USD shown): Free USD 0; Pro USD 19.99/month or USD 179.99/year; Ultra USD 79/month or 900/year; Team 12.49/month per seat. Page says 'Displayed pricing is for reference only. Sign in to see final pricing'. Pro bullets are AI-credit focused (1200 monthly AI credits, premium templates, 1 TB storage, 'All premium Pro features'). Monthly Pro is the cheapest paid tier; yearly equals about 15/month. Page shows no explicit watermark/export-resolution comparison.",
+    "repo_checks": "6.8k stars, 1050 forks, created 2026-01-19, MIT, last push 2026-12-18, 9 contributors, releases v2.0.1 (2026-12-12) with 15 assets each. Site returns 200. README has no screenshots, so assets were captured by driving the live app.",
+    "assets_note": "assets/*.png are 1600x900 captures of the live app at openreel-3pq.pages.dev with three README sample clips (apps/desktop/resources/samples practice-*.mp4) on the timeline; timeline.png = clip selected + inspector; effects.png = Effects panel (117 effects); titles.png = Text panel with titles, lower thirds and Auto captions. Auto captions is seen in the UI but not stated in README (README says karaoke-style subtitles, SRT import)."
+  },
+  "beats": [
+    {
+      "say": "If you still pay twenty bucks a month for CapCut Pro, stop scrolling.",
+      "scene": "slam",
+      "text": "Stop paying $20",
+      "accent": "Stop",
+      "sub": "CapCut Pro, every month",
+      "tone": "neg",
+      "mood": "shock"
+    },
+    {
+      "say": "Wait, a free CapCut?",
+      "scene": "character",
+      "text": "A free CapCut?! 😳",
+      "mood": "shock"
+    },
+    {
+      "say": "CapCut Pro, twenty bucks a month. This, zero.",
+      "scene": "versus",
+      "mood": "point",
+      "select": "zero"
+    },
+    {
+      "say": "It's called OpenReel. A full video editor that runs right in your browser. Nothing to install.",
+      "scene": "app",
+      "image": "assets/timeline.png",
+      "text": "Runs in your browser",
+      "mood": "excited",
+      "accent": "browser",
+      "select": "install"
+    },
+    {
+      "say": "And it gets better.",
+      "scene": "slam",
+      "text": "No watermark",
+      "accent": "better",
+      "mood": "excited"
+    },
+    {
+      "say": "Stack unlimited tracks, drag in effects, and export up to four K.",
+      "scene": "app",
+      "image": "assets/effects.png",
+      "text": "Drag-and-drop effects",
+      "mood": "point",
+      "accent": "unlimited",
+      "select": "effects"
+    },
+    {
+      "say": "It even does karaoke style subtitles, noise removal, and screen recording.",
+      "scene": "list",
+      "text": "Creator tools, built in",
+      "items": [
+        {
+          "label": "💬 Karaoke subtitles",
+          "anchor": "subtitles"
+        },
+        {
+          "label": "🔇 Noise removal",
+          "anchor": "noise"
+        },
+        {
+          "label": "🖥 Screen recording",
+          "anchor": "screen"
+        }
+      ],
+      "select": "karaoke"
+    },
+    {
+      "say": "It's CapCut Pro, minus the subscription.",
+      "scene": "slam",
+      "text": "CapCut Pro, $0",
+      "accent": "minus",
+      "mood": "smug"
+    },
+    {
+      "say": "Comment Edit, and I'll send you the link.",
+      "scene": "cta",
+      "mood": "point"
+    }
+  ],
+  "hook_style": "story",
+  "window": "midday",
+  "publish": {
+    "date": "2026-12-19",
+    "time": "12:49"
+  }
+}

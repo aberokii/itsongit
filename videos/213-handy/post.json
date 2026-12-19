@@ -1,0 +1,29 @@
+{
+  "title": "Handy: free Wispr Flow alternative",
+  "video": "FINAL.mp4",
+  "thumbnail": "FINAL_thumbnail.png",
+  "repo_url": "https://github.com/cjpais/Handy",
+  "keyword": "TYPE",
+  "caption": "Wispr Flow Pro charges $15/month to turn your voice into typed text. Handy does it for free \ud83c\udf99\ufe0f\n\n\u2705 Press a shortcut, speak, and the words land in any text box\n\u2705 Live overlay shows what you're saying as you talk\n\u2705 Pick your speech model; it all runs on your own computer\n\u2705 No subscription, no cloud, 100% free\n\n\ud83d\udcbb Mac \u00b7 Windows \u00b7 Linux\n\u2139\ufe0f On first launch Handy downloads a free speech model (one-time download).\n\nComment \"TYPE\" and I'll DM you the link \ud83d\udd17\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #voicetyping #dictation #speechtotext #productivity #freeapps #techtips",
+  "dm_pitch": "Handy, the free open-source Wispr Flow alternative \ud83c\udf99\ufe0f",
+  "install": "brew install --cask handy",
+  "dm_on_any_comment": true,
+  "follow_gate": true,
+  "slot": 1,
+  "price_source": "https://wisprflow.ai/pricing",
+  "experiment": {
+    "format": "classic",
+    "hook": "demo",
+    "topic": "utility",
+    "window": "evening"
+  },
+  "idempotencyKey": "18f17257-7163-4930-a3ec-e9785dad1e1d",
+  "zernio": {
+    "postId": "6b263d6e201b510db2672230",
+    "status": "scheduled",
+    "scheduledFor": "2026-12-19T17:04:00.000Z",
+    "url": null,
+    "automationId": "6b263d6f7840f5d320c5c306",
+    "slot": 1
+  }
+}

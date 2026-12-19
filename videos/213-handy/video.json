@@ -1,0 +1,115 @@
+{
+  "repo": "cjpais/Handy",
+  "name": "Handy",
+  "title": "Handy: free Wispr Flow alternative",
+  "slot": 1,
+  "keyword": "TYPE",
+  "paid": {
+    "name": "Wispr Flow Pro",
+    "price": "$15",
+    "per": "/month",
+    "anchor": "fifteen",
+    "source": "https://wisprflow.ai/pricing"
+  },
+  "icon": "https://raw.githubusercontent.com/cjpais/Handy/HEAD/src-tauri/icons/icon.png",
+  "hook": "Wispr Flow Pro charges you fifteen bucks a month to turn your voice into typed text. This app does it for free.",
+  "job": "Types what you say, anywhere",
+  "platforms": [
+    "Mac",
+    "Windows",
+    "Linux"
+  ],
+  "features": [
+    {
+      "say": "Hold your shortcut and speak. Your words land in any text box.",
+      "images": [
+        "https://raw.githubusercontent.com/cjpais/Handy/HEAD/public/release-notes/0.9.7/shortcut-behavior.png"
+      ],
+      "chips": [
+        {
+          "label": "⌨ One shortcut",
+          "anchor": "shortcut"
+        },
+        {
+          "label": "Any text box",
+          "anchor": "text"
+        }
+      ]
+    },
+    {
+      "say": "A little overlay shows your words as you speak.",
+      "images": [
+        "https://raw.githubusercontent.com/cjpais/Handy/HEAD/public/release-notes/0.9.0/overlay.png"
+      ],
+      "chips": [
+        {
+          "label": "👀 Live text",
+          "anchor": "words"
+        }
+      ]
+    },
+    {
+      "say": "Pick your speech model. It all runs on your computer.",
+      "images": [
+        "https://raw.githubusercontent.com/cjpais/Handy/HEAD/public/release-notes/0.10.0/model-picker.png"
+      ],
+      "chips": [
+        {
+          "label": "🧠 Choose a model",
+          "anchor": "model"
+        },
+        {
+          "label": "Offline",
+          "anchor": "computer"
+        }
+      ]
+    }
+  ],
+  "nolist": [
+    {
+      "say": "No subscription.",
+      "label": "Subscription"
+    },
+    {
+      "say": "No cloud.",
+      "label": "Cloud"
+    },
+    {
+      "say": "No word limits.",
+      "label": "Word limits"
+    }
+  ],
+  "install": "brew install --cask handy",
+  "install_url": "https://handy.computer",
+  "caption": "Wispr Flow Pro charges $15/month to turn your voice into typed text. Handy does it for free 🎙️\n\n✅ Press a shortcut, speak, and the words land in any text box\n✅ Live overlay shows what you're saying as you talk\n✅ Pick your speech model; it all runs on your own computer\n✅ No subscription, no cloud, 100% free\n\n💻 Mac · Windows · Linux\nℹ️ On first launch Handy downloads a free speech model (one-time download).\n\nComment \"TYPE\" and I'll DM you the link 🔗\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #voicetyping #dictation #speechtotext #productivity #freeapps #techtips",
+  "dm_pitch": "Handy, the free open-source Wispr Flow alternative 🎙️",
+  "thumb": {
+    "big": "FREE",
+    "line1": "Wispr Flow",
+    "line2": "alternative"
+  },
+  "topic_arm": "utility",
+  "demo": {
+    "url": "https://handy.computer/handy-video.mp4",
+    "start": 4
+  },
+  "_research": {
+    "readme_quotes": [
+      "A free, open source, and extensible speech-to-text application that works completely offline.",
+      "Press a shortcut, speak, and have your words appear in any text field. This happens on your own computer without sending any information to the cloud.",
+      "hold it to record and release to stop, or tap it to toggle recording on and off",
+      "Whisper models (Small/Medium/Turbo/Large) with GPU acceleration when available; Parakeet V3 - CPU-optimized model",
+      "Works on Windows, macOS, and Linux",
+      "macOS: brew install --cask handy (cask not maintained by Handy developers)"
+    ],
+    "pricing": "Wispr Flow Pro $15 per person/month ($12/month billed annually), https://wisprflow.ai/pricing, checked 2026-12-19. Free plan exists with limits. Same price as the earlier Hex reel (131), wording differs.",
+    "repo_checks": "43k stars, MIT, created 2025-02, pushed 2026-12-09, 100+ contributors, v0.10.3 (2026-12-07) dmg ~58k downloads, Homebrew cask 'handy' verified (v0.10.3). Overlay and shortcut images are from in-repo release-notes PNGs (0.9.0, 0.9.7); model picker from 0.10.0. Demo is handy.computer/handy-video.mp4 (1080p, 62s): Google Doc fills with large dictated text, small presenter webcam bubble bottom-right.",
+    "doubts": "Demo frame has the creator's face bubble. Release-note images are dark-UI crops, shortcut-behavior is a settings dropdown. Brew cask is Mac only."
+  },
+  "hook_style": "demo",
+  "window": "evening",
+  "publish": {
+    "date": "2026-12-19",
+    "time": "18:04"
+  }
+}

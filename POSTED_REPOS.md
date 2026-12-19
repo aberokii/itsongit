@@ -210,6 +210,9 @@ The scout (`pipeline/scout.py`) skips these automatically via `data/posted.json`
 | 203 | [flameshot-org/flameshot](https://github.com/flameshot-org/flameshot) | 206-flameshot | SHOT | published | 2026-12-17T11:38 | https://www.instagram.com/reel/DhDFpLLJhrb/ |
 | 204 | [chrismaltby/gb-studio](https://github.com/chrismaltby/gb-studio) | 207-gbstudio | RETRO | published | 2026-12-17T17:30 | https://www.instagram.com/reel/DhDt7yJtSUj/ |
 | 205 | [FreeTubeApp/FreeTube](https://github.com/FreeTubeApp/FreeTube) | 208-freetube | TUBE | published | 2026-12-17T21:21 | https://www.instagram.com/reel/DhEIVGIhRlP/ |
-| 206 | [Revolutionary-Games/Thrive](https://github.com/Revolutionary-Games/Thrive) | 209-thrive | EVOLVE | scheduled | 2026-12-18T10:43 |  |
-| 207 | [DrewThomasson/ebook2audiobook](https://github.com/DrewThomasson/ebook2audiobook) | 210-ebook2audiobook | LISTEN | scheduled | 2026-12-18T17:47 |  |
-| 208 | [niedev/RTranslator](https://github.com/niedev/RTranslator) | 211-rtranslator | TALK | scheduled | 2026-12-18T20:41 |  |
+| 206 | [Revolutionary-Games/Thrive](https://github.com/Revolutionary-Games/Thrive) | 209-thrive | EVOLVE | published | 2026-12-18T10:44 | https://www.instagram.com/reel/DhFkRBipbIM/ |
+| 207 | [DrewThomasson/ebook2audiobook](https://github.com/DrewThomasson/ebook2audiobook) | 210-ebook2audiobook | LISTEN | published | 2026-12-18T17:48 | https://www.instagram.com/reel/DhGUy1QgTBL/ |
+| 208 | [niedev/RTranslator](https://github.com/niedev/RTranslator) | 211-rtranslator | TALK | published | 2026-12-18T20:42 | https://www.instagram.com/reel/DhGosQezUCP/ |
+| 209 | [Augani/openreel-video](https://github.com/Augani/openreel-video) | 212-openreel | EDIT | scheduled | 2026-12-19T11:49 |  |
+| 210 | [cjpais/Handy](https://github.com/cjpais/Handy) | 213-handy | TYPE | scheduled | 2026-12-19T17:04 |  |
+| 211 | [Acly/krita-ai-diffusion](https://github.com/Acly/krita-ai-diffusion) | 214-kritaai | ART | scheduled | 2026-12-19T21:04 |  |

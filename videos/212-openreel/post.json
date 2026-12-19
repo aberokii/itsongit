@@ -1,0 +1,29 @@
+{
+  "title": "OpenReel: free CapCut alternative in your browser",
+  "video": "FINAL.mp4",
+  "thumbnail": "FINAL_thumbnail.png",
+  "repo_url": "https://github.com/Augani/openreel-video",
+  "keyword": "EDIT",
+  "caption": "CapCut Pro costs $19.99/month. OpenReel edits your videos in the browser for free \u2702\ufe0f\n\n\u2705 Multi-track timeline with cut, trim and split\n\u2705 Effects, transitions and karaoke-style subtitles\n\u2705 Exports MP4 and WebM up to 4K, no watermarks\n\u2705 Nothing to install, your files stay on your device\n\n\ud83d\udcbb Any browser\n\u2139\ufe0f It's still in beta, and the optional AI chat needs your own API key.\n\nComment \"EDIT\" and I'll DM you the link \ud83d\udd17\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #videoediting #capcut #contentcreator #freeapps #reels #techtips",
+  "dm_pitch": "OpenReel, the free open-source video editor that runs in your browser \u2702\ufe0f",
+  "install": "Open it in your browser",
+  "dm_on_any_comment": true,
+  "follow_gate": true,
+  "slot": 0,
+  "price_source": "https://www.capcut.com/pricing",
+  "experiment": {
+    "format": "story",
+    "hook": "story",
+    "topic": "subscription",
+    "window": "midday"
+  },
+  "idempotencyKey": "43d69350-e6cb-4e57-a923-a943f8ed2e0b",
+  "zernio": {
+    "postId": "6b263d6821aacaf1aa1ec152",
+    "status": "scheduled",
+    "scheduledFor": "2026-12-19T11:49:00.000Z",
+    "url": null,
+    "automationId": "6b263d695f90946c003616a8",
+    "slot": 0
+  }
+}
