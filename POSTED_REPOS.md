@@ -213,6 +213,9 @@ The scout (`pipeline/scout.py`) skips these automatically via `data/posted.json`
 | 206 | [Revolutionary-Games/Thrive](https://github.com/Revolutionary-Games/Thrive) | 209-thrive | EVOLVE | published | 2026-12-18T10:44 | https://www.instagram.com/reel/DhFkRBipbIM/ |
 | 207 | [DrewThomasson/ebook2audiobook](https://github.com/DrewThomasson/ebook2audiobook) | 210-ebook2audiobook | LISTEN | published | 2026-12-18T17:48 | https://www.instagram.com/reel/DhGUy1QgTBL/ |
 | 208 | [niedev/RTranslator](https://github.com/niedev/RTranslator) | 211-rtranslator | TALK | published | 2026-12-18T20:42 | https://www.instagram.com/reel/DhGosQezUCP/ |
-| 209 | [Augani/openreel-video](https://github.com/Augani/openreel-video) | 212-openreel | EDIT | scheduled | 2026-12-19T11:49 |  |
-| 210 | [cjpais/Handy](https://github.com/cjpais/Handy) | 213-handy | TYPE | scheduled | 2026-12-19T17:04 |  |
-| 211 | [Acly/krita-ai-diffusion](https://github.com/Acly/krita-ai-diffusion) | 214-kritaai | ART | scheduled | 2026-12-19T21:04 |  |
+| 209 | [Augani/openreel-video](https://github.com/Augani/openreel-video) | 212-openreel | EDIT | published | 2026-12-19T11:50 | https://www.instagram.com/reel/DhIQmmogQGS/ |
+| 210 | [cjpais/Handy](https://github.com/cjpais/Handy) | 213-handy | TYPE | published | 2026-12-19T17:11 | https://www.instagram.com/reel/DhI0vbQBIgT/ |
+| 211 | [Acly/krita-ai-diffusion](https://github.com/Acly/krita-ai-diffusion) | 214-kritaai | ART | published | 2026-12-19T21:06 | https://www.instagram.com/reel/DhJQOQMC8ux/ |
+| 212 | [SpriteOvO/AirPodsDesktop](https://github.com/SpriteOvO/AirPodsDesktop) | 215-airpods | PODS | scheduled | 2026-12-20T11:10 |  |
+| 213 | [OpenTTD/OpenTTD](https://github.com/OpenTTD/OpenTTD) | 216-openttd | TRAIN | scheduled | 2026-12-20T17:11 |  |
+| 214 | [freeplane/freeplane](https://github.com/freeplane/freeplane) | 217-freeplane | MIND | scheduled | 2026-12-20T21:26 |  |

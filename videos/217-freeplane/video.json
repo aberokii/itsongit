@@ -1,0 +1,110 @@
+{
+  "repo": "freeplane/freeplane",
+  "name": "Freeplane",
+  "title": "Freeplane: free Xmind alternative",
+  "slot": 2,
+  "keyword": "MIND",
+  "paid": {
+    "name": "Xmind Pro",
+    "price": "$4.92",
+    "per": "/month",
+    "anchor": "five",
+    "source": "https://xmind.com/pricing"
+  },
+  "icon": "https://raw.githubusercontent.com/freeplane/freeplane/HEAD/freeplane/src/editor/resources/images/Freeplane_frame_icon_512x512.png",
+  "hook": "Xmind charges you five bucks a month to export your mind maps without a watermark. This app does it for free.",
+  "job": "Maps out your ideas visually",
+  "platforms": [
+    "Mac",
+    "Windows",
+    "Linux"
+  ],
+  "features": [
+    {
+      "say": "Attach images and links to any branch, then search and filter all your notes.",
+      "images": [
+        "assets/student.png"
+      ],
+      "chips": [
+        {
+          "label": "🖼 Images",
+          "anchor": "images"
+        },
+        {
+          "label": "🔗 Links",
+          "anchor": "links"
+        },
+        {
+          "label": "🔍 Search",
+          "anchor": "search"
+        }
+      ]
+    },
+    {
+      "say": "Change fonts and colors, and drop icons on any branch.",
+      "images": [
+        "assets/formatting.png"
+      ],
+      "chips": [
+        {
+          "label": "🎨 Colors",
+          "anchor": "colors"
+        },
+        {
+          "label": "😀 Icons",
+          "anchor": "icons"
+        }
+      ]
+    },
+    {
+      "say": "Pick a light or dark theme, and let rules style your branches for you.",
+      "images": [
+        "assets/ui.png",
+        "assets/styling.png"
+      ],
+      "swap_anchor": "rules",
+      "chips": [
+        {
+          "label": "🌙 Dark mode",
+          "anchor": "dark"
+        }
+      ]
+    }
+  ],
+  "nolist": [
+    {
+      "say": "No subscription.",
+      "label": "Subscription"
+    },
+    {
+      "say": "No account.",
+      "label": "Account"
+    },
+    {
+      "say": "No watermark.",
+      "label": "Watermark"
+    }
+  ],
+  "install": "brew install --cask freeplane",
+  "install_url": "https://docs.freeplane.org/",
+  "caption": "Xmind Pro charges $4.92/month for watermark-free mind map exports. Freeplane does it for free 🧠\n\n✅ Attach images and links to any branch, plus search and filter your notes\n✅ Change fonts, colors and icons on every node\n✅ Light and dark themes, plus rules that style branches automatically\n✅ No subscription, no account, no watermark\n\n💻 Mac · Windows · Linux\nℹ️ Xmind has a free plan, but exports carry a watermark; $4.92/month is Pro billed yearly. Freeplane downloads are on SourceForge, not GitHub. The Mac and Windows \"with Java\" builds bundle Java, but the other builds need Java installed first.\n\nComment \"MIND\" and I'll DM you the link 🔗\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #mindmap #freeapps #studytips #productivity #students #xmind",
+  "dm_pitch": "Freeplane, the free open-source Xmind alternative 🧠",
+  "thumb": {
+    "big": "FREE",
+    "line1": "Xmind",
+    "line2": "alternative"
+  },
+  "topic_arm": "subscription",
+  "demo": {
+    "images": [
+      "assets/demo-formatting.png",
+      "assets/demo-styling.png"
+    ]
+  },
+  "hook_style": "demo",
+  "window": "night",
+  "publish": {
+    "date": "2026-12-20",
+    "time": "22:26"
+  }
+}

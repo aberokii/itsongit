@@ -1,0 +1,29 @@
+{
+  "title": "Freeplane: free Xmind alternative",
+  "video": "FINAL.mp4",
+  "thumbnail": "FINAL_thumbnail.png",
+  "repo_url": "https://github.com/freeplane/freeplane",
+  "keyword": "MIND",
+  "caption": "Xmind Pro charges $4.92/month for watermark-free mind map exports. Freeplane does it for free \ud83e\udde0\n\n\u2705 Attach images and links to any branch, plus search and filter your notes\n\u2705 Change fonts, colors and icons on every node\n\u2705 Light and dark themes, plus rules that style branches automatically\n\u2705 No subscription, no account, no watermark\n\n\ud83d\udcbb Mac \u00b7 Windows \u00b7 Linux\n\u2139\ufe0f Xmind has a free plan, but exports carry a watermark; $4.92/month is Pro billed yearly. Freeplane downloads are on SourceForge, not GitHub. The Mac and Windows \"with Java\" builds bundle Java, but the other builds need Java installed first.\n\nComment \"MIND\" and I'll DM you the link \ud83d\udd17\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #mindmap #freeapps #studytips #productivity #students #xmind",
+  "dm_pitch": "Freeplane, the free open-source Xmind alternative \ud83e\udde0",
+  "install": "brew install --cask freeplane",
+  "dm_on_any_comment": true,
+  "follow_gate": true,
+  "slot": 2,
+  "price_source": "https://xmind.com/pricing",
+  "experiment": {
+    "format": "classic",
+    "hook": "demo",
+    "topic": "subscription",
+    "window": "night"
+  },
+  "idempotencyKey": "1ed11a11-f5af-46e0-a5fa-6d2c475e168b",
+  "zernio": {
+    "postId": "6b27948d0c53492b2129915f",
+    "status": "scheduled",
+    "scheduledFor": "2026-12-20T21:26:00.000Z",
+    "url": null,
+    "automationId": "6b27948ef5fbefb242ebb19f",
+    "slot": 2
+  }
+}

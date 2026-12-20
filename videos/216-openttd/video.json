@@ -1,0 +1,124 @@
+{
+  "repo": "OpenTTD/OpenTTD",
+  "name": "OpenTTD",
+  "title": "OpenTTD: free Transport Fever 2 alternative",
+  "keyword": "TRAIN",
+  "paid": {
+    "name": "Transport Fever 2",
+    "price": "$39.99",
+    "per": "",
+    "anchor": "forty",
+    "source": "https://store.steampowered.com/app/1066780/Transport_Fever_2/"
+  },
+  "icon": "https://raw.githubusercontent.com/OpenTTD/OpenTTD/master/media/openttd.512.png",
+  "job": "Build your own transport empire",
+  "platforms": [
+    "Windows",
+    "Mac",
+    "Linux"
+  ],
+  "install": "brew install --cask openttd",
+  "install_url": "https://www.openttd.org/",
+  "caption": "Transport Fever 2 costs $39.99. OpenTTD lets you build a train, bus, ship and plane empire for free 🚂\n\n✅ Trains, road vehicles, ships and aircraft\n✅ Maps up to 4096 x 4096 tiles\n✅ Multiplayer with friends, up to 255 players\n✅ Free mods and new vehicles downloaded right inside the game\n✅ Version 16 just dropped, with trains that drive backwards\n\n💻 Windows · Mac · Linux\nℹ️ OpenTTD is a remake of the 1995 classic Transport Tycoon Deluxe, so it looks retro, not like a modern 3D game. It's free on the official site (Steam lists it free too); Transport Fever 2's $39.99 is its regular price and it often goes on sale\n\nComment \"TRAIN\" and I'll DM you the link 🔗\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #gaming #pcgaming #tycoon #freegames #simulation #trains",
+  "dm_pitch": "OpenTTD, the free open-source transport tycoon game 🚂",
+  "thumb": {
+    "big": "FREE",
+    "line1": "Transport Fever",
+    "line2": "alternative"
+  },
+  "format": "story",
+  "topic_arm": "hobby",
+  "slot": 1,
+  "demo": {
+    "images": [
+      "assets/city-airport.png",
+      "assets/steel-mill-rail.png"
+    ]
+  },
+  "beats": [
+    {
+      "say": "There's a free tycoon game where you build a whole transport empire, and nobody talks about it.",
+      "scene": "slam",
+      "text": "Free tycoon game",
+      "accent": "free",
+      "sub": "Transport Fever 2: $39.99",
+      "tone": "neg",
+      "mood": "smug"
+    },
+    {
+      "say": "Wait, a whole empire? For free?",
+      "scene": "character",
+      "text": "A whole empire?! 🚂",
+      "mood": "shock"
+    },
+    {
+      "say": "Transport Fever two costs forty bucks. This one costs nothing.",
+      "scene": "versus",
+      "mood": "point",
+      "select": "nothing"
+    },
+    {
+      "say": "It's called OpenTTD. Lay train tracks, connect cities, and haul passengers and cargo for profit.",
+      "scene": "app",
+      "image": "assets/station-trains.png",
+      "text": "Tracks · cities · cargo",
+      "mood": "excited",
+      "accent": "profit",
+      "select": "tracks"
+    },
+    {
+      "say": "Run trains, buses, ships and planes, all in one network.",
+      "scene": "list",
+      "text": "Run it all",
+      "items": [
+        {
+          "label": "🚂 Trains",
+          "anchor": "trains"
+        },
+        {
+          "label": "🚢 Ships",
+          "anchor": "ships"
+        },
+        {
+          "label": "✈️ Planes",
+          "anchor": "planes"
+        }
+      ],
+      "select": "network"
+    },
+    {
+      "say": "But here's the crazy part.",
+      "scene": "slam",
+      "text": "255 players",
+      "accent": "crazy",
+      "mood": "excited"
+    },
+    {
+      "say": "Up to two hundred and fifty five people can play on one huge map.",
+      "scene": "app",
+      "image": "assets/big-city.png",
+      "text": "Multiplayer, huge maps",
+      "mood": "point",
+      "accent": "huge",
+      "select": "play"
+    },
+    {
+      "say": "It's a forty dollar tycoon game, minus the forty dollars.",
+      "scene": "slam",
+      "text": "$40 → $0",
+      "accent": "minus",
+      "mood": "smug"
+    },
+    {
+      "say": "Comment Train, and I'll send you the link.",
+      "scene": "cta",
+      "mood": "point"
+    }
+  ],
+  "hook_style": "story",
+  "window": "evening",
+  "publish": {
+    "date": "2026-12-20",
+    "time": "18:11"
+  }
+}

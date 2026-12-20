@@ -1,0 +1,29 @@
+{
+  "title": "AirPodsDesktop: free MagicPods alternative",
+  "video": "FINAL.mp4",
+  "thumbnail": "FINAL_thumbnail.png",
+  "repo_url": "https://github.com/SpriteOvO/AirPodsDesktop",
+  "keyword": "PODS",
+  "caption": "MagicPods charges $1.99 to make your AirPods work properly on Windows. AirPodsDesktop does it for free \ud83c\udfa7\n\n\u2705 Battery levels in your tray + animated pop-ups\n\u2705 Ear detection that controls your playback\n\u2705 Low audio latency mode\n\u2705 Light, dark or system theme, no subscription\n\n\ud83d\udcbb Windows 10 (1809+) \u00b7 Windows 11\n\u2139\ufe0f It's still in beta, and the installer isn't signed, so Windows SmartScreen may ask you to click \"Run anyway\". 64-bit Windows only (no ARM). MagicPods' regular price is a one-time $1.99.\n\nComment \"PODS\" and I'll DM you the link \ud83d\udd17\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #airpods #windows #windows11 #productivity #freeapps #techtips",
+  "dm_pitch": "AirPodsDesktop, the free open-source way to make AirPods work on Windows \ud83c\udfa7",
+  "install": "winget install SpriteOvO.AirPodsDesktop",
+  "dm_on_any_comment": true,
+  "follow_gate": true,
+  "slot": 0,
+  "price_source": "https://apps.microsoft.com/store/detail/9P6SKKFKSHKM",
+  "experiment": {
+    "format": "classic",
+    "hook": "price",
+    "topic": "utility",
+    "window": "midday"
+  },
+  "idempotencyKey": "430ac65a-ce79-46ef-b17f-29f72bea01ee",
+  "zernio": {
+    "postId": "6b27926d7e6f71a1199211a3",
+    "status": "scheduled",
+    "scheduledFor": "2026-12-20T11:10:00.000Z",
+    "url": null,
+    "automationId": "6b27926fe17dd60151701ece",
+    "slot": 0
+  }
+}

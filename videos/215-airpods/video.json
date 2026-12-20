@@ -1,0 +1,103 @@
+{
+  "repo": "SpriteOvO/AirPodsDesktop",
+  "name": "AirPodsDesktop",
+  "title": "AirPodsDesktop: free MagicPods alternative",
+  "slot": 0,
+  "keyword": "PODS",
+  "topic_arm": "utility",
+  "paid": {
+    "name": "MagicPods",
+    "price": "$1.99",
+    "per": " one-time",
+    "anchor": "two",
+    "source": "https://apps.microsoft.com/store/detail/9P6SKKFKSHKM"
+  },
+  "icon": "assets/icon.png",
+  "hook": "MagicPods charges you two bucks to make your AirPods work properly on Windows. This app does it for free.",
+  "job": "Makes AirPods work on Windows",
+  "platforms": [
+    "Windows"
+  ],
+  "demo": {
+    "url": "https://raw.githubusercontent.com/SpriteOvO/AirPodsDesktop/main/Assets/Preview-Light.gif",
+    "start": 0
+  },
+  "features": [
+    {
+      "intro": "Finally, AirPods that behave.",
+      "say": "Battery levels sit in your tray, with animated pop-ups.",
+      "images": [
+        "assets/popup-light.png"
+      ],
+      "chips": [
+        {
+          "label": "🔋 Battery in tray",
+          "anchor": "tray"
+        },
+        {
+          "label": "✨ Animated pop-ups",
+          "anchor": "animated"
+        }
+      ]
+    },
+    {
+      "say": "It detects when AirPods go in or out of your ears, and controls playback.",
+      "images": [
+        "assets/popup-dark.png"
+      ],
+      "chips": [
+        {
+          "label": "👂 Ear detection",
+          "anchor": "detects"
+        },
+        {
+          "label": "▶ Playback control",
+          "anchor": "playback"
+        }
+      ]
+    },
+    {
+      "say": "There's a low latency audio mode, plus light and dark themes.",
+      "images": [
+        "assets/popup-light.png",
+        "assets/popup-dark.png"
+      ],
+      "swap_anchor": "dark",
+      "chips": [
+        {
+          "label": "🚀 Low latency",
+          "anchor": "latency"
+        }
+      ]
+    }
+  ],
+  "nolist": [
+    {
+      "say": "No subscription.",
+      "label": "Subscription"
+    },
+    {
+      "say": "No paywall.",
+      "label": "Paywall"
+    },
+    {
+      "say": "No account.",
+      "label": "Account"
+    }
+  ],
+  "install": "winget install SpriteOvO.AirPodsDesktop",
+  "install_url": "https://github.com/SpriteOvO/AirPodsDesktop/releases",
+  "caption": "MagicPods charges $1.99 to make your AirPods work properly on Windows. AirPodsDesktop does it for free 🎧\n\n✅ Battery levels in your tray + animated pop-ups\n✅ Ear detection that controls your playback\n✅ Low audio latency mode\n✅ Light, dark or system theme, no subscription\n\n💻 Windows 10 (1809+) · Windows 11\nℹ️ It's still in beta, and the installer isn't signed, so Windows SmartScreen may ask you to click \"Run anyway\". 64-bit Windows only (no ARM). MagicPods' regular price is a one-time $1.99.\n\nComment \"PODS\" and I'll DM you the link 🔗\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #airpods #windows #windows11 #productivity #freeapps #techtips",
+  "dm_pitch": "AirPodsDesktop, the free open-source way to make AirPods work on Windows 🎧",
+  "thumb": {
+    "big": "FREE",
+    "line1": "MagicPods",
+    "line2": "alternative"
+  },
+  "hook_style": "price",
+  "window": "midday",
+  "publish": {
+    "date": "2026-12-20",
+    "time": "12:10"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "title": "OpenTTD: free Transport Fever 2 alternative",
+  "video": "FINAL.mp4",
+  "thumbnail": "FINAL_thumbnail.png",
+  "repo_url": "https://github.com/OpenTTD/OpenTTD",
+  "keyword": "TRAIN",
+  "caption": "Transport Fever 2 costs $39.99. OpenTTD lets you build a train, bus, ship and plane empire for free \ud83d\ude82\n\n\u2705 Trains, road vehicles, ships and aircraft\n\u2705 Maps up to 4096 x 4096 tiles\n\u2705 Multiplayer with friends, up to 255 players\n\u2705 Free mods and new vehicles downloaded right inside the game\n\u2705 Version 16 just dropped, with trains that drive backwards\n\n\ud83d\udcbb Windows \u00b7 Mac \u00b7 Linux\n\u2139\ufe0f OpenTTD is a remake of the 1995 classic Transport Tycoon Deluxe, so it looks retro, not like a modern 3D game. It's free on the official site (Steam lists it free too); Transport Fever 2's $39.99 is its regular price and it often goes on sale\n\nComment \"TRAIN\" and I'll DM you the link \ud83d\udd17\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #gaming #pcgaming #tycoon #freegames #simulation #trains",
+  "dm_pitch": "OpenTTD, the free open-source transport tycoon game \ud83d\ude82",
+  "install": "brew install --cask openttd",
+  "dm_on_any_comment": true,
+  "follow_gate": true,
+  "slot": 1,
+  "price_source": "https://store.steampowered.com/app/1066780/Transport_Fever_2/",
+  "experiment": {
+    "format": "story",
+    "hook": "story",
+    "topic": "hobby",
+    "window": "evening"
+  },
+  "idempotencyKey": "74e2058a-3310-4ff5-906c-a83f853abe20",
+  "zernio": {
+    "postId": "6b2793b88a267976571f150a",
+    "status": "scheduled",
+    "scheduledFor": "2026-12-20T17:11:00.000Z",
+    "url": null,
+    "automationId": "6b2793b906a8b1ede921a05f",
+    "slot": 1
+  }
+}
