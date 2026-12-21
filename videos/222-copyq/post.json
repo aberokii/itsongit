@@ -1,0 +1,29 @@
+{
+  "title": "CopyQ: free Paste alternative",
+  "video": "FINAL.mp4",
+  "thumbnail": "FINAL_thumbnail.png",
+  "repo_url": "https://github.com/hluk/CopyQ",
+  "keyword": "COPY",
+  "caption": "Paste charges $29.99/year to remember everything you copy. CopyQ does it for free \ud83d\udccb\n\n\u2705 Saves your clipboard history: text, images and more\n\u2705 Search and filter old copies by typing\n\u2705 Organise copies in tabs, with notes and tags\n\u2705 Paste with keyboard shortcuts, from the tray or the window\n\n\ud83d\udcbb Windows \u00b7 Mac \u00b7 Linux\n\u2139\ufe0f CopyQ is plain and utilitarian, but you can customise how it looks. Paste is Mac, iPhone and iPad only, and its $29.99/year is the annual plan (also $3.99/month or $89.99 once). On Mac, the first launch may need a quarantine fix from the README\n\nComment \"COPY\" and I'll DM you the link \ud83d\udd17\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #clipboard #productivity #windows #freeapps #techtips",
+  "dm_pitch": "CopyQ, the free open-source Paste alternative for Windows, Mac and Linux \ud83d\udccb",
+  "install": "winget install hluk.CopyQ",
+  "dm_on_any_comment": true,
+  "follow_gate": true,
+  "slot": 2,
+  "price_source": "https://pasteapp.io/pricing",
+  "experiment": {
+    "format": "story",
+    "hook": "story",
+    "topic": "utility",
+    "window": "night"
+  },
+  "idempotencyKey": "08d075d3-b6d7-4ea5-a06f-24ccc7f7997c",
+  "zernio": {
+    "postId": "6b28ec811b9a78863d96fd8a",
+    "status": "scheduled",
+    "scheduledFor": "2026-12-21T20:02:00.000Z",
+    "url": null,
+    "automationId": "6b28ec82ecb3ff02507e8844",
+    "slot": 2
+  }
+}

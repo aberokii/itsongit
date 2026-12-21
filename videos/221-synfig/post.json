@@ -1,0 +1,29 @@
+{
+  "title": "Synfig: free Adobe Animate alternative",
+  "video": "FINAL.mp4",
+  "thumbnail": "FINAL_thumbnail.png",
+  "repo_url": "https://github.com/synfig/synfig",
+  "keyword": "CARTOON",
+  "caption": "Adobe Animate charges $22.99/month to animate your drawings. Synfig does it for free \ud83c\udfac\n\n\u2705 Vector tweening: set a start and end pose and it fills in the frames\n\u2705 Bones to rig and move your characters\n\u2705 Vector and bitmap artwork in one canvas\n\u2705 No need to draw every frame by hand\n\n\ud83d\udcbb Windows \u00b7 Mac \u00b7 Linux\n\u2139\ufe0f Synfig is a 2D animation tool with its own workflow, so expect a learning curve coming from Adobe. Animate's $22.99/month is the single-app price on the annual plan, billed monthly\n\nComment \"CARTOON\" and I'll DM you the link \ud83d\udd17\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #animation #2danimation #freeapps #animator #motiondesign #techtips",
+  "dm_pitch": "Synfig, the free open-source Adobe Animate alternative \ud83c\udfac",
+  "install": "Download from synfig.org",
+  "dm_on_any_comment": true,
+  "follow_gate": true,
+  "slot": 0,
+  "price_source": "https://www.adobe.com/products/animate.html",
+  "experiment": {
+    "format": "story",
+    "hook": "story",
+    "topic": "hobby",
+    "window": null
+  },
+  "idempotencyKey": "4ee50e66-2782-4ef1-ae08-33efce7ed6bc",
+  "zernio": {
+    "postId": "6b28eaf8f426e701bc81feb2",
+    "status": "scheduled",
+    "scheduledFor": "2026-12-21T10:13:00.000Z",
+    "url": null,
+    "automationId": "6b28eafaee41ec3eafd70a6a",
+    "slot": 0
+  }
+}

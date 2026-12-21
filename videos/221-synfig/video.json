@@ -1,0 +1,123 @@
+{
+  "repo": "synfig/synfig",
+  "name": "Synfig",
+  "title": "Synfig: free Adobe Animate alternative",
+  "slot": 0,
+  "keyword": "CARTOON",
+  "paid": {
+    "name": "Adobe Animate",
+    "price": "$22.99",
+    "per": "/month",
+    "anchor": "twenty",
+    "source": "https://www.adobe.com/products/animate.html"
+  },
+  "icon": "assets/icon.png",
+  "job": "Animates your drawings",
+  "platforms": [
+    "Windows",
+    "Mac",
+    "Linux"
+  ],
+  "install": "Download from synfig.org",
+  "install_url": "https://www.synfig.org",
+  "caption": "Adobe Animate charges $22.99/month to animate your drawings. Synfig does it for free 🎬\n\n✅ Vector tweening: set a start and end pose and it fills in the frames\n✅ Bones to rig and move your characters\n✅ Vector and bitmap artwork in one canvas\n✅ No need to draw every frame by hand\n\n💻 Windows · Mac · Linux\nℹ️ Synfig is a 2D animation tool with its own workflow, so expect a learning curve coming from Adobe. Animate's $22.99/month is the single-app price on the annual plan, billed monthly\n\nComment \"CARTOON\" and I'll DM you the link 🔗\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #animation #2danimation #freeapps #animator #motiondesign #techtips",
+  "dm_pitch": "Synfig, the free open-source Adobe Animate alternative 🎬",
+  "thumb": {
+    "big": "FREE",
+    "line1": "Animate",
+    "line2": "alternative"
+  },
+  "format": "story",
+  "topic_arm": "hobby",
+  "demo": {
+    "images": [
+      "assets/shot-07.png",
+      "assets/shot-10.png"
+    ]
+  },
+  "beats": [
+    {
+      "say": "Adobe Animate: twenty three bucks a month to make cartoons. This app: zero.",
+      "scene": "slam",
+      "text": "Cartoons for $0",
+      "accent": "cartoons",
+      "sub": "Adobe Animate: $22.99/mo",
+      "tone": "neg",
+      "mood": "smug"
+    },
+    {
+      "say": "Wait, real cartoons? For free?",
+      "scene": "character",
+      "text": "Real cartoons?! 😳",
+      "mood": "shock"
+    },
+    {
+      "say": "Adobe wants twenty three a month. Synfig costs nothing.",
+      "scene": "versus",
+      "mood": "point",
+      "select": "nothing"
+    },
+    {
+      "say": "Draw your character once, set a few poses, and it fills in every frame between.",
+      "scene": "app",
+      "image": "assets/shot-07.png",
+      "text": "Poses → frames",
+      "mood": "excited",
+      "accent": "every",
+      "select": "poses"
+    },
+    {
+      "say": "But here's the crazy part.",
+      "scene": "slam",
+      "text": "No frame-by-frame",
+      "accent": "crazy",
+      "mood": "excited"
+    },
+    {
+      "say": "Give it bones, and you move it like a puppet. No redrawing.",
+      "scene": "app",
+      "image": "assets/shot-10.png",
+      "text": "Bones = puppet",
+      "mood": "point",
+      "accent": "puppet",
+      "select": "bones"
+    },
+    {
+      "say": "It runs on Windows, Mac and Linux.",
+      "scene": "list",
+      "text": "Runs everywhere",
+      "items": [
+        {
+          "label": "Windows",
+          "anchor": "windows"
+        },
+        {
+          "label": "Mac",
+          "anchor": "mac"
+        },
+        {
+          "label": "Linux",
+          "anchor": "linux"
+        }
+      ]
+    },
+    {
+      "say": "It's Adobe Animate, minus the monthly bill.",
+      "scene": "slam",
+      "text": "$23 → $0",
+      "accent": "minus",
+      "mood": "smug"
+    },
+    {
+      "say": "Comment Cartoon, and I'll send you the link.",
+      "scene": "cta",
+      "mood": "point"
+    }
+  ],
+  "hook_style": "story",
+  "window": "midday",
+  "publish": {
+    "date": "2026-12-21",
+    "time": "11:13"
+  }
+}

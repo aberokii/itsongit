@@ -1,0 +1,110 @@
+{
+  "repo": "Mahmud0808/TeleDrive",
+  "name": "TeleDrive",
+  "title": "TeleDrive: free Google One alternative",
+  "slot": 1,
+  "keyword": "DRIVE",
+  "paid": {
+    "name": "Google One",
+    "price": "$1.99",
+    "per": "/month",
+    "anchor": "two",
+    "source": "https://one.google.com/about/plans"
+  },
+  "icon": "assets/icon.png",
+  "hook": "Google One charges you two bucks a month to back up your files and photos. This app does it for free.",
+  "job": "Backs up files and photos",
+  "platforms": [
+    "Android",
+    "Windows",
+    "Linux",
+    "Mac"
+  ],
+  "features": [
+    {
+      "say": "It backs up your chosen folders automatically, with no file size limit.",
+      "images": [
+        "https://raw.githubusercontent.com/Mahmud0808/TeleDrive/HEAD/.github/screenshots/1.png",
+        "https://raw.githubusercontent.com/Mahmud0808/TeleDrive/HEAD/.github/screenshots/2.png"
+      ],
+      "swap_anchor": "limit",
+      "chips": [
+        {
+          "label": "🔄 Auto backup",
+          "anchor": "automatically"
+        },
+        {
+          "label": "📦 No size limit",
+          "anchor": "limit"
+        }
+      ]
+    },
+    {
+      "say": "Stream videos and preview photos right inside the app.",
+      "images": [
+        "https://raw.githubusercontent.com/Mahmud0808/TeleDrive/HEAD/.github/screenshots/3.png"
+      ],
+      "chips": [
+        {
+          "label": "▶ Streaming",
+          "anchor": "stream"
+        },
+        {
+          "label": "🖼 Previews",
+          "anchor": "preview"
+        }
+      ]
+    },
+    {
+      "say": "Turn on encryption if you want, and keep separate drives for work and photos.",
+      "images": [
+        "https://raw.githubusercontent.com/Mahmud0808/TeleDrive/HEAD/.github/screenshots/4.png"
+      ],
+      "chips": [
+        {
+          "label": "🔒 Encryption",
+          "anchor": "encryption"
+        },
+        {
+          "label": "🗂 Multiple drives",
+          "anchor": "drives"
+        }
+      ]
+    }
+  ],
+  "nolist": [
+    {
+      "say": "No subscription.",
+      "label": "Subscription"
+    },
+    {
+      "say": "No storage plan.",
+      "label": "Storage plan"
+    },
+    {
+      "say": "No middleman server.",
+      "label": "Server"
+    }
+  ],
+  "install": "Download from GitHub Releases",
+  "caption": "Google One charges $1.99/month for 100 GB of cloud storage. TeleDrive backs up your files and photos for free ☁️\n\n✅ Automatic folder backup, with no file size limit\n✅ Stream videos and preview photos inside the app\n✅ Optional encryption and separate drives for work and photos\n✅ No subscription, no storage plan, no middleman server\n\n💻 Android · Windows · Linux · Mac (Apple Silicon)\nℹ️ You need a Telegram account and your own free Telegram API keys. Your files live in a private Telegram channel, so Telegram's own limits apply. Google's $1.99/month is the 100 GB plan, billed monthly. The Mac build isn't Apple-signed, so first launch needs one Terminal command.\n\nComment \"DRIVE\" and I'll DM you the link 🔗\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #cloudstorage #telegram #googleone #freeapps #android #backup",
+  "dm_pitch": "TeleDrive, the free open-source Google One alternative ☁️",
+  "thumb": {
+    "big": "FREE",
+    "line1": "Google One",
+    "line2": "alternative"
+  },
+  "topic_arm": "subscription",
+  "demo": {
+    "images": [
+      "https://raw.githubusercontent.com/Mahmud0808/TeleDrive/HEAD/.github/screenshots/2.png",
+      "https://raw.githubusercontent.com/Mahmud0808/TeleDrive/HEAD/.github/screenshots/3.png"
+    ]
+  },
+  "hook_style": "price",
+  "window": "evening",
+  "publish": {
+    "date": "2026-12-21",
+    "time": "19:13"
+  }
+}

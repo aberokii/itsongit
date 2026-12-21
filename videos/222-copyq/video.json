@@ -1,0 +1,123 @@
+{
+ "repo": "hluk/CopyQ",
+ "name": "CopyQ",
+ "title": "CopyQ: free Paste alternative",
+ "keyword": "COPY",
+ "paid": {
+  "name": "Paste",
+  "price": "$29.99",
+  "per": "/year",
+  "anchor": "thirty",
+  "source": "https://pasteapp.io/pricing"
+ },
+ "icon": "assets/icon.png",
+ "job": "Saves everything you copy",
+ "platforms": [
+  "Windows",
+  "Mac",
+  "Linux"
+ ],
+ "install": "winget install hluk.CopyQ",
+ "install_url": "https://hluk.github.io/CopyQ/",
+ "caption": "Paste charges $29.99/year to remember everything you copy. CopyQ does it for free 📋\n\n✅ Saves your clipboard history: text, images and more\n✅ Search and filter old copies by typing\n✅ Organise copies in tabs, with notes and tags\n✅ Paste with keyboard shortcuts, from the tray or the window\n\n💻 Windows · Mac · Linux\nℹ️ CopyQ is plain and utilitarian, but you can customise how it looks. Paste is Mac, iPhone and iPad only, and its $29.99/year is the annual plan (also $3.99/month or $89.99 once). On Mac, the first launch may need a quarantine fix from the README\n\nComment \"COPY\" and I'll DM you the link 🔗\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #clipboard #productivity #windows #freeapps #techtips",
+ "dm_pitch": "CopyQ, the free open-source Paste alternative for Windows, Mac and Linux 📋",
+ "thumb": {
+  "big": "FREE",
+  "line1": "Paste",
+  "line2": "alternative"
+ },
+ "format": "story",
+ "topic_arm": "utility",
+ "slot": 2,
+ "demo": {
+  "images": [
+   "assets/show.png",
+   "assets/history.png"
+  ]
+ },
+ "beats": [
+  {
+   "say": "Why pay thirty bucks a year just so your computer remembers what you copied?",
+   "scene": "slam",
+   "text": "$30 a year?",
+   "accent": "remembers",
+   "sub": "Paste: $29.99/year",
+   "tone": "neg",
+   "mood": "shock"
+  },
+  {
+   "say": "Wait, that's a subscription?",
+   "scene": "character",
+   "text": "A subscription?! 😤",
+   "mood": "worried"
+  },
+  {
+   "say": "Paste charges thirty a year. CopyQ costs nothing.",
+   "scene": "versus",
+   "mood": "point",
+   "select": "nothing"
+  },
+  {
+   "say": "It's called CopyQ. It saves everything you copy, text, links and images, in one history.",
+   "scene": "app",
+   "image": "assets/history-pad.png",
+   "text": "Full copy history",
+   "mood": "excited",
+   "accent": "everything",
+   "select": "history"
+  },
+  {
+   "say": "And it gets better.",
+   "scene": "slam",
+   "text": "Type to find it",
+   "accent": "better",
+   "mood": "excited"
+  },
+  {
+   "say": "Just type a word, and that old copy from last week pops right up.",
+   "scene": "app",
+   "image": "assets/tags-pad.png",
+   "text": "Search old copies",
+   "mood": "point",
+   "accent": "week",
+   "select": "type"
+  },
+  {
+   "say": "Sort them into tabs, add notes and tags.",
+   "scene": "list",
+   "text": "Stay organised",
+   "items": [
+    {
+     "label": "🗂 Tabs",
+     "anchor": "tabs"
+    },
+    {
+     "label": "📝 Notes",
+     "anchor": "notes"
+    },
+    {
+     "label": "🏷 Tags",
+     "anchor": "tags"
+    }
+   ]
+  },
+  {
+   "say": "It's Paste, minus the subscription, on Windows, Mac and Linux.",
+   "scene": "slam",
+   "text": "$30 → $0",
+   "accent": "minus",
+   "mood": "smug"
+  },
+  {
+   "say": "Comment Copy, and I'll send you the link.",
+   "scene": "cta",
+   "mood": "point"
+  }
+ ],
+ "hook_style": "story",
+ "window": "night",
+ "publish": {
+  "date": "2026-12-21",
+  "time": "21:02"
+ }
+}

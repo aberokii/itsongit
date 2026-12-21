@@ -216,6 +216,9 @@ The scout (`pipeline/scout.py`) skips these automatically via `data/posted.json`
 | 209 | [Augani/openreel-video](https://github.com/Augani/openreel-video) | 212-openreel | EDIT | published | 2026-12-19T11:50 | https://www.instagram.com/reel/DhIQmmogQGS/ |
 | 210 | [cjpais/Handy](https://github.com/cjpais/Handy) | 213-handy | TYPE | published | 2026-12-19T17:11 | https://www.instagram.com/reel/DhI0vbQBIgT/ |
 | 211 | [Acly/krita-ai-diffusion](https://github.com/Acly/krita-ai-diffusion) | 214-kritaai | ART | published | 2026-12-19T21:06 | https://www.instagram.com/reel/DhJQOQMC8ux/ |
-| 212 | [SpriteOvO/AirPodsDesktop](https://github.com/SpriteOvO/AirPodsDesktop) | 215-airpods | PODS | scheduled | 2026-12-20T11:10 |  |
-| 213 | [OpenTTD/OpenTTD](https://github.com/OpenTTD/OpenTTD) | 216-openttd | TRAIN | scheduled | 2026-12-20T17:11 |  |
-| 214 | [freeplane/freeplane](https://github.com/freeplane/freeplane) | 217-freeplane | MIND | scheduled | 2026-12-20T21:26 |  |
+| 212 | [SpriteOvO/AirPodsDesktop](https://github.com/SpriteOvO/AirPodsDesktop) | 215-airpods | PODS | published | 2026-12-20T11:11 | https://www.instagram.com/reel/DhKw7nYO6Z6/ |
+| 213 | [OpenTTD/OpenTTD](https://github.com/OpenTTD/OpenTTD) | 216-openttd | TRAIN | published | 2026-12-20T17:12 | https://www.instagram.com/reel/DhLaQT_ydwf/ |
+| 214 | [freeplane/freeplane](https://github.com/freeplane/freeplane) | 217-freeplane | MIND | published | 2026-12-20T21:28 | https://www.instagram.com/reel/DhL3gbmBJnO/ |
+| 215 | [Mahmud0808/TeleDrive](https://github.com/Mahmud0808/TeleDrive) | 219-teledrive | DRIVE | scheduled | 2026-12-21T18:13 |  |
+| 216 | [synfig/synfig](https://github.com/synfig/synfig) | 221-synfig | CARTOON | scheduled | 2026-12-21T10:13 |  |
+| 217 | [hluk/CopyQ](https://github.com/hluk/CopyQ) | 222-copyq | COPY | scheduled | 2026-12-21T20:02 |  |
