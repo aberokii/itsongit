@@ -1,0 +1,120 @@
+{
+  "repo": "deepskystacker/DSS",
+  "name": "DeepSkyStacker",
+  "title": "DeepSkyStacker: free PixInsight alternative for stacking",
+  "slot": 2,
+  "keyword": "NIGHT",
+  "topic_arm": "hobby",
+  "paid": {
+    "name": "PixInsight",
+    "price": "€300",
+    "per": "",
+    "anchor": "three",
+    "source": "https://pixinsight.com/buy/index.html"
+  },
+  "icon": "assets/icon.png",
+  "hook": "PixInsight charges you three hundred euros to turn your night-sky photos into one sharp image. This app does it for free.",
+  "job": "Stacks your night sky photos",
+  "platforms": [
+    "Windows",
+    "Mac",
+    "Linux"
+  ],
+  "demo": {
+    "images": [
+      "https://raw.githubusercontent.com/deepskystacker/DSS/master/Help/images/english/RegisteringStackingTab.jpg",
+      "assets/m81-result.png"
+    ]
+  },
+  "features": [
+    {
+      "intro": "One night photo looks grainy.",
+      "say": "Stack thirty two of them, and the noise melts away.",
+      "images": [
+        "https://raw.githubusercontent.com/deepskystacker/DSS/master/Help/images/Theory/Stack_1.jpg",
+        "https://raw.githubusercontent.com/deepskystacker/DSS/master/Help/images/Theory/Stack_32.jpg"
+      ],
+      "swap_anchor": "thirty",
+      "chips": [
+        {
+          "label": "📸 32 photos",
+          "anchor": "thirty"
+        },
+        {
+          "label": "✨ Less noise",
+          "anchor": "noise"
+        }
+      ]
+    },
+    {
+      "say": "Drop in your shots. It finds the stars, lines them up, and stacks them.",
+      "images": [
+        "https://raw.githubusercontent.com/deepskystacker/DSS/master/Help/images/english/RegisteringStackingTab.jpg"
+      ],
+      "chips": [
+        {
+          "label": "⭐ Finds stars",
+          "anchor": "stars"
+        },
+        {
+          "label": "🎯 Aligns",
+          "anchor": "lines"
+        },
+        {
+          "label": "📚 Stacks",
+          "anchor": "stacks"
+        }
+      ]
+    },
+    {
+      "say": "Add dark and flat frames to clean up even faint galaxies.",
+      "images": [
+        "https://raw.githubusercontent.com/deepskystacker/DSS/master/Help/images/english/StackingSettings.jpg",
+        "assets/m81-result.png"
+      ],
+      "swap_anchor": "galaxies",
+      "chips": [
+        {
+          "label": "Darks",
+          "anchor": "dark"
+        },
+        {
+          "label": "Flats",
+          "anchor": "flat"
+        },
+        {
+          "label": "🌌 Galaxies",
+          "anchor": "galaxies"
+        }
+      ]
+    }
+  ],
+  "nolist": [
+    {
+      "say": "No subscription.",
+      "label": "Subscription"
+    },
+    {
+      "say": "No ads.",
+      "label": "Ads"
+    },
+    {
+      "say": "No account.",
+      "label": "Account"
+    }
+  ],
+  "install": "Download from GitHub Releases",
+  "caption": "PixInsight charges €300 to turn your night-sky photos into one sharp image. DeepSkyStacker stacks them for free 🌌\n\n✅ Finds the stars, aligns and stacks your shots\n✅ Uses dark, flat and bias frames to clean them up\n✅ Reads RAW files from most DSLRs\n✅ Comet stacking and a live stacking mode\n\n💻 Windows · Mac · Linux\nℹ️ PixInsight does much more processing; this is mainly for stacking, so finish your edit in a photo editor. Windows needs 64-bit Windows 10 or newer, and Mac may ask you to allow the installer in System Settings.\n\nComment \"NIGHT\" and I'll DM you the link 🔗\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #astrophotography #astronomy #nightsky #milkyway #stargazing #freeapps",
+  "dm_pitch": "DeepSkyStacker, the free open-source app that stacks your night sky photos 🌌",
+  "thumb": {
+    "big": "FREE",
+    "line1": "PixInsight",
+    "line2": "alternative"
+  },
+  "hook_style": "price",
+  "window": "night",
+  "publish": {
+    "date": "2026-12-22",
+    "time": "22:11"
+  }
+}

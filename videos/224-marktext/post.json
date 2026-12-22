@@ -1,0 +1,29 @@
+{
+  "title": "MarkText: free Typora alternative",
+  "video": "FINAL.mp4",
+  "thumbnail": "FINAL_thumbnail.png",
+  "repo_url": "https://github.com/marktext/marktext",
+  "keyword": "WRITE",
+  "caption": "Typora costs $14.99 for a clean Markdown editor. MarkText formats your notes as you type, for $0 \u270d\ufe0f\n\n\u2705 Live preview: your text is formatted as you type\n\u2705 Tables, code blocks and math equations\n\u2705 Light and dark themes, plus focus and typewriter modes\n\u2705 Paste images and export to PDF or HTML\n\n\ud83d\udcbb Windows \u00b7 Mac \u00b7 Linux\n\u2139\ufe0f The Mac build is unsigned, so the first launch needs one extra step (it's in the release notes). Typora's $14.99 is a one-time price before tax\n\nComment \"WRITE\" and I'll DM you the link \ud83d\udd17\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #markdown #writing #notetaking #productivity #freeapps #techtips",
+  "dm_pitch": "MarkText, the free open-source Typora alternative for Windows, Mac and Linux \u270d\ufe0f",
+  "install": "Download from GitHub Releases",
+  "dm_on_any_comment": true,
+  "follow_gate": true,
+  "slot": 1,
+  "price_source": "https://store.typora.io/",
+  "experiment": {
+    "format": "story",
+    "hook": "story",
+    "topic": "utility",
+    "window": "evening"
+  },
+  "idempotencyKey": "5ea62559-500b-4dbb-9e81-04731ef90541",
+  "zernio": {
+    "postId": "6b2a4157541b6dfa05d00c28",
+    "status": "scheduled",
+    "scheduledFor": "2026-12-22T17:10:00.000Z",
+    "url": null,
+    "automationId": "6b2a415935900f17ca4678ad",
+    "slot": 1
+  }
+}

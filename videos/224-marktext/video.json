@@ -1,0 +1,123 @@
+{
+  "repo": "marktext/marktext",
+  "name": "MarkText",
+  "title": "MarkText: free Typora alternative",
+  "slot": 1,
+  "keyword": "WRITE",
+  "paid": {
+    "name": "Typora",
+    "price": "$14.99",
+    "per": "",
+    "anchor": "fifteen",
+    "source": "https://store.typora.io/"
+  },
+  "icon": "https://raw.githubusercontent.com/marktext/marktext/develop/packages/desktop/build/icons/512x512/marktext.png",
+  "job": "Formats your notes as you type",
+  "platforms": [
+    "Windows",
+    "Mac",
+    "Linux"
+  ],
+  "install": "Download from GitHub Releases",
+  "install_url": "https://marktext.me/",
+  "caption": "Typora costs $14.99 for a clean Markdown editor. MarkText formats your notes as you type, for $0 ✍️\n\n✅ Live preview: your text is formatted as you type\n✅ Tables, code blocks and math equations\n✅ Light and dark themes, plus focus and typewriter modes\n✅ Paste images and export to PDF or HTML\n\n💻 Windows · Mac · Linux\nℹ️ The Mac build is unsigned, so the first launch needs one extra step (it's in the release notes). Typora's $14.99 is a one-time price before tax\n\nComment \"WRITE\" and I'll DM you the link 🔗\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #markdown #writing #notetaking #productivity #freeapps #techtips",
+  "dm_pitch": "MarkText, the free open-source Typora alternative for Windows, Mac and Linux ✍️",
+  "thumb": {
+    "big": "FREE",
+    "line1": "Typora",
+    "line2": "alternative"
+  },
+  "topic_arm": "utility",
+  "format": "story",
+  "demo": {
+    "images": [
+      "assets/editor.png",
+      "assets/dracula.png"
+    ]
+  },
+  "beats": [
+    {
+      "say": "Hundreds of strangers on the internet rebuilt Typora. For free.",
+      "scene": "slam",
+      "text": "Typora: $15",
+      "accent": "free",
+      "sub": "This one: $0",
+      "tone": "neg",
+      "mood": "shock"
+    },
+    {
+      "say": "Wait, notes that format themselves?",
+      "scene": "character",
+      "text": "Wait, it's free?! 😳",
+      "mood": "shock"
+    },
+    {
+      "say": "Typora charges fifteen bucks. MarkText costs nothing.",
+      "scene": "versus",
+      "mood": "point",
+      "select": "nothing"
+    },
+    {
+      "say": "You type, and it formats on the spot. Headings, tables, code, even math.",
+      "scene": "app",
+      "image": "assets/editor.png",
+      "text": "Formats as you type",
+      "mood": "excited",
+      "accent": "spot",
+      "select": "tables"
+    },
+    {
+      "say": "And it gets better.",
+      "scene": "slam",
+      "text": "It gets better",
+      "accent": "better",
+      "mood": "excited"
+    },
+    {
+      "say": "Pick a light or dark theme, then switch on focus mode when you need quiet.",
+      "scene": "app",
+      "image": "assets/dracula.png",
+      "text": "Themes + focus mode",
+      "mood": "point",
+      "accent": "quiet",
+      "select": "focus"
+    },
+    {
+      "say": "Paste in pictures, then export to PDF or a web page.",
+      "scene": "list",
+      "text": "Then share it",
+      "items": [
+        {
+          "label": "🖼 Pictures",
+          "anchor": "pictures"
+        },
+        {
+          "label": "📄 PDF",
+          "anchor": "pdf"
+        },
+        {
+          "label": "🌐 Web page",
+          "anchor": "web"
+        }
+      ]
+    },
+    {
+      "say": "It's Typora, minus the price tag, on Windows, Mac and Linux.",
+      "scene": "slam",
+      "text": "$15 → $0",
+      "accent": "minus",
+      "mood": "smug"
+    },
+    {
+      "say": "Comment Write, and I'll send you the link.",
+      "scene": "cta",
+      "mood": "point"
+    }
+  ],
+  "hook_style": "story",
+  "window": "evening",
+  "publish": {
+    "date": "2026-12-22",
+    "time": "18:10"
+  }
+}

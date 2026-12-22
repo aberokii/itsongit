@@ -1,0 +1,29 @@
+{
+  "title": "REAL Video Enhancer: free Topaz Video alternative",
+  "video": "FINAL.mp4",
+  "thumbnail": "FINAL_thumbnail.png",
+  "repo_url": "https://github.com/TNTwise/REAL-Video-Enhancer",
+  "keyword": "ENHANCE",
+  "caption": "Topaz Video charges $299/year to upscale blurry videos. REAL Video Enhancer does it for free \ud83c\udfac\n\n\u2705 Upscales videos to a higher resolution\n\u2705 Adds in-between frames for smoother motion\n\u2705 Denoise and decompression models, plus a live preview\n\u2705 No subscription, no cloud credits\n\n\ud83d\udcbb Windows \u00b7 Mac \u00b7 Linux\n\u2139\ufe0f You need a Vulkan-capable graphics card with 4 GB of video memory, and Windows may flag it as a trojan (the developer says it's a false positive). Mac support is limited, and the first launch needs one Terminal command from the release notes.\n\nComment \"ENHANCE\" and I'll DM you the link \ud83d\udd17\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #videoediting #upscaling #topaz #freeapps #videoquality #techtips",
+  "dm_pitch": "REAL Video Enhancer, the free open-source Topaz Video alternative \ud83c\udfac",
+  "install": "Download from GitHub Releases",
+  "dm_on_any_comment": true,
+  "follow_gate": true,
+  "slot": 0,
+  "price_source": "https://www.topazlabs.com/pricing",
+  "experiment": {
+    "format": "classic",
+    "hook": "demo",
+    "topic": "subscription",
+    "window": "midday"
+  },
+  "idempotencyKey": "2bd10ad7-63e9-4e80-baf0-67e1ae95eb87",
+  "zernio": {
+    "postId": "6b2a40c97db83120df3d6d38",
+    "status": "scheduled",
+    "scheduledFor": "2026-12-22T10:06:00.000Z",
+    "url": null,
+    "automationId": "6b2a40cbce8a83bb1a345ce9",
+    "slot": 0
+  }
+}

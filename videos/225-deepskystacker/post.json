@@ -1,0 +1,29 @@
+{
+  "title": "DeepSkyStacker: free PixInsight alternative for stacking",
+  "video": "FINAL.mp4",
+  "thumbnail": "FINAL_thumbnail.png",
+  "repo_url": "https://github.com/deepskystacker/DSS",
+  "keyword": "NIGHT",
+  "caption": "PixInsight charges \u20ac300 to turn your night-sky photos into one sharp image. DeepSkyStacker stacks them for free \ud83c\udf0c\n\n\u2705 Finds the stars, aligns and stacks your shots\n\u2705 Uses dark, flat and bias frames to clean them up\n\u2705 Reads RAW files from most DSLRs\n\u2705 Comet stacking and a live stacking mode\n\n\ud83d\udcbb Windows \u00b7 Mac \u00b7 Linux\n\u2139\ufe0f PixInsight does much more processing; this is mainly for stacking, so finish your edit in a photo editor. Windows needs 64-bit Windows 10 or newer, and Mac may ask you to allow the installer in System Settings.\n\nComment \"NIGHT\" and I'll DM you the link \ud83d\udd17\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #astrophotography #astronomy #nightsky #milkyway #stargazing #freeapps",
+  "dm_pitch": "DeepSkyStacker, the free open-source app that stacks your night sky photos \ud83c\udf0c",
+  "install": "Download from GitHub Releases",
+  "dm_on_any_comment": true,
+  "follow_gate": true,
+  "slot": 2,
+  "price_source": "https://pixinsight.com/buy/index.html",
+  "experiment": {
+    "format": "classic",
+    "hook": "price",
+    "topic": "hobby",
+    "window": "night"
+  },
+  "idempotencyKey": "2aeba8e5-9a6d-4827-a9c3-2771f058c3c5",
+  "zernio": {
+    "postId": "6b2a427ec986ecbaf0d2068b",
+    "status": "scheduled",
+    "scheduledFor": "2026-12-22T21:11:00.000Z",
+    "url": null,
+    "automationId": "6b2a42803101cc3549ea91d4",
+    "slot": 2
+  }
+}

@@ -1,0 +1,106 @@
+{
+ "repo": "TNTwise/REAL-Video-Enhancer",
+ "name": "REAL Video Enhancer",
+ "title": "REAL Video Enhancer: free Topaz Video alternative",
+ "slot": 0,
+ "keyword": "ENHANCE",
+ "topic_arm": "subscription",
+ "paid": {
+  "name": "Topaz Video",
+  "price": "$299",
+  "per": "/year",
+  "anchor": "two",
+  "source": "https://www.topazlabs.com/pricing"
+ },
+ "icon": "https://dl.flathub.org/media/io/github/tntwise.REAL-Video-Enhancer/972a9e0d23f88ce961e446253672af12/icons/128x128@2/io.github.tntwise.REAL-Video-Enhancer.png",
+ "hook": "Topaz charges you two hundred ninety nine dollars a year to upscale blurry videos. This app does it for free.",
+ "job": "Upscales and smooths videos",
+ "platforms": [
+  "Windows",
+  "Mac",
+  "Linux"
+ ],
+ "demo": {
+  "images": [
+   "assets/render.png",
+   "assets/preview.png"
+  ]
+ },
+ "features": [
+  {
+   "intro": "Got old, choppy clips?",
+   "say": "It adds new frames so motion looks smooth, and upscales them to a higher resolution.",
+   "images": [
+    "assets/render.png",
+    "assets/stats.png"
+   ],
+   "swap_anchor": "upscales",
+   "chips": [
+    {
+     "label": "🎞 More frames",
+     "anchor": "frames"
+    },
+    {
+     "label": "🔍 Upscaling",
+     "anchor": "resolution"
+    }
+   ]
+  },
+  {
+   "say": "It can also clean up noise and compression mess.",
+   "images": [
+    "assets/options.png"
+   ],
+   "chips": [
+    {
+     "label": "✨ Denoise",
+     "anchor": "noise"
+    },
+    {
+     "label": "🧹 Decompress",
+     "anchor": "compression"
+    }
+   ]
+  },
+  {
+   "say": "A live preview shows the latest finished frame.",
+   "images": [
+    "assets/preview.png"
+   ],
+   "chips": [
+    {
+     "label": "👀 Live preview",
+     "anchor": "preview"
+    }
+   ]
+  }
+ ],
+ "nolist": [
+  {
+   "say": "No subscription.",
+   "label": "Subscription"
+  },
+  {
+   "say": "No cloud credits.",
+   "label": "Cloud credits"
+  },
+  {
+   "say": "No paid tier.",
+   "label": "Paid tier"
+  }
+ ],
+ "install": "Download from GitHub Releases",
+ "caption": "Topaz Video charges $299/year to upscale blurry videos. REAL Video Enhancer does it for free 🎬\n\n✅ Upscales videos to a higher resolution\n✅ Adds in-between frames for smoother motion\n✅ Denoise and decompression models, plus a live preview\n✅ No subscription, no cloud credits\n\n💻 Windows · Mac · Linux\nℹ️ You need a Vulkan-capable graphics card with 4 GB of video memory, and Windows may flag it as a trojan (the developer says it's a false positive). Mac support is limited, and the first launch needs one Terminal command from the release notes.\n\nComment \"ENHANCE\" and I'll DM you the link 🔗\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #videoediting #upscaling #topaz #freeapps #videoquality #techtips",
+ "dm_pitch": "REAL Video Enhancer, the free open-source Topaz Video alternative 🎬",
+ "thumb": {
+  "big": "FREE",
+  "line1": "Topaz Video",
+  "line2": "alternative"
+ },
+ "hook_style": "demo",
+ "window": "midday",
+ "publish": {
+  "date": "2026-12-22",
+  "time": "11:06"
+ }
+}

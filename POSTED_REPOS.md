@@ -219,6 +219,9 @@ The scout (`pipeline/scout.py`) skips these automatically via `data/posted.json`
 | 212 | [SpriteOvO/AirPodsDesktop](https://github.com/SpriteOvO/AirPodsDesktop) | 215-airpods | PODS | published | 2026-12-20T11:11 | https://www.instagram.com/reel/DhKw7nYO6Z6/ |
 | 213 | [OpenTTD/OpenTTD](https://github.com/OpenTTD/OpenTTD) | 216-openttd | TRAIN | published | 2026-12-20T17:12 | https://www.instagram.com/reel/DhLaQT_ydwf/ |
 | 214 | [freeplane/freeplane](https://github.com/freeplane/freeplane) | 217-freeplane | MIND | published | 2026-12-20T21:28 | https://www.instagram.com/reel/DhL3gbmBJnO/ |
-| 215 | [Mahmud0808/TeleDrive](https://github.com/Mahmud0808/TeleDrive) | 219-teledrive | DRIVE | scheduled | 2026-12-21T18:13 |  |
-| 216 | [synfig/synfig](https://github.com/synfig/synfig) | 221-synfig | CARTOON | scheduled | 2026-12-21T10:13 |  |
-| 217 | [hluk/CopyQ](https://github.com/hluk/CopyQ) | 222-copyq | COPY | scheduled | 2026-12-21T20:02 |  |
+| 215 | [Mahmud0808/TeleDrive](https://github.com/Mahmud0808/TeleDrive) | 219-teledrive | DRIVE | published | 2026-12-21T18:14 | https://www.instagram.com/reel/DhOGJRSIFr-/ |
+| 216 | [synfig/synfig](https://github.com/synfig/synfig) | 221-synfig | CARTOON | published | 2026-12-21T10:14 | https://www.instagram.com/reel/DhNPNc0SqFP/ |
+| 217 | [hluk/CopyQ](https://github.com/hluk/CopyQ) | 222-copyq | COPY | published | 2026-12-21T20:03 | https://www.instagram.com/reel/DhOSoHagpKx/ |
+| 218 | [TNTwise/REAL-Video-Enhancer](https://github.com/TNTwise/REAL-Video-Enhancer) | 223-realvideo | ENHANCE | scheduled | 2026-12-22T10:06 |  |
+| 219 | [marktext/marktext](https://github.com/marktext/marktext) | 224-marktext | WRITE | scheduled | 2026-12-22T17:10 |  |
+| 220 | [deepskystacker/DSS](https://github.com/deepskystacker/DSS) | 225-deepskystacker | NIGHT | scheduled | 2026-12-22T21:11 |  |
