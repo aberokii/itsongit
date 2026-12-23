@@ -1,0 +1,29 @@
+{
+  "title": "Pioneer: free Elite Dangerous alternative",
+  "video": "FINAL.mp4",
+  "thumbnail": "FINAL_thumbnail.png",
+  "repo_url": "https://github.com/pioneerspacesim/pioneer",
+  "keyword": "GALAXY",
+  "caption": "Elite Dangerous charges you $19.99 to fly your own spaceship. Pioneer does it for free \ud83d\ude80\n\n\u2705 Explore millions of star systems\n\u2705 Land on planets and fly past gas giants\n\u2705 Trade, run missions for factions, or turn pirate\n\u2705 No subscription, no ads, no account\n\n\ud83d\udcbb Windows \u00b7 Linux\n\u2139\ufe0f It's a community project still in development, with simpler graphics than Elite Dangerous, single player only, and there's no official Mac build in the latest release. Elite's $19.99 is its regular Steam price (it's often on sale).\n\nComment \"GALAXY\" and I'll DM you the link \ud83d\udd17\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #spacegame #spacesim #pcgaming #linuxgaming #freegames #space",
+  "dm_pitch": "Pioneer, the free open-source space game where you fly and trade across a galaxy \ud83d\ude80",
+  "install": "Download from GitHub Releases",
+  "dm_on_any_comment": true,
+  "follow_gate": true,
+  "slot": 1,
+  "price_source": "https://store.steampowered.com/app/359320/",
+  "experiment": {
+    "format": "classic",
+    "hook": "demo",
+    "topic": "hobby",
+    "window": "evening"
+  },
+  "idempotencyKey": "59343cde-860c-4635-a32e-4b60f27c2358",
+  "zernio": {
+    "postId": "6b2b92ba8642a8600960f4f4",
+    "status": "scheduled",
+    "scheduledFor": "2026-12-23T17:10:00.000Z",
+    "url": null,
+    "automationId": "6b2b92bc348e23a160f1bbee",
+    "slot": 1
+  }
+}

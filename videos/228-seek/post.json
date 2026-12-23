@@ -1,0 +1,29 @@
+{
+  "title": "Seek: free PictureThis alternative",
+  "video": "FINAL.mp4",
+  "thumbnail": "FINAL_thumbnail.png",
+  "repo_url": "https://github.com/inaturalist/SeekReactNative",
+  "keyword": "PLANT",
+  "caption": "PictureThis Premium is $39.99 a year. Seek names plants through your camera for $0 \ud83c\udf3f\n\n\u2705 Point your camera at plants, animals and mushrooms to identify them\n\u2705 Live identification works without internet\n\u2705 No account needed, designed to be safe for kids\n\u2705 Earn badges and join challenges as you spot new species\n\n\ud83d\udcf1 iPhone \u00b7 Android\n\u2139\ufe0f Seek tells you what it is, not how to care for it or what's making it sick. It can miss, so never eat a plant or mushroom based on an app\n\nComment \"PLANT\" and I'll DM you the link \ud83d\udd17\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #plantidentification #plants #nature #hiking #gardening #freeapps #techtips",
+  "dm_pitch": "Seek by iNaturalist, the free plant and animal identifier for iPhone and Android \ud83c\udf3f",
+  "install": "Download from the App Store or Google Play",
+  "dm_on_any_comment": true,
+  "follow_gate": true,
+  "slot": 2,
+  "price_source": "https://apps.apple.com/us/app/picturethis-plant-identifier/id1252497129",
+  "experiment": {
+    "format": "story",
+    "hook": "story",
+    "topic": "subscription",
+    "window": "night"
+  },
+  "idempotencyKey": "6af6ce3c-ca68-4825-8e6a-68212dc6969c",
+  "zernio": {
+    "postId": "6b2b93d37e088c0de5dd0869",
+    "status": "scheduled",
+    "scheduledFor": "2026-12-23T20:08:00.000Z",
+    "url": null,
+    "automationId": "6b2b93d6b492c2ef740f7ac9",
+    "slot": 2
+  }
+}

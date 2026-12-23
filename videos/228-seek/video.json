@@ -1,0 +1,138 @@
+{
+  "repo": "inaturalist/SeekReactNative",
+  "name": "Seek",
+  "title": "Seek: free PictureThis alternative",
+  "slot": 2,
+  "keyword": "PLANT",
+  "paid": {
+    "name": "PictureThis Premium",
+    "price": "$39.99",
+    "per": "/year",
+    "anchor": "forty",
+    "source": "https://apps.apple.com/us/app/picturethis-plant-identifier/id1252497129"
+  },
+  "icon": "assets/icon.png",
+  "job": "Names any plant you point at",
+  "platforms": [
+    "iPhone",
+    "Android"
+  ],
+  "install": "Download from the App Store or Google Play",
+  "install_url": "https://www.inaturalist.org/pages/seek_app",
+  "caption": "PictureThis Premium is $39.99 a year. Seek names plants through your camera for $0 🌿\n\n✅ Point your camera at plants, animals and mushrooms to identify them\n✅ Live identification works without internet\n✅ No account needed, designed to be safe for kids\n✅ Earn badges and join challenges as you spot new species\n\n📱 iPhone · Android\nℹ️ Seek tells you what it is, not how to care for it or what's making it sick. It can miss, so never eat a plant or mushroom based on an app\n\nComment \"PLANT\" and I'll DM you the link 🔗\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #plantidentification #plants #nature #hiking #gardening #freeapps #techtips",
+  "dm_pitch": "Seek by iNaturalist, the free plant and animal identifier for iPhone and Android 🌿",
+  "thumb": {
+    "big": "FREE",
+    "line1": "PictureThis",
+    "line2": "alternative"
+  },
+  "topic_arm": "subscription",
+  "format": "story",
+  "demo": {
+    "images": [
+      "assets/camera.png",
+      "assets/species.png"
+    ]
+  },
+  "_facts": [
+    "Seek is made by iNaturalist, a not-for-profit organization.",
+    "Point the Seek Camera at living things to identify plants, animals and fungi.",
+    "The identification appears in real time on screen.",
+    "The app does not require an internet connection to work (live ID; species info pages need internet).",
+    "No account or registration is required; signing in with iNaturalist is optional.",
+    "Without logging in, no personally identifiable information is collected.",
+    "Your precise location is never stored in the app or sent to iNaturalist unless you sign in and submit observations.",
+    "Designed to be safe for children and pitched as a family app.",
+    "You earn badges for observing different types of species, from birds to fungi.",
+    "There are monthly observation challenges.",
+    "It shows species commonly recorded in your area.",
+    "Its image recognition is trained on observations identified by the iNaturalist community.",
+    "Free on iPhone and Android, with no in-app purchases listed on Google Play."
+  ],
+  "_stars": 211,
+  "beats": [
+    {
+      "say": "You're paying forty dollars a year to name a flower, and there's a free app for it.",
+      "scene": "slam",
+      "text": "$40 a year",
+      "accent": "free",
+      "sub": "to name a plant",
+      "tone": "neg",
+      "mood": "shock"
+    },
+    {
+      "say": "Wait. You just point your phone at it?",
+      "scene": "character",
+      "text": "Just point your phone? 📱",
+      "mood": "excited"
+    },
+    {
+      "say": "PictureThis charges forty bucks a year. Seek costs nothing.",
+      "scene": "versus",
+      "mood": "point",
+      "select": "nothing"
+    },
+    {
+      "say": "Point your camera at a flower, bug or mushroom. It names it live.",
+      "scene": "app",
+      "image": "assets/camera.png",
+      "text": "Names it live",
+      "mood": "excited",
+      "accent": "live",
+      "select": "camera"
+    },
+    {
+      "say": "And here's the crazy part.",
+      "scene": "character",
+      "text": "Wait for it 👀",
+      "mood": "smug"
+    },
+    {
+      "say": "It works without internet, without an account, and it's safe for kids.",
+      "scene": "list",
+      "text": "No strings",
+      "items": [
+        {
+          "label": "📶 No internet needed",
+          "anchor": "internet"
+        },
+        {
+          "label": "👤 No account",
+          "anchor": "account"
+        },
+        {
+          "label": "🧒 Safe for kids",
+          "anchor": "kids"
+        }
+      ],
+      "mood": "point"
+    },
+    {
+      "say": "Spot new species, and you earn badges and monthly challenges.",
+      "scene": "app",
+      "image": "assets/badges.png",
+      "text": "Badges + challenges",
+      "mood": "excited",
+      "accent": "earn",
+      "select": "badges"
+    },
+    {
+      "say": "It's PictureThis, minus the subscription, from a nonprofit.",
+      "scene": "slam",
+      "text": "$40 → $0",
+      "accent": "minus",
+      "mood": "smug"
+    },
+    {
+      "say": "Comment Plant, and I'll send you the link.",
+      "scene": "cta",
+      "mood": "point"
+    }
+  ],
+  "hook_style": "story",
+  "window": "night",
+  "publish": {
+    "date": "2026-12-23",
+    "time": "21:08"
+  }
+}

@@ -222,6 +222,9 @@ The scout (`pipeline/scout.py`) skips these automatically via `data/posted.json`
 | 215 | [Mahmud0808/TeleDrive](https://github.com/Mahmud0808/TeleDrive) | 219-teledrive | DRIVE | published | 2026-12-21T18:14 | https://www.instagram.com/reel/DhOGJRSIFr-/ |
 | 216 | [synfig/synfig](https://github.com/synfig/synfig) | 221-synfig | CARTOON | published | 2026-12-21T10:14 | https://www.instagram.com/reel/DhNPNc0SqFP/ |
 | 217 | [hluk/CopyQ](https://github.com/hluk/CopyQ) | 222-copyq | COPY | published | 2026-12-21T20:03 | https://www.instagram.com/reel/DhOSoHagpKx/ |
-| 218 | [TNTwise/REAL-Video-Enhancer](https://github.com/TNTwise/REAL-Video-Enhancer) | 223-realvideo | ENHANCE | scheduled | 2026-12-22T10:06 |  |
-| 219 | [marktext/marktext](https://github.com/marktext/marktext) | 224-marktext | WRITE | scheduled | 2026-12-22T17:10 |  |
-| 220 | [deepskystacker/DSS](https://github.com/deepskystacker/DSS) | 225-deepskystacker | NIGHT | scheduled | 2026-12-22T21:11 |  |
+| 218 | [TNTwise/REAL-Video-Enhancer](https://github.com/TNTwise/REAL-Video-Enhancer) | 223-realvideo | ENHANCE | published | 2026-12-22T10:08 | https://www.instagram.com/reel/DhPzTfuI42e/ |
+| 219 | [marktext/marktext](https://github.com/marktext/marktext) | 224-marktext | WRITE | published | 2026-12-22T17:12 | https://www.instagram.com/reel/DhQjxXNh9_B/ |
+| 220 | [deepskystacker/DSS](https://github.com/deepskystacker/DSS) | 225-deepskystacker | NIGHT | published | 2026-12-22T21:13 | https://www.instagram.com/reel/DhQ_Z1oSVKH/ |
+| 221 | [qbittorrent/qBittorrent](https://github.com/qbittorrent/qBittorrent) | 226-qbittorrent | TORRENT | scheduled | 2026-12-23T10:49 |  |
+| 222 | [pioneerspacesim/pioneer](https://github.com/pioneerspacesim/pioneer) | 227-pioneer | GALAXY | scheduled | 2026-12-23T17:10 |  |
+| 223 | [inaturalist/SeekReactNative](https://github.com/inaturalist/SeekReactNative) | 228-seek | PLANT | scheduled | 2026-12-23T20:08 |  |

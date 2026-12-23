@@ -1,0 +1,29 @@
+{
+  "title": "qBittorrent: free uTorrent alternative",
+  "video": "FINAL.mp4",
+  "thumbnail": "FINAL_thumbnail.png",
+  "repo_url": "https://github.com/qbittorrent/qBittorrent",
+  "keyword": "TORRENT",
+  "caption": "uTorrent charges $6.95/year just to remove its ads. qBittorrent has no ads at all, for $0 \u2b07\ufe0f\n\n\u2705 Looks and works like uTorrent, minus the ads\n\u2705 Built-in search, plus automatic downloads from RSS feeds\n\u2705 Download in order, so you can start on a file before it's done\n\u2705 Speed scheduler, remote control from a browser, about 70 languages\n\n\ud83d\udcbb Windows \u00b7 Mac \u00b7 Linux\n\u2139\ufe0f It's a torrent client, so only download things you have the right to. uTorrent's $6.95/year is its Ad-Free plan (Pro is $19.95/year)\n\nComment \"TORRENT\" and I'll DM you the link \ud83d\udd17\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #qbittorrent #freeapps #windows #mac #linux #techtips",
+  "dm_pitch": "qBittorrent, the free open-source uTorrent alternative with zero ads \u2b07\ufe0f",
+  "install": "Download from qbittorrent.org",
+  "dm_on_any_comment": true,
+  "follow_gate": true,
+  "slot": 0,
+  "price_source": "https://www.utorrent.com/desktop/compare/",
+  "experiment": {
+    "format": "story",
+    "hook": "story",
+    "topic": "utility",
+    "window": "midday"
+  },
+  "idempotencyKey": "f371faf7-110c-481f-afb3-535005a6bf2b",
+  "zernio": {
+    "postId": "6b2b8f914439a5fce3241dd8",
+    "status": "scheduled",
+    "scheduledFor": "2026-12-23T10:49:00.000Z",
+    "url": null,
+    "automationId": "6b2b8f93c78ac56d9c1ce64b",
+    "slot": 0
+  }
+}

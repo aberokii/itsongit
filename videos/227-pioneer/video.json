@@ -1,0 +1,115 @@
+{
+  "repo": "pioneerspacesim/pioneer",
+  "name": "Pioneer",
+  "title": "Pioneer: free Elite Dangerous alternative",
+  "slot": 1,
+  "keyword": "GALAXY",
+  "topic_arm": "hobby",
+  "paid": {
+    "name": "Elite Dangerous",
+    "price": "$20",
+    "per": "",
+    "anchor": "twenty",
+    "source": "https://store.steampowered.com/app/359320/"
+  },
+  "icon": "https://raw.githubusercontent.com/pioneerspacesim/pioneer/master/application-icon/pngs/pioneer-256x256.png",
+  "hook": "Elite Dangerous charges you twenty dollars to fly your own spaceship. This game does it for free.",
+  "job": "Fly and trade across a galaxy",
+  "platforms": [
+    "Windows",
+    "Linux"
+  ],
+  "demo": {
+    "url": "work/demo_crop.mp4",
+    "start": 0
+  },
+  "features": [
+    {
+      "intro": "One ship. A whole galaxy.",
+      "say": "Explore millions of star systems, and land right on planets.",
+      "images": [
+        "assets/mars-sunrise.png",
+        "assets/mars-city.png"
+      ],
+      "swap_anchor": "land",
+      "chips": [
+        {
+          "label": "🌌 Millions of stars",
+          "anchor": "millions"
+        },
+        {
+          "label": "🪐 Land on planets",
+          "anchor": "land"
+        }
+      ]
+    },
+    {
+      "say": "Trade between systems, take missions, or turn pirate.",
+      "images": [
+        "https://pioneerspacesim.net/carousel/mars-high.jpg",
+        "https://pioneerspacesim.net/carousel/station-landing.jpg"
+      ],
+      "swap_anchor": "missions",
+      "chips": [
+        {
+          "label": "📦 Trading",
+          "anchor": "trade"
+        },
+        {
+          "label": "📋 Missions",
+          "anchor": "missions"
+        },
+        {
+          "label": "☠️ Piracy",
+          "anchor": "pirate"
+        }
+      ]
+    },
+    {
+      "say": "Fly past gas giants, and dive right through the atmosphere.",
+      "images": [
+        "https://pioneerspacesim.net/carousel/gas-giant.jpg",
+        "assets/entry-heat.png"
+      ],
+      "swap_anchor": "dive",
+      "chips": [
+        {
+          "label": "🪐 Gas giants",
+          "anchor": "giants"
+        },
+        {
+          "label": "🔥 Atmosphere entry",
+          "anchor": "atmosphere"
+        }
+      ]
+    }
+  ],
+  "nolist": [
+    {
+      "say": "No subscription.",
+      "label": "Subscription"
+    },
+    {
+      "say": "No ads.",
+      "label": "Ads"
+    },
+    {
+      "say": "No account.",
+      "label": "Account"
+    }
+  ],
+  "install": "Download from GitHub Releases",
+  "caption": "Elite Dangerous charges you $19.99 to fly your own spaceship. Pioneer does it for free 🚀\n\n✅ Explore millions of star systems\n✅ Land on planets and fly past gas giants\n✅ Trade, run missions for factions, or turn pirate\n✅ No subscription, no ads, no account\n\n💻 Windows · Linux\nℹ️ It's a community project still in development, with simpler graphics than Elite Dangerous, single player only, and there's no official Mac build in the latest release. Elite's $19.99 is its regular Steam price (it's often on sale).\n\nComment \"GALAXY\" and I'll DM you the link 🔗\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #spacegame #spacesim #pcgaming #linuxgaming #freegames #space",
+  "dm_pitch": "Pioneer, the free open-source space game where you fly and trade across a galaxy 🚀",
+  "thumb": {
+    "big": "FREE",
+    "line1": "Elite Dangerous",
+    "line2": "alternative"
+  },
+  "hook_style": "demo",
+  "window": "evening",
+  "publish": {
+    "date": "2026-12-23",
+    "time": "18:10"
+  }
+}

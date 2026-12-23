@@ -1,0 +1,123 @@
+{
+  "repo": "qbittorrent/qBittorrent",
+  "name": "qBittorrent",
+  "title": "qBittorrent: free uTorrent alternative",
+  "slot": 0,
+  "keyword": "TORRENT",
+  "paid": {
+    "name": "uTorrent Ad-Free",
+    "price": "$6.95",
+    "per": "/year",
+    "anchor": "seven",
+    "source": "https://www.utorrent.com/desktop/compare/"
+  },
+  "icon": "https://github.com/qbittorrent.png?size=512",
+  "job": "Downloads torrents with no ads",
+  "platforms": [
+    "Windows",
+    "Mac",
+    "Linux"
+  ],
+  "install": "Download from qbittorrent.org",
+  "install_url": "https://www.qbittorrent.org/download",
+  "caption": "uTorrent charges $6.95/year just to remove its ads. qBittorrent has no ads at all, for $0 ⬇️\n\n✅ Looks and works like uTorrent, minus the ads\n✅ Built-in search, plus automatic downloads from RSS feeds\n✅ Download in order, so you can start on a file before it's done\n✅ Speed scheduler, remote control from a browser, about 70 languages\n\n💻 Windows · Mac · Linux\nℹ️ It's a torrent client, so only download things you have the right to. uTorrent's $6.95/year is its Ad-Free plan (Pro is $19.95/year)\n\nComment \"TORRENT\" and I'll DM you the link 🔗\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #qbittorrent #freeapps #windows #mac #linux #techtips",
+  "dm_pitch": "qBittorrent, the free open-source uTorrent alternative with zero ads ⬇️",
+  "thumb": {
+    "big": "FREE",
+    "line1": "uTorrent",
+    "line2": "alternative"
+  },
+  "topic_arm": "utility",
+  "format": "story",
+  "demo": {
+    "images": [
+      "assets/transfers.png",
+      "assets/progress.png"
+    ]
+  },
+  "beats": [
+    {
+      "say": "Stop paying uTorrent just to get rid of its ads. Seriously.",
+      "scene": "slam",
+      "text": "Stop paying uTorrent",
+      "accent": "ads",
+      "sub": "just to remove ads",
+      "tone": "neg",
+      "mood": "smug"
+    },
+    {
+      "say": "Wait, people pay to remove ads?",
+      "scene": "character",
+      "text": "People pay for that?! 😳",
+      "mood": "shock"
+    },
+    {
+      "say": "uTorrent charges seven bucks a year for no ads. This app costs nothing.",
+      "scene": "versus",
+      "mood": "point",
+      "select": "nothing"
+    },
+    {
+      "say": "It looks just like uTorrent, minus every single ad.",
+      "scene": "app",
+      "image": "assets/transfers.png",
+      "text": "Zero ads",
+      "mood": "excited",
+      "accent": "minus",
+      "select": "looks"
+    },
+    {
+      "say": "And it gets better.",
+      "scene": "slam",
+      "text": "It gets better",
+      "accent": "better",
+      "mood": "excited"
+    },
+    {
+      "say": "Search is built in, it grabs new episodes from RSS feeds, and it can schedule your speed.",
+      "scene": "list",
+      "text": "Built in",
+      "items": [
+        {
+          "label": "🔎 Search",
+          "anchor": "search"
+        },
+        {
+          "label": "📡 RSS downloads",
+          "anchor": "feeds"
+        },
+        {
+          "label": "⏱ Speed scheduler",
+          "anchor": "schedule"
+        }
+      ]
+    },
+    {
+      "say": "It can even download in order, so you can start on a file before it's done.",
+      "scene": "app",
+      "image": "assets/progress.png",
+      "text": "Download in order",
+      "mood": "point",
+      "accent": "before",
+      "select": "order"
+    },
+    {
+      "say": "It's uTorrent without the ads, on Windows, Mac and Linux.",
+      "scene": "slam",
+      "text": "$7 → $0",
+      "accent": "without",
+      "mood": "smug"
+    },
+    {
+      "say": "Comment Torrent, and I'll send you the link.",
+      "scene": "cta",
+      "mood": "point"
+    }
+  ],
+  "hook_style": "story",
+  "window": "midday",
+  "publish": {
+    "date": "2026-12-23",
+    "time": "11:49"
+  }
+}
