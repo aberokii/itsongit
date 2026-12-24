@@ -1,0 +1,29 @@
+{
+  "title": "Tabletop Club: free Tabletop Simulator alternative",
+  "video": "FINAL.mp4",
+  "thumbnail": "FINAL_thumbnail.png",
+  "repo_url": "https://github.com/drwhut/tabletop-club",
+  "keyword": "DICE",
+  "caption": "Tabletop Simulator costs $19.99. Tabletop Club lets you play board games online with friends for free \ud83c\udfb2\n\n\u2705 Chess, poker, dominoes and Go ready to load\n\u2705 Share a room code to play online, no account needed\n\u2705 Import your own boards and pieces\n\u2705 Physics-based 3D table, 100% free\n\n\ud83d\udcbb Windows \u00b7 Mac \u00b7 Linux\n\u2139\ufe0f It's still an early version (0.1) and unsigned, so Windows and Mac warn you on first launch. $19.99 is Tabletop Simulator's regular Steam price, sales go lower\n\nComment \"DICE\" and I'll DM you the link \ud83d\udd17\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #boardgames #tabletopgames #gamenight #pcgaming #freegames #techtips",
+  "dm_pitch": "Tabletop Club, the free open-source Tabletop Simulator alternative \ud83c\udfb2",
+  "install": "Download from GitHub Releases",
+  "dm_on_any_comment": true,
+  "follow_gate": true,
+  "slot": 0,
+  "price_source": "https://store.steampowered.com/app/286160/",
+  "experiment": {
+    "format": "classic",
+    "hook": "price",
+    "topic": "hobby",
+    "window": "midday"
+  },
+  "idempotencyKey": "5b5dcc19-0a8c-481e-a68d-296343ef1958",
+  "zernio": {
+    "postId": "6b2ce1bbc9fce41d2a29ac42",
+    "status": "scheduled",
+    "scheduledFor": "2026-12-24T11:42:00.000Z",
+    "url": null,
+    "automationId": "6b2ce1bd6b91b2a064ba1a0e",
+    "slot": 0
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "title": "Stretchly: free LookAway alternative",
+  "video": "FINAL.mp4",
+  "thumbnail": "FINAL_thumbnail.png",
+  "repo_url": "https://github.com/hovancik/stretchly",
+  "keyword": "BREAK",
+  "caption": "LookAway charges $19 to remind you to rest your eyes. Stretchly does it for free \ud83d\udc40\n\n\u2705 20-second mini breaks every 10 minutes, with break ideas\n\u2705 5-minute long breaks every 30 minutes\n\u2705 Change the timing, or pause it from the tray\n\u2705 Pauses when you're idle or on Do Not Disturb\n\n\ud83d\udcbb Windows \u00b7 Mac \u00b7 Linux\n\u2139\ufe0f On Mac it isn't Apple-notarized, so the first launch may need \"Open Anyway\" in Privacy & Security.\n\nComment \"BREAK\" and I'll DM you the link \ud83d\udd17\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #productivity #eyestrain #wfh #freeapps #techtips",
+  "dm_pitch": "Stretchly, the free open-source break reminder and LookAway alternative \ud83d\udc40",
+  "install": "brew install --cask hovancik/stretchly/stretchly",
+  "dm_on_any_comment": true,
+  "follow_gate": true,
+  "slot": 2,
+  "price_source": "https://lookaway.com/pricing/",
+  "experiment": {
+    "format": "classic",
+    "hook": "demo",
+    "topic": "utility",
+    "window": "night"
+  },
+  "idempotencyKey": "78c1db37-4409-4758-994a-0b8169d7da19",
+  "zernio": {
+    "postId": "6b2ce1c874094eeceb4cf461",
+    "status": "scheduled",
+    "scheduledFor": "2026-12-24T20:21:00.000Z",
+    "url": null,
+    "automationId": "6b2ce1c99d7688a2bdfa0f31",
+    "slot": 2
+  }
+}

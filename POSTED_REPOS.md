@@ -225,6 +225,9 @@ The scout (`pipeline/scout.py`) skips these automatically via `data/posted.json`
 | 218 | [TNTwise/REAL-Video-Enhancer](https://github.com/TNTwise/REAL-Video-Enhancer) | 223-realvideo | ENHANCE | published | 2026-12-22T10:08 | https://www.instagram.com/reel/DhPzTfuI42e/ |
 | 219 | [marktext/marktext](https://github.com/marktext/marktext) | 224-marktext | WRITE | published | 2026-12-22T17:12 | https://www.instagram.com/reel/DhQjxXNh9_B/ |
 | 220 | [deepskystacker/DSS](https://github.com/deepskystacker/DSS) | 225-deepskystacker | NIGHT | published | 2026-12-22T21:13 | https://www.instagram.com/reel/DhQ_Z1oSVKH/ |
-| 221 | [qbittorrent/qBittorrent](https://github.com/qbittorrent/qBittorrent) | 226-qbittorrent | TORRENT | scheduled | 2026-12-23T10:49 |  |
-| 222 | [pioneerspacesim/pioneer](https://github.com/pioneerspacesim/pioneer) | 227-pioneer | GALAXY | scheduled | 2026-12-23T17:10 |  |
-| 223 | [inaturalist/SeekReactNative](https://github.com/inaturalist/SeekReactNative) | 228-seek | PLANT | scheduled | 2026-12-23T20:08 |  |
+| 221 | [qbittorrent/qBittorrent](https://github.com/qbittorrent/qBittorrent) | 226-qbittorrent | TORRENT | published | 2026-12-23T10:51 | https://www.instagram.com/reel/DhSdBToySzS/ |
+| 222 | [pioneerspacesim/pioneer](https://github.com/pioneerspacesim/pioneer) | 227-pioneer | GALAXY | published | 2026-12-23T17:13 | https://www.instagram.com/reel/DhTIlc_Bz1I/ |
+| 223 | [inaturalist/SeekReactNative](https://github.com/inaturalist/SeekReactNative) | 228-seek | PLANT | published | 2026-12-23T20:09 | https://www.instagram.com/reel/DhTc5ZPScma/ |
+| 224 | [drwhut/tabletop-club](https://github.com/drwhut/tabletop-club) | 229-tabletopclub | DICE | scheduled | 2026-12-24T11:42 |  |
+| 225 | [kanriapp/kanri](https://github.com/kanriapp/kanri) | 230-kanri | BOARD | scheduled | 2026-12-24T18:01 |  |
+| 226 | [hovancik/stretchly](https://github.com/hovancik/stretchly) | 231-stretchly | BREAK | scheduled | 2026-12-24T20:21 |  |

@@ -1,0 +1,125 @@
+{
+  "repo": "drwhut/tabletop-club",
+  "name": "Tabletop Club",
+  "title": "Tabletop Club: free Tabletop Simulator alternative",
+  "slot": 0,
+  "keyword": "DICE",
+  "paid": {
+    "name": "Tabletop Simulator",
+    "price": "$19.99",
+    "per": " one-time",
+    "anchor": "twenty",
+    "source": "https://store.steampowered.com/app/286160/"
+  },
+  "icon": "https://raw.githubusercontent.com/drwhut/tabletop-club/master/game/tabletop_club_icon.png",
+  "hook": "Tabletop Simulator charges you twenty bucks to play board games online with friends. This app does it for free.",
+  "job": "Plays board games with friends",
+  "platforms": [
+    "Windows",
+    "Mac",
+    "Linux"
+  ],
+  "features": [
+    {
+      "intro": "It's a whole game table in three D.",
+      "say": "Chess, poker, dominoes and Go are ready to load.",
+      "images": [
+        "https://tabletopclub.net/assets/images/screenshot_1.jpg",
+        "https://tabletopclub.net/assets/images/screenshot_0.jpg"
+      ],
+      "swap_anchor": "poker",
+      "chips": [
+        {
+          "label": "♟ Chess",
+          "anchor": "chess"
+        },
+        {
+          "label": "🃏 Poker",
+          "anchor": "poker"
+        },
+        {
+          "label": "Dominoes",
+          "anchor": "dominoes"
+        },
+        {
+          "label": "Go",
+          "anchor": "go"
+        }
+      ]
+    },
+    {
+      "say": "Host a game, share the room code, and your friends jump in.",
+      "images": [
+        "https://dl.flathub.org/media/net/tabletopclub/TabletopClub/f80d424f28032d30306f77b90ddbb12d/screenshots/image-4_orig.png"
+      ],
+      "chips": [
+        {
+          "label": "🔑 Room code",
+          "anchor": "code"
+        },
+        {
+          "label": "👥 Friends",
+          "anchor": "friends"
+        }
+      ]
+    },
+    {
+      "say": "Import your own boards and pieces, or just flip the table.",
+      "images": [
+        "https://tabletopclub.net/assets/images/screenshot_3.jpg",
+        "https://tabletopclub.net/assets/images/screenshot_2.jpg"
+      ],
+      "swap_anchor": "flip",
+      "chips": [
+        {
+          "label": "🗺 Own boards",
+          "anchor": "boards"
+        },
+        {
+          "label": "♟ Own pieces",
+          "anchor": "pieces"
+        },
+        {
+          "label": "💥 Flip it",
+          "anchor": "flip"
+        }
+      ]
+    }
+  ],
+  "nolist": [
+    {
+      "say": "No subscription.",
+      "label": "Subscription"
+    },
+    {
+      "say": "No sign-up.",
+      "label": "Sign-up"
+    },
+    {
+      "say": "No paywall.",
+      "label": "Paywall"
+    }
+  ],
+  "install": "Download from GitHub Releases",
+  "install_url": "https://tabletopclub.net",
+  "caption": "Tabletop Simulator costs $19.99. Tabletop Club lets you play board games online with friends for free 🎲\n\n✅ Chess, poker, dominoes and Go ready to load\n✅ Share a room code to play online, no account needed\n✅ Import your own boards and pieces\n✅ Physics-based 3D table, 100% free\n\n💻 Windows · Mac · Linux\nℹ️ It's still an early version (0.1) and unsigned, so Windows and Mac warn you on first launch. $19.99 is Tabletop Simulator's regular Steam price, sales go lower\n\nComment \"DICE\" and I'll DM you the link 🔗\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #boardgames #tabletopgames #gamenight #pcgaming #freegames #techtips",
+  "dm_pitch": "Tabletop Club, the free open-source Tabletop Simulator alternative 🎲",
+  "thumb": {
+    "big": "FREE",
+    "line1": "Tabletop Simulator",
+    "line2": "alternative"
+  },
+  "topic_arm": "hobby",
+  "demo": {
+    "images": [
+      "https://tabletopclub.net/assets/images/screenshot_1.jpg",
+      "https://tabletopclub.net/assets/images/screenshot_0.jpg"
+    ]
+  },
+  "hook_style": "price",
+  "window": "midday",
+  "publish": {
+    "date": "2026-12-24",
+    "time": "12:42"
+  }
+}

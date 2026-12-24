@@ -1,0 +1,120 @@
+{
+  "repo": "kanriapp/kanri",
+  "name": "Kanri",
+  "title": "Kanri: free offline Trello alternative",
+  "keyword": "BOARD",
+  "slot": 1,
+  "format": "story",
+  "topic_arm": "subscription",
+  "paid": {
+    "name": "Trello Standard",
+    "price": "$6",
+    "per": "/month",
+    "anchor": "six",
+    "source": "https://trello.com/pricing"
+  },
+  "icon": "https://raw.githubusercontent.com/kanriapp/kanri/main/src-tauri/icons/icon.png",
+  "job": "Organizes your tasks on boards",
+  "platforms": [
+    "Mac",
+    "Windows",
+    "Linux"
+  ],
+  "install": "brew install kanriapp/cask/kanri",
+  "install_url": "https://www.kanriapp.com/download/",
+  "demo": {
+    "url": "https://github.com/user-attachments/assets/14d26751-cb5e-4164-a2f9-84e2b7dc200c#.gif",
+    "start": 1
+  },
+  "caption": "Trello Standard is $6/month per user (billed monthly). Kanri gives you Kanban boards for $0 📋\n\n✅ Unlimited boards, columns and cards\n✅ Sub-tasks, due dates and tags on every card\n✅ Works offline, no account needed\n✅ Can import your boards from Trello\n\n💻 Mac · Windows · Linux\nℹ️ It's local-only: no cloud sync or team collaboration. The app is unsigned, so your computer may warn you on first launch. Trello also has a free plan with limits\n\nComment \"BOARD\" and I'll DM you the link 🔗\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #kanban #productivity #trello #freeapps #studytips #techtips",
+  "dm_pitch": "Kanri, the free offline Trello alternative 📋",
+  "thumb": {
+    "big": "FREE",
+    "line1": "Trello",
+    "line2": "alternative"
+  },
+  "beats": [
+    {
+      "say": "If you pay Trello seventy two dollars a year, stop scrolling.",
+      "scene": "slam",
+      "text": "$72 a year",
+      "sub": "for Trello boards",
+      "accent": "scrolling",
+      "tone": "neg",
+      "mood": "shock"
+    },
+    {
+      "say": "Its free plan caps you at ten boards.",
+      "scene": "character",
+      "text": "Only 10 boards?! 😾",
+      "mood": "worried",
+      "select": "ten"
+    },
+    {
+      "say": "Trello Standard is six bucks a month. Kanri is zero.",
+      "scene": "versus",
+      "mood": "point",
+      "select": "zero"
+    },
+    {
+      "say": "Unlimited boards, columns and cards, right on your desktop.",
+      "scene": "app",
+      "image": "assets/kanri_columns.png",
+      "text": "Unlimited boards",
+      "mood": "excited",
+      "accent": "Unlimited"
+    },
+    {
+      "say": "And it gets better.",
+      "scene": "character",
+      "text": "Wait, there's more 👀",
+      "mood": "excited"
+    },
+    {
+      "say": "Add due dates, tags and tasks to any card.",
+      "scene": "list",
+      "text": "Every card gets",
+      "items": [
+        {
+          "label": "📅 Due dates",
+          "anchor": "dates"
+        },
+        {
+          "label": "🏷 Tags",
+          "anchor": "tags"
+        },
+        {
+          "label": "✅ Sub-tasks",
+          "anchor": "tasks"
+        }
+      ],
+      "select": "card"
+    },
+    {
+      "say": "No internet, no account. Your boards live on your computer.",
+      "scene": "app",
+      "image": "assets/kanri_board_screenshot.png",
+      "text": "Works offline",
+      "mood": "smug",
+      "select": "account"
+    },
+    {
+      "say": "It's Trello, minus the subscription, forever.",
+      "scene": "slam",
+      "text": "$0 forever",
+      "accent": "forever",
+      "mood": "smug"
+    },
+    {
+      "say": "Comment Board, and I'll send you the link.",
+      "scene": "cta",
+      "mood": "point"
+    }
+  ],
+  "hook_style": "story",
+  "window": "evening",
+  "publish": {
+    "date": "2026-12-24",
+    "time": "19:01"
+  }
+}

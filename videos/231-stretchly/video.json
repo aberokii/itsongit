@@ -1,0 +1,116 @@
+{
+ "repo": "hovancik/stretchly",
+ "name": "Stretchly",
+ "title": "Stretchly: free LookAway alternative",
+ "slot": 2,
+ "keyword": "BREAK",
+ "topic_arm": "utility",
+ "paid": {
+  "name": "LookAway",
+  "price": "$19",
+  "per": "",
+  "anchor": "nineteen",
+  "source": "https://lookaway.com/pricing/"
+ },
+ "icon": "assets/icon.png",
+ "hook": "LookAway charges you nineteen bucks to remind you to rest your eyes. This app does it for free.",
+ "job": "Reminds you to take breaks",
+ "platforms": [
+  "Windows",
+  "Mac",
+  "Linux"
+ ],
+ "demo": {
+  "images": [
+   "assets/minibreak-crop.png",
+   "assets/eyes-crop.png"
+  ]
+ },
+ "features": [
+  {
+   "say": "Every ten minutes, you get a twenty second break with an idea, like stretching.",
+   "images": [
+    "https://raw.githubusercontent.com/hovancik/stretchly/trunk/break-preview.png",
+    "https://raw.githubusercontent.com/hovancik/stretchly/trunk/minibreak.png"
+   ],
+   "swap_anchor": "idea",
+   "chips": [
+    {
+     "label": "⏱ Every 10 min",
+     "anchor": "ten"
+    },
+    {
+     "label": "20 sec break",
+     "anchor": "twenty"
+    },
+    {
+     "label": "🧘 Break ideas",
+     "anchor": "idea"
+    }
+   ]
+  },
+  {
+   "say": "Every half hour, it's five minutes, maybe for a walk.",
+   "images": [
+    "https://raw.githubusercontent.com/hovancik/stretchly/trunk/longbreak.png"
+   ],
+   "chips": [
+    {
+     "label": "☕ 5 min break",
+     "anchor": "five"
+    },
+    {
+     "label": "🚶 Take a walk",
+     "anchor": "walk"
+    }
+   ]
+  },
+  {
+   "say": "Change the timing, and Do Not Disturb pauses it.",
+   "images": [
+    "https://raw.githubusercontent.com/hovancik/stretchly/trunk/schedule.png",
+    "https://raw.githubusercontent.com/hovancik/stretchly/trunk/pause-breaks.png"
+   ],
+   "swap_anchor": "disturb",
+   "chips": [
+    {
+     "label": "⚙️ Your timing",
+     "anchor": "timing"
+    },
+    {
+     "label": "🔕 Auto pause",
+     "anchor": "disturb"
+    }
+   ]
+  }
+ ],
+ "nolist": [
+  {
+   "say": "No subscription.",
+   "label": "Subscription"
+  },
+  {
+   "say": "No trial.",
+   "label": "Trial"
+  },
+  {
+   "say": "No ads.",
+   "label": "Ads"
+  }
+ ],
+ "install": "brew install --cask hovancik/stretchly/stretchly",
+ "install_url": "https://hovancik.net/stretchly/",
+ "caption": "LookAway charges $19 to remind you to rest your eyes. Stretchly does it for free 👀\n\n✅ 20-second mini breaks every 10 minutes, with break ideas\n✅ 5-minute long breaks every 30 minutes\n✅ Change the timing, or pause it from the tray\n✅ Pauses when you're idle or on Do Not Disturb\n\n💻 Windows · Mac · Linux\nℹ️ On Mac it isn't Apple-notarized, so the first launch may need \"Open Anyway\" in Privacy & Security.\n\nComment \"BREAK\" and I'll DM you the link 🔗\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #productivity #eyestrain #wfh #freeapps #techtips",
+ "dm_pitch": "Stretchly, the free open-source break reminder and LookAway alternative 👀",
+ "thumb": {
+  "big": "FREE",
+  "line1": "LookAway",
+  "line2": "alternative"
+ },
+ "hook_style": "demo",
+ "window": "night",
+ "publish": {
+  "date": "2026-12-24",
+  "time": "21:21"
+ }
+}

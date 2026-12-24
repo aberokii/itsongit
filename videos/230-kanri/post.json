@@ -1,0 +1,29 @@
+{
+  "title": "Kanri: free offline Trello alternative",
+  "video": "FINAL.mp4",
+  "thumbnail": "FINAL_thumbnail.png",
+  "repo_url": "https://github.com/kanriapp/kanri",
+  "keyword": "BOARD",
+  "caption": "Trello Standard is $6/month per user (billed monthly). Kanri gives you Kanban boards for $0 \ud83d\udccb\n\n\u2705 Unlimited boards, columns and cards\n\u2705 Sub-tasks, due dates and tags on every card\n\u2705 Works offline, no account needed\n\u2705 Can import your boards from Trello\n\n\ud83d\udcbb Mac \u00b7 Windows \u00b7 Linux\n\u2139\ufe0f It's local-only: no cloud sync or team collaboration. The app is unsigned, so your computer may warn you on first launch. Trello also has a free plan with limits\n\nComment \"BOARD\" and I'll DM you the link \ud83d\udd17\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #kanban #productivity #trello #freeapps #studytips #techtips",
+  "dm_pitch": "Kanri, the free offline Trello alternative \ud83d\udccb",
+  "install": "brew install kanriapp/cask/kanri",
+  "dm_on_any_comment": true,
+  "follow_gate": true,
+  "slot": 1,
+  "price_source": "https://trello.com/pricing",
+  "experiment": {
+    "format": "story",
+    "hook": "story",
+    "topic": "subscription",
+    "window": "evening"
+  },
+  "idempotencyKey": "ae177016-68b8-4d97-9fbe-d2ed21bfab9f",
+  "zernio": {
+    "postId": "6b2ce1c3753dc66e8190240b",
+    "status": "scheduled",
+    "scheduledFor": "2026-12-24T18:01:00.000Z",
+    "url": null,
+    "automationId": "6b2ce1c4f17bd9a01eeb7cb0",
+    "slot": 1
+  }
+}
