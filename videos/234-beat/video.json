@@ -1,0 +1,121 @@
+{
+  "repo": "lmparppei/Beat",
+  "name": "Beat",
+  "title": "Beat: free Final Draft alternative",
+  "keyword": "SCRIPT",
+  "paid": {
+    "name": "Final Draft",
+    "price": "$174.99",
+    "per": "",
+    "anchor": "hundred",
+    "source": "https://www.finaldraft.com/pricing/"
+  },
+  "icon": "assets/icon.png",
+  "job": "Formats your movie scripts",
+  "platforms": [
+    "Mac"
+  ],
+  "install": "Download from the Mac App Store",
+  "install_url": "https://apps.apple.com/us/app/beat/id1549538329",
+  "caption": "Final Draft costs $174.99 to write a movie script, and that's the sale price. Beat does it for $0 on your Mac 🎬\n\n✅ Formats your screenplay automatically as you type\n✅ Index cards, outline and timeline to shape your story\n✅ Imports and exports Final Draft files, plus PDF export\n✅ Autocomplete for character names and scene headings\n\n💻 Mac\nℹ️ The free version is the Mac one; the iPhone and iPad app is paid, and there's no Windows version. Final Draft's $174.99 is its holiday sale price (regularly $249.99).\n\nComment \"SCRIPT\" and I'll DM you the link 🔗\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #screenwriting #screenwriter #filmmaking #scriptwriting #macapps #freeapps",
+  "dm_pitch": "Beat, the free open-source screenwriting app for Mac and Final Draft alternative 🎬",
+  "thumb": {
+    "big": "FREE",
+    "line1": "Final Draft",
+    "line2": "alternative"
+  },
+  "format": "story",
+  "slot": 2,
+  "topic_arm": "hobby",
+  "demo": {
+    "images": [
+      "assets/script.png",
+      "assets/cards.jpg"
+    ]
+  },
+  "beats": [
+    {
+      "say": "Final Draft: a hundred seventy five bucks to write a movie. This: zero.",
+      "scene": "slam",
+      "text": "$175",
+      "sub": "to write a movie script",
+      "accent": "zero",
+      "tone": "neg",
+      "mood": "smug"
+    },
+    {
+      "say": "And that's the sale price.",
+      "scene": "character",
+      "text": "That's ON SALE?! 😾",
+      "mood": "shock",
+      "select": "sale"
+    },
+    {
+      "say": "That's what you pay for Final Draft. Beat costs nothing.",
+      "scene": "versus",
+      "mood": "point",
+      "select": "nothing"
+    },
+    {
+      "say": "Just type, and it formats your screenplay automatically.",
+      "scene": "app",
+      "image": "assets/script.png",
+      "text": "Auto formatting",
+      "mood": "excited",
+      "accent": "automatically",
+      "select": "type"
+    },
+    {
+      "say": "And it gets better.",
+      "scene": "character",
+      "text": "There's more 👀",
+      "mood": "excited"
+    },
+    {
+      "say": "Plan every scene on color-coded index cards, then drag them around.",
+      "scene": "app",
+      "image": "assets/cards.jpg",
+      "text": "Index cards",
+      "mood": "point",
+      "accent": "every",
+      "select": "drag"
+    },
+    {
+      "say": "It even opens and saves Final Draft files, and exports a PDF.",
+      "scene": "list",
+      "text": "Plays nice with Final Draft",
+      "items": [
+        {
+          "label": "📂 Opens .fdx",
+          "anchor": "opens"
+        },
+        {
+          "label": "💾 Saves .fdx",
+          "anchor": "saves"
+        },
+        {
+          "label": "📄 PDF export",
+          "anchor": "pdf"
+        }
+      ]
+    },
+    {
+      "say": "It's Final Draft, minus the price tag.",
+      "scene": "slam",
+      "text": "Stop paying",
+      "accent": "paying",
+      "mood": "smug"
+    },
+    {
+      "say": "Comment Script, and I'll send you the link.",
+      "scene": "cta",
+      "mood": "point"
+    }
+  ],
+  "hook_style": "story",
+  "window": "night",
+  "publish": {
+    "date": "2026-12-25",
+    "time": "22:47"
+  }
+}

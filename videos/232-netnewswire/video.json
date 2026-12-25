@@ -1,0 +1,124 @@
+{
+  "repo": "Ranchero-Software/NetNewsWire",
+  "name": "NetNewsWire",
+  "title": "NetNewsWire: free Feedly Pro alternative",
+  "keyword": "NEWS",
+  "paid": {
+    "name": "Feedly Pro",
+    "price": "$6",
+    "per": "/month",
+    "anchor": "six",
+    "source": "https://feedly.com/i/pro"
+  },
+  "icon": "https://raw.githubusercontent.com/Ranchero-Software/NetNewsWire/main/Technotes/Images/icon_1024.png",
+  "job": "Collects your news in one app",
+  "platforms": [
+    "Mac",
+    "iPhone",
+    "iPad"
+  ],
+  "install": "brew install --cask netnewswire",
+  "install_url": "https://netnewswire.com/",
+  "caption": "Feedly Pro is $6/month (billed yearly) to follow your news. NetNewsWire is a free app for that 📰\n\n✅ Articles from your favorite blogs and news sites in one place\n✅ Search, folders, starred articles and Dark Mode\n✅ Syncs feeds and read status with iCloud\n✅ Import your feed list with OPML\n\n💻 Mac · iPhone · iPad\nℹ️ Apple devices only, and it needs a recent system (Mac: macOS 15 or newer). Feedly also has a free plan for up to 100 feeds; the $6 is for Pro\n\nComment \"NEWS\" and I'll DM you the link 🔗\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #rss #news #iphone #macos #freeapps #techtips",
+  "dm_pitch": "NetNewsWire, the free open-source news reader for Mac, iPhone and iPad 📰",
+  "thumb": {
+    "big": "FREE",
+    "line1": "Feedly Pro",
+    "line2": "alternative"
+  },
+  "format": "story",
+  "slot": 0,
+  "topic_arm": "subscription",
+  "demo": {
+    "images": [
+      "https://netnewswire.com/images/nnw7.0-ios-screenshots/iPad13-Light.png",
+      "https://netnewswire.com/images/nnw7.0-ios-screenshots/Max-Article-Light.png"
+    ]
+  },
+  "beats": [
+    {
+      "say": "Why pay Feedly Pro seventy two dollars a year for your news feed?",
+      "scene": "slam",
+      "text": "$72 a year",
+      "sub": "for Feedly Pro",
+      "accent": "news",
+      "tone": "neg",
+      "mood": "shock"
+    },
+    {
+      "say": "There's a free app for this, and nobody talks about it.",
+      "scene": "character",
+      "text": "Nobody knows?! 😾",
+      "mood": "worried",
+      "select": "free"
+    },
+    {
+      "say": "Feedly Pro is six bucks a month. NetNewsWire is zero.",
+      "scene": "versus",
+      "mood": "point",
+      "select": "zero"
+    },
+    {
+      "say": "Every blog and news site you love, in one clean feed.",
+      "scene": "app",
+      "image": "https://netnewswire.com/images/nnw7.0-ios-screenshots/iPad13-Light.png",
+      "text": "All your sites, one app",
+      "mood": "excited",
+      "accent": "one",
+      "select": "clean"
+    },
+    {
+      "say": "But here's the crazy part.",
+      "scene": "character",
+      "text": "Wait for it 👀",
+      "mood": "excited"
+    },
+    {
+      "say": "It syncs with iCloud, so your iPhone, iPad and Mac stay in step.",
+      "scene": "list",
+      "text": "Synced everywhere",
+      "items": [
+        {
+          "label": "📱 iPhone",
+          "anchor": "iphone"
+        },
+        {
+          "label": "iPad",
+          "anchor": "ipad"
+        },
+        {
+          "label": "💻 Mac",
+          "anchor": "mac"
+        }
+      ],
+      "select": "icloud"
+    },
+    {
+      "say": "You decide what you read. Not some algorithm.",
+      "scene": "app",
+      "image": "https://netnewswire.com/images/nnw7.0-ios-screenshots/Max-Timeline-Light.png",
+      "text": "You pick the feed",
+      "mood": "smug",
+      "accent": "You",
+      "select": "algorithm"
+    },
+    {
+      "say": "It's Feedly Pro, minus the bill, forever.",
+      "scene": "slam",
+      "text": "$0 forever",
+      "accent": "forever",
+      "mood": "smug"
+    },
+    {
+      "say": "Comment News, and I'll send you the link.",
+      "scene": "cta",
+      "mood": "point"
+    }
+  ],
+  "hook_style": "story",
+  "window": "midday",
+  "publish": {
+    "date": "2026-12-25",
+    "time": "12:14"
+  }
+}

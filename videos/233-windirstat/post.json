@@ -1,0 +1,29 @@
+{
+  "title": "WinDirStat: free TreeSize alternative",
+  "video": "FINAL.mp4",
+  "thumbnail": "FINAL_thumbnail.png",
+  "repo_url": "https://github.com/windirstat/windirstat",
+  "keyword": "SPACE",
+  "caption": "TreeSize Personal charges $25.20/year to find duplicate files. WinDirStat does it for $0 \ud83d\udcbe\n\n\u2705 Color treemap shows what's filling your drive\n\u2705 Lists your largest files\n\u2705 Finds duplicate files\n\u2705 Delete to the Recycle Bin right from the app\n\n\ud83d\udcbb Windows\n\u2139\ufe0f TreeSize also has a free edition, but its duplicate search is in the paid ones.\n\nComment \"SPACE\" and I'll DM you the link \ud83d\udd17\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #windows #pctips #storage #freeapps #techtips",
+  "dm_pitch": "WinDirStat, the free open-source disk space analyzer and TreeSize alternative \ud83d\udcbe",
+  "install": "winget install WinDirStat.WinDirStat",
+  "dm_on_any_comment": true,
+  "follow_gate": true,
+  "slot": 1,
+  "price_source": "https://www.jam-software.com/treesize/editions.shtml",
+  "experiment": {
+    "format": "classic",
+    "hook": "price",
+    "topic": "utility",
+    "window": "evening"
+  },
+  "idempotencyKey": "749650d6-9e5f-4337-867d-78d10cf75865",
+  "zernio": {
+    "postId": "6b2e31bb50e44a2518a0c8c6",
+    "status": "scheduled",
+    "scheduledFor": "2026-12-25T17:50:00.000Z",
+    "url": null,
+    "automationId": "6b2e31bd85d545ab1848f67b",
+    "slot": 1
+  }
+}

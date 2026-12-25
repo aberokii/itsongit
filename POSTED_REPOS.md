@@ -228,6 +228,9 @@ The scout (`pipeline/scout.py`) skips these automatically via `data/posted.json`
 | 221 | [qbittorrent/qBittorrent](https://github.com/qbittorrent/qBittorrent) | 226-qbittorrent | TORRENT | published | 2026-12-23T10:51 | https://www.instagram.com/reel/DhSdBToySzS/ |
 | 222 | [pioneerspacesim/pioneer](https://github.com/pioneerspacesim/pioneer) | 227-pioneer | GALAXY | published | 2026-12-23T17:13 | https://www.instagram.com/reel/DhTIlc_Bz1I/ |
 | 223 | [inaturalist/SeekReactNative](https://github.com/inaturalist/SeekReactNative) | 228-seek | PLANT | published | 2026-12-23T20:09 | https://www.instagram.com/reel/DhTc5ZPScma/ |
-| 224 | [drwhut/tabletop-club](https://github.com/drwhut/tabletop-club) | 229-tabletopclub | DICE | scheduled | 2026-12-24T11:42 |  |
-| 225 | [kanriapp/kanri](https://github.com/kanriapp/kanri) | 230-kanri | BOARD | scheduled | 2026-12-24T18:01 |  |
-| 226 | [hovancik/stretchly](https://github.com/hovancik/stretchly) | 231-stretchly | BREAK | scheduled | 2026-12-24T20:21 |  |
+| 224 | [drwhut/tabletop-club](https://github.com/drwhut/tabletop-club) | 229-tabletopclub | DICE | published | 2026-12-24T11:43 | https://www.instagram.com/reel/DhVHx44hFDk/ |
+| 225 | [kanriapp/kanri](https://github.com/kanriapp/kanri) | 230-kanri | BOARD | published | 2026-12-24T18:06 | https://www.instagram.com/reel/DhVzZ5yBZ_g/ |
+| 226 | [hovancik/stretchly](https://github.com/hovancik/stretchly) | 231-stretchly | BREAK | published | 2026-12-24T20:22 | https://www.instagram.com/reel/DhWDLusIvEf/ |
+| 227 | [Ranchero-Software/NetNewsWire](https://github.com/Ranchero-Software/NetNewsWire) | 232-netnewswire | NEWS | scheduled | 2026-12-25T11:14 |  |
+| 228 | [windirstat/windirstat](https://github.com/windirstat/windirstat) | 233-windirstat | SPACE | scheduled | 2026-12-25T17:50 |  |
+| 229 | [lmparppei/Beat](https://github.com/lmparppei/Beat) | 234-beat | SCRIPT | scheduled | 2026-12-25T21:47 |  |

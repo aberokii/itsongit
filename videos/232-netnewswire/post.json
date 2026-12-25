@@ -1,0 +1,29 @@
+{
+  "title": "NetNewsWire: free Feedly Pro alternative",
+  "video": "FINAL.mp4",
+  "thumbnail": "FINAL_thumbnail.png",
+  "repo_url": "https://github.com/Ranchero-Software/NetNewsWire",
+  "keyword": "NEWS",
+  "caption": "Feedly Pro is $6/month (billed yearly) to follow your news. NetNewsWire is a free app for that \ud83d\udcf0\n\n\u2705 Articles from your favorite blogs and news sites in one place\n\u2705 Search, folders, starred articles and Dark Mode\n\u2705 Syncs feeds and read status with iCloud\n\u2705 Import your feed list with OPML\n\n\ud83d\udcbb Mac \u00b7 iPhone \u00b7 iPad\n\u2139\ufe0f Apple devices only, and it needs a recent system (Mac: macOS 15 or newer). Feedly also has a free plan for up to 100 feeds; the $6 is for Pro\n\nComment \"NEWS\" and I'll DM you the link \ud83d\udd17\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #rss #news #iphone #macos #freeapps #techtips",
+  "dm_pitch": "NetNewsWire, the free open-source news reader for Mac, iPhone and iPad \ud83d\udcf0",
+  "install": "brew install --cask netnewswire",
+  "dm_on_any_comment": true,
+  "follow_gate": true,
+  "slot": 0,
+  "price_source": "https://feedly.com/i/pro",
+  "experiment": {
+    "format": "story",
+    "hook": "story",
+    "topic": "subscription",
+    "window": "midday"
+  },
+  "idempotencyKey": "16106362-97a0-4d3c-af88-b212c5ca2425",
+  "zernio": {
+    "postId": "6b2e30cb29a7624f0d63a213",
+    "status": "scheduled",
+    "scheduledFor": "2026-12-25T11:14:00.000Z",
+    "url": null,
+    "automationId": "6b2e30cde1a06d9d71aa8390",
+    "slot": 0
+  }
+}

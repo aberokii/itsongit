@@ -1,0 +1,29 @@
+{
+  "title": "Beat: free Final Draft alternative",
+  "video": "FINAL.mp4",
+  "thumbnail": "FINAL_thumbnail.png",
+  "repo_url": "https://github.com/lmparppei/Beat",
+  "keyword": "SCRIPT",
+  "caption": "Final Draft costs $174.99 to write a movie script, and that's the sale price. Beat does it for $0 on your Mac \ud83c\udfac\n\n\u2705 Formats your screenplay automatically as you type\n\u2705 Index cards, outline and timeline to shape your story\n\u2705 Imports and exports Final Draft files, plus PDF export\n\u2705 Autocomplete for character names and scene headings\n\n\ud83d\udcbb Mac\n\u2139\ufe0f The free version is the Mac one; the iPhone and iPad app is paid, and there's no Windows version. Final Draft's $174.99 is its holiday sale price (regularly $249.99).\n\nComment \"SCRIPT\" and I'll DM you the link \ud83d\udd17\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #screenwriting #screenwriter #filmmaking #scriptwriting #macapps #freeapps",
+  "dm_pitch": "Beat, the free open-source screenwriting app for Mac and Final Draft alternative \ud83c\udfac",
+  "install": "Download from the Mac App Store",
+  "dm_on_any_comment": true,
+  "follow_gate": true,
+  "slot": 2,
+  "price_source": "https://www.finaldraft.com/pricing/",
+  "experiment": {
+    "format": "story",
+    "hook": "story",
+    "topic": "hobby",
+    "window": "night"
+  },
+  "idempotencyKey": "b655a984-53e1-4099-ac7e-a4b691f2972c",
+  "zernio": {
+    "postId": "6b2e3267ac4e7e1a4706562a",
+    "status": "scheduled",
+    "scheduledFor": "2026-12-25T21:47:00.000Z",
+    "url": null,
+    "automationId": "6b2e326996f78bd153f98763",
+    "slot": 2
+  }
+}
