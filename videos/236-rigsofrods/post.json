@@ -1,0 +1,29 @@
+{
+  "title": "Rigs of Rods: free BeamNG alternative",
+  "video": "FINAL.mp4",
+  "thumbnail": "FINAL_thumbnail.png",
+  "repo_url": "https://github.com/RigsOfRods/rigs-of-rods",
+  "keyword": "CRASH",
+  "caption": "BeamNG.drive costs $24.99. Rigs of Rods lets you crash trucks with soft-body physics for $0 \ud83d\udca5\n\n\u2705 Vehicles bend and deform in real time\n\u2705 Drive cars, trucks, trains and boats, or fly planes and helicopters\n\u2705 Download community mods from inside the game\n\u2705 Multiplayer with your own server or public ones\n\n\ud83d\udcbb Windows \u00b7 Linux\n\u2139\ufe0f It's an older project, so the graphics are simpler than BeamNG's, and most vehicles and maps are community mods you download separately\n\nComment \"CRASH\" and I'll DM you the link \ud83d\udd17\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #beamng #carcrash #simulator #pcgaming #freegames #trucks",
+  "dm_pitch": "Rigs of Rods, the free open-source soft-body crash sim and BeamNG alternative \ud83d\udca5",
+  "install": "Download from rigsofrods.org",
+  "dm_on_any_comment": true,
+  "follow_gate": true,
+  "slot": 1,
+  "price_source": "https://store.steampowered.com/app/284160/BeamNGdrive/",
+  "experiment": {
+    "format": "story",
+    "hook": "story",
+    "topic": "hobby",
+    "window": "evening"
+  },
+  "idempotencyKey": "d604e376-1a06-4b4c-a59e-3499bd49455c",
+  "zernio": {
+    "postId": "6b2f840c97ae131f0ef4726d",
+    "status": "scheduled",
+    "scheduledFor": "2026-12-26T17:10:00.000Z",
+    "url": null,
+    "automationId": "6b2f840e83a45e1e3fb469ee",
+    "slot": 1
+  }
+}

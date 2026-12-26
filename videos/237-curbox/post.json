@@ -1,0 +1,29 @@
+{
+  "title": "Curbox: free Opal alternative",
+  "video": "FINAL.mp4",
+  "thumbnail": "FINAL_thumbnail.png",
+  "repo_url": "https://github.com/curbox-app/curbox-android",
+  "keyword": "FOCUS",
+  "caption": "Opal Pro charges $99.99/year to block Reels and distracting apps. Curbox does it for $0 \ud83d\udcf5\n\n\u2705 Blocks Reels and Shorts while the rest of the app works\n\u2705 App and website limits, by schedule or daily time\n\u2705 Scan a code or solve math to get back in\n\u2705 Screen time stats that stay on your phone\n\n\ud83d\udcf1 Android\n\u2139\ufe0f It needs Android's Accessibility permission to work. The Google Play version leaves out a few extras like feed hiding, and it has optional tips that unlock nothing.\n\nComment \"FOCUS\" and I'll DM you the link \ud83d\udd17\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #android #screentime #appblocker #digitaldetox #focus #freeapps",
+  "dm_pitch": "Curbox, the free open-source app blocker and Opal alternative \ud83d\udcf5",
+  "install": "Download free on Google Play",
+  "dm_on_any_comment": true,
+  "follow_gate": true,
+  "slot": 2,
+  "price_source": "https://opalapp.com/pricing",
+  "experiment": {
+    "format": "classic",
+    "hook": "price",
+    "topic": "subscription",
+    "window": "night"
+  },
+  "idempotencyKey": "7ee85082-ac29-43dd-b888-a660a40aba6a",
+  "zernio": {
+    "postId": "6b2f841297ae131f0ef47299",
+    "status": "scheduled",
+    "scheduledFor": "2026-12-26T20:13:00.000Z",
+    "url": null,
+    "automationId": "6b2f8414953b569e4ad18ab3",
+    "slot": 2
+  }
+}

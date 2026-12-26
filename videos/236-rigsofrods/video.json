@@ -1,0 +1,122 @@
+{
+  "repo": "RigsOfRods/rigs-of-rods",
+  "name": "Rigs of Rods",
+  "title": "Rigs of Rods: free BeamNG alternative",
+  "slot": 1,
+  "keyword": "CRASH",
+  "paid": {
+    "name": "BeamNG.drive",
+    "price": "$24.99",
+    "per": "",
+    "anchor": "twenty",
+    "source": "https://store.steampowered.com/app/284160/BeamNGdrive/"
+  },
+  "icon": "assets/icon.png",
+  "job": "Crash cars with real physics",
+  "platforms": [
+    "Windows",
+    "Linux"
+  ],
+  "install": "Download from rigsofrods.org",
+  "install_url": "https://www.rigsofrods.org/download",
+  "caption": "BeamNG.drive costs $24.99. Rigs of Rods lets you crash trucks with soft-body physics for $0 💥\n\n✅ Vehicles bend and deform in real time\n✅ Drive cars, trucks, trains and boats, or fly planes and helicopters\n✅ Download community mods from inside the game\n✅ Multiplayer with your own server or public ones\n\n💻 Windows · Linux\nℹ️ It's an older project, so the graphics are simpler than BeamNG's, and most vehicles and maps are community mods you download separately\n\nComment \"CRASH\" and I'll DM you the link 🔗\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #beamng #carcrash #simulator #pcgaming #freegames #trucks",
+  "dm_pitch": "Rigs of Rods, the free open-source soft-body crash sim and BeamNG alternative 💥",
+  "thumb": {
+    "big": "FREE",
+    "line1": "BeamNG",
+    "line2": "alternative"
+  },
+  "topic_arm": "hobby",
+  "format": "story",
+  "demo": {
+    "images": [
+      "assets/derail.png",
+      "https://www.rigsofrods.org/_astro/background-truckrally.yzwuDcdj.png"
+    ]
+  },
+  "beats": [
+    {
+      "say": "BeamNG costs twenty five bucks to crash cars. This game does it for free.",
+      "scene": "slam",
+      "text": "$25",
+      "sub": "to crash cars in BeamNG",
+      "accent": "free",
+      "tone": "neg",
+      "mood": "shock"
+    },
+    {
+      "say": "And some of BeamNG's own developers came from it.",
+      "scene": "character",
+      "text": "Wait, really?! 🙀",
+      "mood": "shock",
+      "select": "developers"
+    },
+    {
+      "say": "BeamNG is twenty five dollars. Rigs of Rods is zero.",
+      "scene": "versus",
+      "mood": "point",
+      "select": "zero"
+    },
+    {
+      "say": "Everything bends, crumples and breaks in real time, like a real crash.",
+      "scene": "app",
+      "image": "assets/derail.png",
+      "text": "Soft-body physics",
+      "mood": "excited",
+      "accent": "breaks",
+      "select": "bends"
+    },
+    {
+      "say": "But here's the crazy part.",
+      "scene": "character",
+      "text": "Wait for it 👀",
+      "mood": "excited"
+    },
+    {
+      "say": "Drive cars and trucks, sail boats, even fly planes and helicopters.",
+      "scene": "list",
+      "text": "Drive anything",
+      "items": [
+        {
+          "label": "🚗 Cars",
+          "anchor": "cars"
+        },
+        {
+          "label": "🚤 Boats",
+          "anchor": "boats"
+        },
+        {
+          "label": "✈️ Planes",
+          "anchor": "planes"
+        }
+      ]
+    },
+    {
+      "say": "Grab free mods from inside the game, then race your friends online.",
+      "scene": "app",
+      "image": "https://www.rigsofrods.org/_astro/background-truckrally.yzwuDcdj.png",
+      "text": "Mods + multiplayer",
+      "mood": "point",
+      "accent": "free",
+      "select": "friends"
+    },
+    {
+      "say": "It's the original crash sim, minus the price tag.",
+      "scene": "slam",
+      "text": "$0 forever",
+      "accent": "forever",
+      "mood": "smug"
+    },
+    {
+      "say": "Comment Crash, and I'll send you the link.",
+      "scene": "cta",
+      "mood": "point"
+    }
+  ],
+  "hook_style": "story",
+  "window": "evening",
+  "publish": {
+    "date": "2026-12-26",
+    "time": "18:10"
+  }
+}

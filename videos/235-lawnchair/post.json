@@ -1,0 +1,29 @@
+{
+  "title": "Lawnchair: free Niagara Pro alternative",
+  "video": "FINAL.mp4",
+  "thumbnail": "FINAL_thumbnail.png",
+  "repo_url": "https://github.com/LawnchairLauncher/lawnchair",
+  "keyword": "HOME",
+  "caption": "Niagara Pro charges $24.99/year to customize your home screen. Lawnchair does it for $0 \ud83d\udcf1\n\n\u2705 Colors that follow your wallpaper\n\u2705 Custom icon packs and fonts\n\u2705 Search apps, contacts and the web from home\n\u2705 At a Glance widget, no root needed\n\n\ud83d\udcf1 Android\n\u2139\ufe0f The newest version is still in beta, and the Play Store copy may have some features restricted.\n\nComment \"HOME\" and I'll DM you the link \ud83d\udd17\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #android #androidlauncher #homescreen #customization #freeapps #techtips",
+  "dm_pitch": "Lawnchair, the free open-source Android launcher and Niagara Pro alternative \ud83d\udcf1",
+  "install": "Download from GitHub Releases",
+  "dm_on_any_comment": true,
+  "follow_gate": true,
+  "slot": 0,
+  "price_source": "https://niagaralauncher.com/",
+  "experiment": {
+    "format": "classic",
+    "hook": "demo",
+    "topic": "utility",
+    "window": "midday"
+  },
+  "idempotencyKey": "815c0be2-320c-4f20-b025-647da8bf1e88",
+  "zernio": {
+    "postId": "6b2f84079e8fdece656cf6b8",
+    "status": "scheduled",
+    "scheduledFor": "2026-12-26T11:01:00.000Z",
+    "url": null,
+    "automationId": "6b2f840883a45e1e3fb469ed",
+    "slot": 0
+  }
+}

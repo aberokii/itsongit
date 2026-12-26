@@ -231,6 +231,9 @@ The scout (`pipeline/scout.py`) skips these automatically via `data/posted.json`
 | 224 | [drwhut/tabletop-club](https://github.com/drwhut/tabletop-club) | 229-tabletopclub | DICE | published | 2026-12-24T11:43 | https://www.instagram.com/reel/DhVHx44hFDk/ |
 | 225 | [kanriapp/kanri](https://github.com/kanriapp/kanri) | 230-kanri | BOARD | published | 2026-12-24T18:06 | https://www.instagram.com/reel/DhVzZ5yBZ_g/ |
 | 226 | [hovancik/stretchly](https://github.com/hovancik/stretchly) | 231-stretchly | BREAK | published | 2026-12-24T20:22 | https://www.instagram.com/reel/DhWDLusIvEf/ |
-| 227 | [Ranchero-Software/NetNewsWire](https://github.com/Ranchero-Software/NetNewsWire) | 232-netnewswire | NEWS | scheduled | 2026-12-25T11:14 |  |
-| 228 | [windirstat/windirstat](https://github.com/windirstat/windirstat) | 233-windirstat | SPACE | scheduled | 2026-12-25T17:50 |  |
-| 229 | [lmparppei/Beat](https://github.com/lmparppei/Beat) | 234-beat | SCRIPT | scheduled | 2026-12-25T21:47 |  |
+| 227 | [Ranchero-Software/NetNewsWire](https://github.com/Ranchero-Software/NetNewsWire) | 232-netnewswire | NEWS | published | 2026-12-25T11:15 | https://www.instagram.com/reel/DhXpXmjpXu9/ |
+| 228 | [windirstat/windirstat](https://github.com/windirstat/windirstat) | 233-windirstat | SPACE | published | 2026-12-25T17:51 | https://www.instagram.com/reel/DhYWsn6Be0o/ |
+| 229 | [lmparppei/Beat](https://github.com/lmparppei/Beat) | 234-beat | SCRIPT | published | 2026-12-25T21:48 | https://www.instagram.com/reel/DhYxz4nhZLe/ |
+| 230 | [LawnchairLauncher/lawnchair](https://github.com/LawnchairLauncher/lawnchair) | 235-lawnchair | HOME | scheduled | 2026-12-26T11:01 |  |
+| 231 | [RigsOfRods/rigs-of-rods](https://github.com/RigsOfRods/rigs-of-rods) | 236-rigsofrods | CRASH | scheduled | 2026-12-26T17:10 |  |
+| 232 | [curbox-app/curbox-android](https://github.com/curbox-app/curbox-android) | 237-curbox | FOCUS | scheduled | 2026-12-26T20:13 |  |

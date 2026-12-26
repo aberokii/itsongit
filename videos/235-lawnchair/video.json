@@ -1,0 +1,119 @@
+{
+  "repo": "LawnchairLauncher/lawnchair",
+  "name": "Lawnchair",
+  "title": "Lawnchair: free Niagara Pro alternative",
+  "slot": 0,
+  "keyword": "HOME",
+  "topic_arm": "utility",
+  "paid": {
+    "name": "Niagara Pro",
+    "price": "$24.99",
+    "per": "/year",
+    "anchor": "twenty",
+    "source": "https://niagaralauncher.com/"
+  },
+  "icon": "https://raw.githubusercontent.com/LawnchairLauncher/lawnchair/16-dev/ic_launcher_home-playstore.png",
+  "hook": "Niagara Pro charges you twenty five bucks a year to customize your home screen. This app does it for free.",
+  "job": "Customizes your Android phone",
+  "platforms": [
+    "Android"
+  ],
+  "demo": {
+    "images": [
+      "assets/demo1.png",
+      "assets/demo2.png"
+    ]
+  },
+  "features": [
+    {
+      "intro": "Make your phone look brand new.",
+      "say": "Colors follow your wallpaper, and you can swap icon packs and fonts.",
+      "images": [
+        "https://lawnchair.app/images/phone-pixel.png",
+        "https://play-lh.googleusercontent.com/HmadbPKX_PfqDx0WfGxg9ssfmaKGWO9vEz8nNyGpz1TBQR0fTSNMrsoL3x3z3FmgeWM9KJQdxBvtKsY65DXuBno=w720"
+      ],
+      "swap_anchor": "icon",
+      "chips": [
+        {
+          "label": "🎨 Wallpaper colors",
+          "anchor": "wallpaper"
+        },
+        {
+          "label": "Icon packs",
+          "anchor": "icon"
+        },
+        {
+          "label": "🔤 Fonts",
+          "anchor": "fonts"
+        }
+      ]
+    },
+    {
+      "say": "Search apps, contacts, and the web, right from your home screen.",
+      "images": [
+        "https://play-lh.googleusercontent.com/qx2WmsEUmWDmllYYJopM7Ti1x4wf9m559ApniuCLWV_oAm624JTfLOdegmU1UlzkSAcn9P5VHwL41TuzbXjehNg=w720"
+      ],
+      "chips": [
+        {
+          "label": "📱 Apps",
+          "anchor": "apps"
+        },
+        {
+          "label": "👤 Contacts",
+          "anchor": "contacts"
+        },
+        {
+          "label": "🌐 Web",
+          "anchor": "web"
+        }
+      ]
+    },
+    {
+      "say": "And At a Glance puts your date and weather up top.",
+      "images": [
+        "https://play-lh.googleusercontent.com/KfcgVFyICG6hevKz4csrmD3QKStV4Xhe3vXgWslgkeElBx-UMakpiO6Q_sWhpYJc2QHkM8xr6py1CXL26TUiPw=w720",
+        "https://play-lh.googleusercontent.com/Sqn3K6RbWiPIEkiKkDB52lqLjFxl7MewaUInQpfoi_KCgs9ChR4x4W8El87qmlVSngokrBJzNr0KippZou7hJik=w720"
+      ],
+      "swap_anchor": "weather",
+      "chips": [
+        {
+          "label": "👀 At a Glance",
+          "anchor": "glance"
+        },
+        {
+          "label": "⛅ Weather",
+          "anchor": "weather"
+        }
+      ]
+    }
+  ],
+  "nolist": [
+    {
+      "say": "No subscription.",
+      "label": "Subscription"
+    },
+    {
+      "say": "No ads.",
+      "label": "Ads"
+    },
+    {
+      "say": "No root.",
+      "label": "Root"
+    }
+  ],
+  "install": "Download from GitHub Releases",
+  "install_url": "https://lawnchair.app",
+  "caption": "Niagara Pro charges $24.99/year to customize your home screen. Lawnchair does it for $0 📱\n\n✅ Colors that follow your wallpaper\n✅ Custom icon packs and fonts\n✅ Search apps, contacts and the web from home\n✅ At a Glance widget, no root needed\n\n📱 Android\nℹ️ The newest version is still in beta, and the Play Store copy may have some features restricted.\n\nComment \"HOME\" and I'll DM you the link 🔗\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #android #androidlauncher #homescreen #customization #freeapps #techtips",
+  "dm_pitch": "Lawnchair, the free open-source Android launcher and Niagara Pro alternative 📱",
+  "thumb": {
+    "big": "FREE",
+    "line1": "Niagara Pro",
+    "line2": "alternative"
+  },
+  "hook_style": "demo",
+  "window": "midday",
+  "publish": {
+    "date": "2026-12-26",
+    "time": "12:01"
+  }
+}

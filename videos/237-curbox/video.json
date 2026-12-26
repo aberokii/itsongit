@@ -1,0 +1,123 @@
+{
+  "repo": "curbox-app/curbox-android",
+  "name": "Curbox",
+  "title": "Curbox: free Opal alternative",
+  "slot": 2,
+  "keyword": "FOCUS",
+  "topic_arm": "subscription",
+  "paid": {
+    "name": "Opal Pro",
+    "price": "$99.99",
+    "per": "/year",
+    "anchor": "hundred",
+    "source": "https://opalapp.com/pricing"
+  },
+  "icon": "https://raw.githubusercontent.com/curbox-app/curbox-android/HEAD/fastlane/metadata/android/en-US/images/icon.png",
+  "hook": "Opal Pro charges you a hundred bucks a year to block Reels and distracting apps. This app does it for free.",
+  "job": "Blocks Reels and Shorts",
+  "platforms": [
+    "Android"
+  ],
+  "demo": {
+    "images": [
+      "assets/shorts-blocked.png",
+      "assets/app-blocked.png"
+    ]
+  },
+  "features": [
+    {
+      "say": "Block Reels and Shorts, while the rest of the app keeps working.",
+      "images": [
+        "assets/shorts-blocked.png",
+        "assets/app-blocked.png"
+      ],
+      "swap_anchor": "rest",
+      "chips": [
+        {
+          "label": "🚫 Reels",
+          "anchor": "reels"
+        },
+        {
+          "label": "🚫 Shorts",
+          "anchor": "shorts"
+        }
+      ]
+    },
+    {
+      "say": "Block apps and websites on a schedule, or after a daily limit.",
+      "images": [
+        "assets/limits.png"
+      ],
+      "chips": [
+        {
+          "label": "📱 Apps",
+          "anchor": "apps"
+        },
+        {
+          "label": "🌐 Websites",
+          "anchor": "websites"
+        },
+        {
+          "label": "🗓 Schedule",
+          "anchor": "schedule"
+        },
+        {
+          "label": "⏳ Daily limit",
+          "anchor": "limit"
+        }
+      ]
+    },
+    {
+      "intro": "And cheating gets a lot harder.",
+      "say": "Make yourself scan a code or solve math to get back in. It tracks screen time too.",
+      "images": [
+        "assets/unlock-tasks.png",
+        "assets/screen-time.png"
+      ],
+      "swap_anchor": "tracks",
+      "chips": [
+        {
+          "label": "📷 Scan a code",
+          "anchor": "scan"
+        },
+        {
+          "label": "➗ Solve math",
+          "anchor": "math"
+        },
+        {
+          "label": "📊 Screen time",
+          "anchor": "screen"
+        }
+      ]
+    }
+  ],
+  "nolist": [
+    {
+      "say": "No subscription.",
+      "label": "Subscription"
+    },
+    {
+      "say": "No ads.",
+      "label": "Ads"
+    },
+    {
+      "say": "No account.",
+      "label": "Account"
+    }
+  ],
+  "install": "Download free on Google Play",
+  "install_url": "https://curbox.app",
+  "caption": "Opal Pro charges $99.99/year to block Reels and distracting apps. Curbox does it for $0 📵\n\n✅ Blocks Reels and Shorts while the rest of the app works\n✅ App and website limits, by schedule or daily time\n✅ Scan a code or solve math to get back in\n✅ Screen time stats that stay on your phone\n\n📱 Android\nℹ️ It needs Android's Accessibility permission to work. The Google Play version leaves out a few extras like feed hiding, and it has optional tips that unlock nothing.\n\nComment \"FOCUS\" and I'll DM you the link 🔗\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #android #screentime #appblocker #digitaldetox #focus #freeapps",
+  "dm_pitch": "Curbox, the free open-source app blocker and Opal alternative 📵",
+  "thumb": {
+    "big": "FREE",
+    "line1": "Opal",
+    "line2": "alternative"
+  },
+  "hook_style": "price",
+  "window": "night",
+  "publish": {
+    "date": "2026-12-26",
+    "time": "21:13"
+  }
+}
