@@ -1,0 +1,120 @@
+{
+  "repo": "aliumutidiz/frame-rust",
+  "name": "Frame Rust",
+  "title": "Frame Rust: free Wallpaper Engine alternative",
+  "slot": 2,
+  "keyword": "WALL",
+  "paid": {
+    "name": "Wallpaper Engine",
+    "price": "$4.99",
+    "per": "",
+    "anchor": "five",
+    "source": "https://store.steampowered.com/app/431960/"
+  },
+  "icon": "https://raw.githubusercontent.com/aliumutidiz/frame-rust/main/crates/ui/assets/logo.png",
+  "job": "Makes your desktop come alive",
+  "platforms": [
+    "Windows"
+  ],
+  "install": "Download from GitHub Releases",
+  "caption": "Wallpaper Engine costs $4.99. Frame Rust puts live wallpapers on your Windows 10/11 desktop for $0 🖼\n\n✅ Videos, GIFs and web pages move behind your desktop icons\n✅ A different wallpaper on every monitor\n✅ Pauses when a fullscreen app covers it\n✅ Try a wallpaper on your desktop before you keep it\n\n💻 Windows 10 · 11\nℹ️ Wallpaper Engine scenes and Steam Workshop still need your own copy of Wallpaper Engine. Your own videos, GIFs and web pages don't. The app isn't code signed yet, so Windows or your antivirus may warn you\n\nComment \"WALL\" and I'll DM you the link 🔗\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #windows11 #livewallpaper #wallpaperengine #desktopsetup #pcgaming #freeapps",
+  "dm_pitch": "Frame Rust, the free open-source live wallpaper app for Windows and Wallpaper Engine alternative 🖼",
+  "thumb": {
+    "big": "FREE",
+    "line1": "Wallpaper Engine",
+    "line2": "alternative"
+  },
+  "topic_arm": "utility",
+  "format": "story",
+  "demo": {
+    "images": [
+      "https://raw.githubusercontent.com/aliumutidiz/frame-rust/main/docs/assets/screenshot-ui.png",
+      "assets/discover.png"
+    ]
+  },
+  "beats": [
+    {
+      "say": "There's a free app that makes your PC wallpaper move, and nobody talks about it.",
+      "scene": "slam",
+      "text": "Moving wallpaper, $0",
+      "sub": "for Windows 10 and 11",
+      "accent": "free",
+      "tone": "neg",
+      "mood": "smug"
+    },
+    {
+      "say": "Wait, it's actually free?",
+      "scene": "character",
+      "text": "Free?! For real? 😻",
+      "mood": "shock"
+    },
+    {
+      "say": "Wallpaper Engine costs five bucks. Frame Rust costs nothing.",
+      "scene": "versus",
+      "mood": "point",
+      "select": "nothing"
+    },
+    {
+      "say": "Turn your videos, GIFs, even web pages into a moving wallpaper.",
+      "scene": "app",
+      "image": "https://raw.githubusercontent.com/aliumutidiz/frame-rust/main/docs/assets/screenshot-ui.png",
+      "text": "Videos, GIFs, web pages",
+      "mood": "excited",
+      "accent": "moving",
+      "select": "videos"
+    },
+    {
+      "say": "And it gets better.",
+      "scene": "character",
+      "text": "There's more 👀",
+      "mood": "excited"
+    },
+    {
+      "say": "A whole library of free wallpapers is built in. Try one before you keep it.",
+      "scene": "app",
+      "image": "assets/discover.png",
+      "text": "Free wallpaper library",
+      "mood": "point",
+      "accent": "free",
+      "select": "try"
+    },
+    {
+      "say": "A different wallpaper on every monitor, no account, and it pauses when you game.",
+      "scene": "list",
+      "text": "Built for your setup",
+      "items": [
+        {
+          "label": "🖥 Every monitor",
+          "anchor": "monitor"
+        },
+        {
+          "label": "🔒 No account",
+          "anchor": "account"
+        },
+        {
+          "label": "🎮 Pauses for games",
+          "anchor": "game"
+        }
+      ],
+      "select": "pauses"
+    },
+    {
+      "say": "It's live wallpapers, minus the price tag.",
+      "scene": "slam",
+      "text": "$0 forever",
+      "accent": "forever",
+      "mood": "smug"
+    },
+    {
+      "say": "Comment Wall, and I'll send you the link.",
+      "scene": "cta",
+      "mood": "point"
+    }
+  ],
+  "hook_style": "story",
+  "window": "night",
+  "publish": {
+    "date": "2026-12-27",
+    "time": "22:33"
+  }
+}

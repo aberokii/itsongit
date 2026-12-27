@@ -1,0 +1,123 @@
+{
+  "repo": "andremichelle/openDAW",
+  "name": "openDAW",
+  "title": "openDAW: free FL Studio alternative",
+  "keyword": "BEATS",
+  "paid": {
+    "name": "FL Studio Producer",
+    "price": "$139",
+    "per": "",
+    "anchor": "one",
+    "source": "https://www.image-line.com/fl-studio/pricing"
+  },
+  "icon": "assets/icon.png",
+  "job": "Makes beats in your browser",
+  "platforms": [
+    "desktop browsers"
+  ],
+  "install": "Open opendaw.studio in your browser",
+  "install_url": "https://opendaw.studio",
+  "caption": "FL Studio Producer charges $139 to make and record music. openDAW does it for free 🎹\n\n✅ Build beats with a drum machine, synths and samplers\n✅ Record vocals or instruments, with autotune, reverb and delay\n✅ Make tracks with friends in real time using Live Rooms\n✅ No sign-up, no ads, no paywalls\n\n💻 Runs in your browser on Mac, Windows or Linux\nℹ️ You need a laptop or desktop (not a phone), it doesn't run VST plugins, and projects save inside your browser, so back them up. It's still an early version. $139 is FL Studio Producer's current sale price (regularly $179)\n\nComment \"BEATS\" and I'll DM you the link 🔗\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #flstudio #beatmaking #musicproduction #producer #beats #freeapps",
+  "dm_pitch": "openDAW, the free open-source FL Studio alternative that runs in your browser 🎹",
+  "thumb": {
+    "big": "FREE",
+    "line1": "FL Studio",
+    "line2": "alternative"
+  },
+  "topic_arm": "hobby",
+  "slot": 0,
+  "format": "story",
+  "demo": {
+    "images": [
+      "assets/arrange.png",
+      "assets/mixer.png"
+    ]
+  },
+  "beats": [
+    {
+      "say": "FL Studio: a hundred thirty nine bucks to make beats. This: zero.",
+      "scene": "slam",
+      "text": "$139",
+      "sub": "to make beats in FL Studio",
+      "accent": "zero",
+      "tone": "neg",
+      "mood": "smug"
+    },
+    {
+      "say": "And this one runs right in your browser.",
+      "scene": "character",
+      "text": "In my browser?! 🙀",
+      "mood": "shock",
+      "select": "browser"
+    },
+    {
+      "say": "FL Studio Producer is a hundred thirty nine dollars. Open DAW is zero.",
+      "scene": "versus",
+      "mood": "point",
+      "select": "zero"
+    },
+    {
+      "say": "Drum machine, synths, samplers, and effects like autotune and reverb.",
+      "scene": "app",
+      "image": "assets/arrange.png",
+      "text": "Drums, synths, effects",
+      "mood": "excited",
+      "accent": "autotune",
+      "select": "synths"
+    },
+    {
+      "say": "But here's the crazy part.",
+      "scene": "character",
+      "text": "Wait for it 👀",
+      "mood": "excited"
+    },
+    {
+      "say": "Share a link, and your friends can make the same song with you, live.",
+      "scene": "slam",
+      "text": "Jam with friends, live",
+      "accent": "friends",
+      "sub": "Live Rooms: just share a link",
+      "mood": "excited",
+      "select": "link"
+    },
+    {
+      "say": "Record vocals, plug in a keyboard, then export your track.",
+      "scene": "list",
+      "text": "Record and export",
+      "items": [
+        {
+          "label": "🎤 Vocals",
+          "anchor": "vocals"
+        },
+        {
+          "label": "🎹 Keyboard",
+          "anchor": "keyboard"
+        },
+        {
+          "label": "💾 Export",
+          "anchor": "export"
+        }
+      ]
+    },
+    {
+      "say": "No sign-up. No ads. A whole studio, minus the price tag.",
+      "scene": "app",
+      "image": "assets/synth.png",
+      "text": "No sign-up, no ads",
+      "mood": "smug",
+      "accent": "whole",
+      "select": "ads"
+    },
+    {
+      "say": "Comment Beats, and I'll send you the link.",
+      "scene": "cta",
+      "mood": "point"
+    }
+  ],
+  "hook_style": "story",
+  "window": "midday",
+  "publish": {
+    "date": "2026-12-27",
+    "time": "11:24"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "title": "Frame Rust: free Wallpaper Engine alternative",
+  "video": "FINAL.mp4",
+  "thumbnail": "FINAL_thumbnail.png",
+  "repo_url": "https://github.com/aliumutidiz/frame-rust",
+  "keyword": "WALL",
+  "caption": "Wallpaper Engine costs $4.99. Frame Rust puts live wallpapers on your Windows 10/11 desktop for $0 \ud83d\uddbc\n\n\u2705 Videos, GIFs and web pages move behind your desktop icons\n\u2705 A different wallpaper on every monitor\n\u2705 Pauses when a fullscreen app covers it\n\u2705 Try a wallpaper on your desktop before you keep it\n\n\ud83d\udcbb Windows 10 \u00b7 11\n\u2139\ufe0f Wallpaper Engine scenes and Steam Workshop still need your own copy of Wallpaper Engine. Your own videos, GIFs and web pages don't. The app isn't code signed yet, so Windows or your antivirus may warn you\n\nComment \"WALL\" and I'll DM you the link \ud83d\udd17\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #windows11 #livewallpaper #wallpaperengine #desktopsetup #pcgaming #freeapps",
+  "dm_pitch": "Frame Rust, the free open-source live wallpaper app for Windows and Wallpaper Engine alternative \ud83d\uddbc",
+  "install": "Download from GitHub Releases",
+  "dm_on_any_comment": true,
+  "follow_gate": true,
+  "slot": 2,
+  "price_source": "https://store.steampowered.com/app/431960/",
+  "experiment": {
+    "format": "story",
+    "hook": "story",
+    "topic": "utility",
+    "window": "night"
+  },
+  "idempotencyKey": "5bcaa353-3ae5-47d2-9503-e2d7d9529ae8",
+  "zernio": {
+    "postId": "6b30d5e20f3e5889f35f57f4",
+    "status": "scheduled",
+    "scheduledFor": "2026-12-27T21:33:00.000Z",
+    "url": null,
+    "automationId": "6b30d5e4b6fbbda66637ae59",
+    "slot": 2
+  }
+}

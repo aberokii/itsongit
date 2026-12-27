@@ -1,0 +1,116 @@
+{
+  "repo": "fastrepl/anarlog",
+  "name": "Anarlog",
+  "title": "Anarlog: free Otter alternative",
+  "slot": 1,
+  "keyword": "MEETING",
+  "topic_arm": "subscription",
+  "paid": {
+    "name": "Otter",
+    "price": "$99.99",
+    "per": "/year",
+    "anchor": "hundred",
+    "source": "https://otter.ai/pricing"
+  },
+  "icon": "https://raw.githubusercontent.com/fastrepl/anarlog/main/apps/desktop/packaging/icons/stable/icon.png",
+  "hook": "Otter charges you a hundred bucks a year to transcribe your meetings. This app does it for free.",
+  "job": "Transcribes your meetings",
+  "platforms": [
+    "Mac",
+    "Windows",
+    "Linux"
+  ],
+  "demo": {
+    "images": [
+      "assets/transcript.png",
+      "assets/summary.png"
+    ]
+  },
+  "features": [
+    {
+      "say": "It listens to your call and types up what everyone says, right on your computer.",
+      "images": [
+        "assets/transcript.png",
+        "https://raw.githubusercontent.com/fastrepl/anarlog/main/.agents/skills/release-visuals/pilot/images/recording.png"
+      ],
+      "swap_anchor": "right",
+      "chips": [
+        {
+          "label": "🎙 Your call",
+          "anchor": "call"
+        },
+        {
+          "label": "📝 Live transcript",
+          "anchor": "types"
+        },
+        {
+          "label": "💻 On your computer",
+          "anchor": "computer"
+        }
+      ]
+    },
+    {
+      "say": "Hook up a free local AI, and it writes the summary and next steps too.",
+      "images": [
+        "assets/summary.png",
+        "https://static.fastrepl.com/anarlog/blog/library/products/anarlog/desktop/2026-08-20-meeting-summary.jpg"
+      ],
+      "swap_anchor": "next",
+      "chips": [
+        {
+          "label": "✨ Summary",
+          "anchor": "summary"
+        },
+        {
+          "label": "✅ Next steps",
+          "anchor": "steps"
+        }
+      ]
+    },
+    {
+      "say": "Every note stays saved on your own device, and you can search them all.",
+      "images": [
+        "https://raw.githubusercontent.com/fastrepl/anarlog/main/.agents/skills/release-visuals/pilot/images/people.png"
+      ],
+      "chips": [
+        {
+          "label": "🔒 On your device",
+          "anchor": "device"
+        },
+        {
+          "label": "🔎 Search",
+          "anchor": "search"
+        }
+      ]
+    }
+  ],
+  "nolist": [
+    {
+      "say": "No bot joining your call.",
+      "label": "Meeting bot"
+    },
+    {
+      "say": "No paywall on transcripts.",
+      "label": "Paywall"
+    },
+    {
+      "say": "No account.",
+      "label": "Account"
+    }
+  ],
+  "install": "brew install --cask anarlog",
+  "install_url": "https://anarlog.so",
+  "caption": "Otter charges $99.99/year to transcribe your meetings. Anarlog does it for free 📝\n\n✅ Records your call without a bot joining\n✅ Live transcript, made on your own computer\n✅ AI summaries and next steps\n✅ Notes stay on your device, no account needed\n\n💻 Mac · Windows (beta) · Linux (beta)\nℹ️ AI summaries need a free local model like Ollama, your own AI key, or the paid Pro plan. Live transcription needs an Apple Silicon Mac; Windows and Linux transcribe after the call.\n\nComment \"MEETING\" and I'll DM you the link 🔗\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #meetings #meetingnotes #productivity #aitools #freeapps #remotework",
+  "dm_pitch": "Anarlog, the free open-source Otter alternative for meeting transcripts 📝",
+  "thumb": {
+    "big": "FREE",
+    "line1": "Otter",
+    "line2": "alternative"
+  },
+  "hook_style": "demo",
+  "window": "evening",
+  "publish": {
+    "date": "2026-12-27",
+    "time": "19:12"
+  }
+}

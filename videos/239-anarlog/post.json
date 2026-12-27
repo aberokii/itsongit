@@ -1,0 +1,29 @@
+{
+  "title": "Anarlog: free Otter alternative",
+  "video": "FINAL.mp4",
+  "thumbnail": "FINAL_thumbnail.png",
+  "repo_url": "https://github.com/fastrepl/anarlog",
+  "keyword": "MEETING",
+  "caption": "Otter charges $99.99/year to transcribe your meetings. Anarlog does it for free \ud83d\udcdd\n\n\u2705 Records your call without a bot joining\n\u2705 Live transcript, made on your own computer\n\u2705 AI summaries and next steps\n\u2705 Notes stay on your device, no account needed\n\n\ud83d\udcbb Mac \u00b7 Windows (beta) \u00b7 Linux (beta)\n\u2139\ufe0f AI summaries need a free local model like Ollama, your own AI key, or the paid Pro plan. Live transcription needs an Apple Silicon Mac; Windows and Linux transcribe after the call.\n\nComment \"MEETING\" and I'll DM you the link \ud83d\udd17\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #meetings #meetingnotes #productivity #aitools #freeapps #remotework",
+  "dm_pitch": "Anarlog, the free open-source Otter alternative for meeting transcripts \ud83d\udcdd",
+  "install": "brew install --cask anarlog",
+  "dm_on_any_comment": true,
+  "follow_gate": true,
+  "slot": 1,
+  "price_source": "https://otter.ai/pricing",
+  "experiment": {
+    "format": "classic",
+    "hook": "demo",
+    "topic": "subscription",
+    "window": "evening"
+  },
+  "idempotencyKey": "3ec67079-fc53-4b8d-b147-94d8ee9d3e2e",
+  "zernio": {
+    "postId": "6b30d5da03aae1df65db1e2c",
+    "status": "scheduled",
+    "scheduledFor": "2026-12-27T18:12:00.000Z",
+    "url": null,
+    "automationId": "6b30d5dc3a85a7b1cd6ba970",
+    "slot": 1
+  }
+}

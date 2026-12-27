@@ -234,6 +234,9 @@ The scout (`pipeline/scout.py`) skips these automatically via `data/posted.json`
 | 227 | [Ranchero-Software/NetNewsWire](https://github.com/Ranchero-Software/NetNewsWire) | 232-netnewswire | NEWS | published | 2026-12-25T11:15 | https://www.instagram.com/reel/DhXpXmjpXu9/ |
 | 228 | [windirstat/windirstat](https://github.com/windirstat/windirstat) | 233-windirstat | SPACE | published | 2026-12-25T17:51 | https://www.instagram.com/reel/DhYWsn6Be0o/ |
 | 229 | [lmparppei/Beat](https://github.com/lmparppei/Beat) | 234-beat | SCRIPT | published | 2026-12-25T21:48 | https://www.instagram.com/reel/DhYxz4nhZLe/ |
-| 230 | [LawnchairLauncher/lawnchair](https://github.com/LawnchairLauncher/lawnchair) | 235-lawnchair | HOME | scheduled | 2026-12-26T11:01 |  |
-| 231 | [RigsOfRods/rigs-of-rods](https://github.com/RigsOfRods/rigs-of-rods) | 236-rigsofrods | CRASH | scheduled | 2026-12-26T17:10 |  |
-| 232 | [curbox-app/curbox-android](https://github.com/curbox-app/curbox-android) | 237-curbox | FOCUS | scheduled | 2026-12-26T20:13 |  |
+| 230 | [LawnchairLauncher/lawnchair](https://github.com/LawnchairLauncher/lawnchair) | 235-lawnchair | HOME | published | 2026-12-26T11:06 | https://www.instagram.com/reel/DhaM6oCOifh/ |
+| 231 | [RigsOfRods/rigs-of-rods](https://github.com/RigsOfRods/rigs-of-rods) | 236-rigsofrods | CRASH | published | 2026-12-26T17:12 | https://www.instagram.com/reel/Dha24yvtGdb/ |
+| 232 | [curbox-app/curbox-android](https://github.com/curbox-app/curbox-android) | 237-curbox | FOCUS | published | 2026-12-26T20:14 | https://www.instagram.com/reel/DhbL2ONpK8E/ |
+| 233 | [andremichelle/openDAW](https://github.com/andremichelle/openDAW) | 238-opendaw | BEATS | scheduled | 2026-12-27T10:24 |  |
+| 234 | [fastrepl/anarlog](https://github.com/fastrepl/anarlog) | 239-anarlog | MEETING | scheduled | 2026-12-27T18:12 |  |
+| 235 | [aliumutidiz/frame-rust](https://github.com/aliumutidiz/frame-rust) | 240-framerust | WALL | scheduled | 2026-12-27T21:33 |  |
