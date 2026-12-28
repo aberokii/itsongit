@@ -237,6 +237,9 @@ The scout (`pipeline/scout.py`) skips these automatically via `data/posted.json`
 | 230 | [LawnchairLauncher/lawnchair](https://github.com/LawnchairLauncher/lawnchair) | 235-lawnchair | HOME | published | 2026-12-26T11:06 | https://www.instagram.com/reel/DhaM6oCOifh/ |
 | 231 | [RigsOfRods/rigs-of-rods](https://github.com/RigsOfRods/rigs-of-rods) | 236-rigsofrods | CRASH | published | 2026-12-26T17:12 | https://www.instagram.com/reel/Dha24yvtGdb/ |
 | 232 | [curbox-app/curbox-android](https://github.com/curbox-app/curbox-android) | 237-curbox | FOCUS | published | 2026-12-26T20:14 | https://www.instagram.com/reel/DhbL2ONpK8E/ |
-| 233 | [andremichelle/openDAW](https://github.com/andremichelle/openDAW) | 238-opendaw | BEATS | scheduled | 2026-12-27T10:24 |  |
-| 234 | [fastrepl/anarlog](https://github.com/fastrepl/anarlog) | 239-anarlog | MEETING | scheduled | 2026-12-27T18:12 |  |
-| 235 | [aliumutidiz/frame-rust](https://github.com/aliumutidiz/frame-rust) | 240-framerust | WALL | scheduled | 2026-12-27T21:33 |  |
+| 233 | [andremichelle/openDAW](https://github.com/andremichelle/openDAW) | 238-opendaw | BEATS | published | 2026-12-27T10:25 | https://www.instagram.com/reel/DhctP3lA5qX/ |
+| 234 | [fastrepl/anarlog](https://github.com/fastrepl/anarlog) | 239-anarlog | MEETING | published | 2026-12-27T18:13 | https://www.instagram.com/reel/DhdizM6hPQh/ |
+| 235 | [aliumutidiz/frame-rust](https://github.com/aliumutidiz/frame-rust) | 240-framerust | WALL | published | 2026-12-27T21:34 | https://www.instagram.com/reel/Dhd5zCtNsOn/ |
+| 236 | [alam00000/bentopdf](https://github.com/alam00000/bentopdf) | 241-bentopdf | MERGE | scheduled | 2026-12-28T10:38 |  |
+| 237 | [webadderallorg/Recordly](https://github.com/webadderallorg/Recordly) | 242-recordly | DEMO | scheduled | 2026-12-28T18:08 |  |
+| 238 | [SuperTux/supertux](https://github.com/SuperTux/supertux) | 243-supertux | JUMP | scheduled | 2026-12-28T20:17 |  |

@@ -1,0 +1,29 @@
+{
+  "title": "Recordly: free Screen Studio alternative",
+  "video": "FINAL.mp4",
+  "thumbnail": "FINAL_thumbnail.png",
+  "repo_url": "https://github.com/webadderallorg/Recordly",
+  "keyword": "DEMO",
+  "caption": "Screen Studio charges $29/month to make screen recordings look pro. Recordly does it for $0 on your own projects \ud83c\udfac\n\n\u2705 Zooms in automatically where your cursor is busy\n\u2705 Smooth cursor, click effects, backgrounds and webcam bubble\n\u2705 Captions generated on your device\n\u2705 Exports MP4 up to 4K or GIF, with vertical crop for socials\n\n\ud83d\udcbb Mac \u00b7 Windows \u00b7 Linux (experimental)\n\u2139\ufe0f The official app is free for personal use only. Client or business work needs a paid Recordly licence or Plus. Share links need an account. Screen Studio is $9/month if billed yearly\n\nComment \"DEMO\" and I'll DM you the link \ud83d\udd17\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #screenrecording #screenrecorder #contentcreator #productivity #freeapps #techtips",
+  "dm_pitch": "Recordly, the open-source Screen Studio alternative, free for personal use \ud83c\udfac",
+  "install": "brew install --cask recordly",
+  "dm_on_any_comment": true,
+  "follow_gate": true,
+  "slot": 1,
+  "price_source": "https://screen.studio/pricing",
+  "experiment": {
+    "format": "story",
+    "hook": "story",
+    "topic": "utility",
+    "window": "evening"
+  },
+  "idempotencyKey": "fbff7469-fe48-4356-bbc6-d6f7bb1cc552",
+  "zernio": {
+    "postId": "6b322bfa322e56477ebd510b",
+    "status": "scheduled",
+    "scheduledFor": "2026-12-28T18:08:00.000Z",
+    "url": null,
+    "automationId": "6b322bfc81fef4b5ec4629d4",
+    "slot": 1
+  }
+}

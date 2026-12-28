@@ -1,0 +1,118 @@
+{
+  "repo": "SuperTux/supertux",
+  "name": "SuperTux",
+  "title": "SuperTux: free Mario-style platformer",
+  "slot": 2,
+  "keyword": "JUMP",
+  "topic_arm": "hobby",
+  "paid": {
+    "name": "Mario Wonder",
+    "price": "$59.99",
+    "per": "",
+    "anchor": "sixty",
+    "source": "https://www.nintendo.com/us/store/products/super-mario-bros-wonder-switch/"
+  },
+  "icon": "https://raw.githubusercontent.com/SuperTux/supertux/master/data/images/engine/icons/supertux-256x256.png",
+  "hook": "Nintendo charges you sixty bucks to run and jump through a new Mario world. This game does it for free.",
+  "job": "Jump and run through 2D worlds",
+  "platforms": [
+    "Windows",
+    "Mac",
+    "Linux",
+    "Android"
+  ],
+  "demo": {
+    "images": [
+      "assets/demo-jump.png",
+      "assets/demo-run.png"
+    ]
+  },
+  "features": [
+    {
+      "intro": "You're a penguin on a rescue mission.",
+      "say": "Run and jump through icy islands and forests, stomping enemies and grabbing power-ups.",
+      "images": [
+        "assets/icy-run.png",
+        "https://www.supertux.org/images/0_7_0/07-9.png"
+      ],
+      "swap_anchor": "forests",
+      "chips": [
+        {
+          "label": "❄ Icy islands",
+          "anchor": "icy"
+        },
+        {
+          "label": "🌲 Forests",
+          "anchor": "forests"
+        },
+        {
+          "label": "👟 Stomp enemies",
+          "anchor": "stomping"
+        },
+        {
+          "label": "⚡ Power-ups",
+          "anchor": "power-ups"
+        }
+      ]
+    },
+    {
+      "say": "Build your own levels in the editor, or download ones the community made.",
+      "images": [
+        "https://www.supertux.org/images/0_7_0/07-5.png",
+        "https://www.supertux.org/images/0_7_0/07-7.png"
+      ],
+      "swap_anchor": "download",
+      "chips": [
+        {
+          "label": "🛠 Level editor",
+          "anchor": "editor"
+        },
+        {
+          "label": "⬇ Community levels",
+          "anchor": "community"
+        }
+      ]
+    },
+    {
+      "say": "Grab a friend too, because it has local multiplayer.",
+      "images": [
+        "https://www.supertux.org/images/0_7_0/07-2.png"
+      ],
+      "chips": [
+        {
+          "label": "🎮 Local multiplayer",
+          "anchor": "multiplayer"
+        }
+      ]
+    }
+  ],
+  "nolist": [
+    {
+      "say": "No console.",
+      "label": "Console"
+    },
+    {
+      "say": "No subscription.",
+      "label": "Subscription"
+    },
+    {
+      "say": "No account.",
+      "label": "Account"
+    }
+  ],
+  "install": "Download from GitHub Releases",
+  "install_url": "https://www.supertux.org/download.html",
+  "caption": "Nintendo charges $59.99 for Super Mario Bros. Wonder. SuperTux is a free, Mario-inspired platformer 🐧\n\n✅ Run and jump through icy and forest worlds\n✅ Built-in level editor and community add-ons\n✅ Local multiplayer\n✅ No console, no subscription, 100% free\n\n💻 Windows · Mac · Linux · Android (also playable in your browser)\nℹ️ The Mac app isn't signed, so macOS blocks the first launch until you choose \"Open Anyway\" in System Settings → Privacy & Security. It's its own game, not made by Nintendo\n\nComment \"JUMP\" and I'll DM you the link 🔗\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #freegames #platformer #retrogaming #pcgaming #indiegames #gaming",
+  "dm_pitch": "SuperTux, the free open-source Mario-style platformer 🐧",
+  "thumb": {
+    "big": "FREE",
+    "line1": "Mario Wonder",
+    "line2": "alternative"
+  },
+  "hook_style": "demo",
+  "window": "night",
+  "publish": {
+    "date": "2026-12-28",
+    "time": "21:17"
+  }
+}

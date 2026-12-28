@@ -1,0 +1,29 @@
+{
+  "title": "SuperTux: free Mario-style platformer",
+  "video": "FINAL.mp4",
+  "thumbnail": "FINAL_thumbnail.png",
+  "repo_url": "https://github.com/SuperTux/supertux",
+  "keyword": "JUMP",
+  "caption": "Nintendo charges $59.99 for Super Mario Bros. Wonder. SuperTux is a free, Mario-inspired platformer \ud83d\udc27\n\n\u2705 Run and jump through icy and forest worlds\n\u2705 Built-in level editor and community add-ons\n\u2705 Local multiplayer\n\u2705 No console, no subscription, 100% free\n\n\ud83d\udcbb Windows \u00b7 Mac \u00b7 Linux \u00b7 Android (also playable in your browser)\n\u2139\ufe0f The Mac app isn't signed, so macOS blocks the first launch until you choose \"Open Anyway\" in System Settings \u2192 Privacy & Security. It's its own game, not made by Nintendo\n\nComment \"JUMP\" and I'll DM you the link \ud83d\udd17\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #freegames #platformer #retrogaming #pcgaming #indiegames #gaming",
+  "dm_pitch": "SuperTux, the free open-source Mario-style platformer \ud83d\udc27",
+  "install": "Download from GitHub Releases",
+  "dm_on_any_comment": true,
+  "follow_gate": true,
+  "slot": 2,
+  "price_source": "https://www.nintendo.com/us/store/products/super-mario-bros-wonder-switch/",
+  "experiment": {
+    "format": "classic",
+    "hook": "demo",
+    "topic": "hobby",
+    "window": "night"
+  },
+  "idempotencyKey": "2798d7dc-04af-4c39-899c-0e921f238f42",
+  "zernio": {
+    "postId": "6b3229f2182b764f5d8089d0",
+    "status": "scheduled",
+    "scheduledFor": "2026-12-28T20:17:00.000Z",
+    "url": null,
+    "automationId": "6b3229f517036bb8f3e188d2",
+    "slot": 2
+  }
+}

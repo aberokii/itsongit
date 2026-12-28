@@ -1,0 +1,122 @@
+{
+  "repo": "webadderallorg/Recordly",
+  "name": "Recordly",
+  "title": "Recordly: free Screen Studio alternative",
+  "slot": 1,
+  "keyword": "DEMO",
+  "paid": {
+    "name": "Screen Studio",
+    "price": "$29",
+    "per": "/month",
+    "anchor": "twenty",
+    "source": "https://screen.studio/pricing"
+  },
+  "icon": "https://raw.githubusercontent.com/webadderallorg/Recordly/main/public/app-icons/recordly-512.png",
+  "job": "Makes screen demos look pro",
+  "platforms": [
+    "Mac",
+    "Windows",
+    "Linux"
+  ],
+  "install": "brew install --cask recordly",
+  "install_url": "https://recordly.dev",
+  "caption": "Screen Studio charges $29/month to make screen recordings look pro. Recordly does it for $0 on your own projects 🎬\n\n✅ Zooms in automatically where your cursor is busy\n✅ Smooth cursor, click effects, backgrounds and webcam bubble\n✅ Captions generated on your device\n✅ Exports MP4 up to 4K or GIF, with vertical crop for socials\n\n💻 Mac · Windows · Linux (experimental)\nℹ️ The official app is free for personal use only. Client or business work needs a paid Recordly licence or Plus. Share links need an account. Screen Studio is $9/month if billed yearly\n\nComment \"DEMO\" and I'll DM you the link 🔗\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #screenrecording #screenrecorder #contentcreator #productivity #freeapps #techtips",
+  "dm_pitch": "Recordly, the open-source Screen Studio alternative, free for personal use 🎬",
+  "thumb": {
+    "big": "FREE",
+    "line1": "Screen Studio",
+    "line2": "alternative"
+  },
+  "topic_arm": "utility",
+  "format": "story",
+  "demo": {
+    "url": "https://recordly.dev/demos/recordly-hero-updated-hud-1600.mp4",
+    "start": 1.5
+  },
+  "beats": [
+    {
+      "say": "Why is anyone still paying twenty nine bucks a month for Screen Studio?",
+      "scene": "slam",
+      "text": "$29 a month?!",
+      "sub": "just to make screen recordings look good",
+      "accent": "paying",
+      "tone": "neg",
+      "mood": "shock"
+    },
+    {
+      "say": "There's a free one for your own videos.",
+      "scene": "character",
+      "text": "A free one?! 😻",
+      "mood": "shock"
+    },
+    {
+      "say": "Screen Studio costs twenty nine a month. Recordly costs zero for personal use.",
+      "scene": "versus",
+      "mood": "point",
+      "select": "zero"
+    },
+    {
+      "say": "It zooms in wherever your mouse is busy, all by itself.",
+      "scene": "app",
+      "image": "assets/editor-zooms.png",
+      "text": "Auto zoom on clicks",
+      "mood": "excited",
+      "accent": "itself",
+      "select": "zooms"
+    },
+    {
+      "say": "And it gets better.",
+      "scene": "character",
+      "text": "There's more 👀",
+      "mood": "excited"
+    },
+    {
+      "say": "It smooths your cursor, adds a background, and drops your webcam in a bubble.",
+      "scene": "list",
+      "text": "Pro look, zero effort",
+      "items": [
+        {
+          "label": "🖱 Smooth cursor",
+          "anchor": "cursor"
+        },
+        {
+          "label": "🖼 Backgrounds",
+          "anchor": "background"
+        },
+        {
+          "label": "📷 Webcam bubble",
+          "anchor": "webcam"
+        }
+      ],
+      "select": "smooths",
+      "mood": "point"
+    },
+    {
+      "say": "It even writes the captions for you, right on your computer.",
+      "scene": "app",
+      "image": "assets/captions.png",
+      "text": "Captions, made on device",
+      "mood": "excited",
+      "select": "captions"
+    },
+    {
+      "say": "It's Screen Studio minus the subscription, and it runs on Windows too.",
+      "scene": "slam",
+      "text": "No subscription",
+      "sub": "Mac · Windows · Linux",
+      "accent": "subscription",
+      "mood": "smug"
+    },
+    {
+      "say": "Comment Demo, and I'll send you the link.",
+      "scene": "cta",
+      "mood": "point"
+    }
+  ],
+  "hook_style": "story",
+  "window": "evening",
+  "publish": {
+    "date": "2026-12-28",
+    "time": "19:08"
+  }
+}

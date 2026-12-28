@@ -1,0 +1,118 @@
+{
+  "repo": "alam00000/bentopdf",
+  "name": "BentoPDF",
+  "title": "BentoPDF: free Adobe Acrobat alternative",
+  "slot": 0,
+  "keyword": "MERGE",
+  "topic_arm": "subscription",
+  "paid": {
+    "name": "Adobe Acrobat Standard",
+    "price": "$14.99",
+    "per": "/month",
+    "anchor": "fifteen",
+    "source": "https://www.adobe.com/acrobat/pricing.html"
+  },
+  "icon": "assets/icon.png",
+  "hook": "Adobe charges you fifteen dollars a month to edit your PDFs. This app does it for free.",
+  "job": "Edits any PDF in your browser",
+  "platforms": [
+    "any browser"
+  ],
+  "demo": {
+    "images": [
+      "assets/merge-pages.png",
+      "assets/edit-text.png"
+    ]
+  },
+  "features": [
+    {
+      "say": "Merge a bunch of files, split them, or drag the pages into a new order.",
+      "images": [
+        "assets/merge-pages.png"
+      ],
+      "chips": [
+        {
+          "label": "➕ Merge",
+          "anchor": "merge"
+        },
+        {
+          "label": "✂️ Split",
+          "anchor": "split"
+        },
+        {
+          "label": "↕️ Reorder",
+          "anchor": "order"
+        }
+      ]
+    },
+    {
+      "intro": "Spot a typo? Fix it right on the page.",
+      "say": "Change the text, then drop in your signature, no printer needed.",
+      "images": [
+        "assets/edit-text.png",
+        "assets/sign.png"
+      ],
+      "swap_anchor": "signature",
+      "chips": [
+        {
+          "label": "✏️ Edit text",
+          "anchor": "text"
+        },
+        {
+          "label": "✍️ Sign",
+          "anchor": "signature"
+        }
+      ]
+    },
+    {
+      "say": "It also turns Word files and photos into PDFs, and shrinks the heavy ones.",
+      "images": [
+        "assets/convert-tools.png"
+      ],
+      "chips": [
+        {
+          "label": "📄 Word to PDF",
+          "anchor": "word"
+        },
+        {
+          "label": "🖼 Photos",
+          "anchor": "photos"
+        },
+        {
+          "label": "🗜 Compress",
+          "anchor": "shrinks"
+        }
+      ]
+    }
+  ],
+  "nolist": [
+    {
+      "say": "No uploads.",
+      "label": "Uploads"
+    },
+    {
+      "say": "No sign-up.",
+      "label": "Sign-up"
+    },
+    {
+      "say": "No limits.",
+      "label": "Limits"
+    }
+  ],
+  "install": "Open bentopdf.com in any browser",
+  "install_line": "It runs in any browser. Nothing to install.",
+  "install_url": "https://bentopdf.com",
+  "caption": "Adobe Acrobat Standard charges $14.99/month (on the annual plan) to edit PDFs. BentoPDF does it for free, right in your browser 📄\n\n✅ Merge, split and reorder pages\n✅ Edit text and add your signature\n✅ Turn Word files and photos into PDFs, and compress big ones\n✅ Your files never get uploaded, no sign-up, no limits\n\n💻 Any browser, nothing to install\nℹ️ It all runs on your own device, so very large files can be slow, and text in scanned pages can't be edited\n\nComment \"MERGE\" and I'll DM you the link 🔗\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #pdf #adobeacrobat #productivity #freeapps #techtips #privacy",
+  "dm_pitch": "BentoPDF, the free open-source Adobe Acrobat alternative that runs in your browser 📄",
+  "thumb": {
+    "big": "FREE",
+    "line1": "Adobe Acrobat",
+    "line2": "alternative"
+  },
+  "hook_style": "price",
+  "window": "midday",
+  "publish": {
+    "date": "2026-12-28",
+    "time": "11:38"
+  }
+}
