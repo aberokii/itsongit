@@ -1,34 +1,34 @@
-# @itsongit experiments (2026-12-27)
+# @itsongit experiments (2026-12-28)
 
-Reels ≥48 h old: 223 (65 baseline before 2026-11-01, 158 in the test).
+Reels ≥48 h old: 226 (65 baseline before 2026-11-01, 161 in the test).
 
 ## Format test: Does the animated story format (Kit the cat, beats, whip pans) beat the classic ad template?
 
 | format | n | median views | median skip % | median watch s | shares+saves /100 views |
 |---|---|---|---|---|---|
-| classic | 74 | 146.0 | 65.6 | 6.1 | 2.2 |
-| story | 75 | 155 | 57.5 | 7.2 | 1.8 |
+| classic | 75 | 147 | 65.8 | 6.0 | 2.3 |
+| story | 77 | 155 | 57.8 | 7.1 | 1.8 |
 
-**Verdict: classic wins** (median views classic 146.0 vs story 155, skip 65.6 vs 57.5). story wins if its median views beat classic by 30%+ with no worse skip rate: then it becomes 2 of 3 daily reels (and 3 of 3 if it wins again over the next 12). Classic wins if story isn't ahead after 12 each.
+**Verdict: classic wins** (median views classic 147 vs story 155, skip 65.8 vs 57.8). story wins if its median views beat classic by 30%+ with no worse skip rate: then it becomes 2 of 3 daily reels (and 3 of 3 if it wins again over the next 12). Classic wins if story isn't ahead after 12 each.
 
 ## Hook test: Does showing the app in action on frame 0 cut the 3-second skip rate?
 
 | hook | n | median views | median skip % | median watch s | shares+saves /100 views |
 |---|---|---|---|---|---|
-| price | 38 | 150.0 | 69.0 | 6.4 | 2.5 |
-| demo | 38 | 145.5 | 64.8 | 5.9 | 2.2 |
+| price | 39 | 151 | 69.4 | 6.3 | 2.5 |
+| demo | 38 | 145.5 | 64.8 | 5.9 | 2.1 |
 
 Within-day (B − A), 23 days: skip -4.5 pts, views -214. B had the lower skip rate on 14 of 23 days.
-Median skip difference B − A: 95% interval -9.1 to -1.0 pts (negative = B better).
-**Verdict: A (price) wins** (skip A 69.0 vs B 64.8, views A 150.0 vs B 145.5). Make it the default in make.py and plan.py.
+Median skip difference B − A: 95% interval -9.5 to -1.3 pts (negative = B better).
+**Verdict: A (price) wins** (skip A 69.4 vs B 64.8, views A 151 vs B 145.5). Make it the default in make.py and plan.py.
 
 ## Topic test: Which kind of 'everyone pays for this' pick travels furthest?
 
 | topic | n | median views | median skip % | median watch s | shares+saves /100 views |
 |---|---|---|---|---|---|
-| subscription | 52 | 131.5 | 65.3 | 5.8 | 1.8 |
-| utility | 53 | 158 | 59.8 | 6.8 | 2.1 |
-| hobby | 53 | 155 | 60.1 | 6.7 | 2.3 |
+| subscription | 53 | 131 | 65.4 | 5.9 | 1.7 |
+| utility | 54 | 161.5 | 60.2 | 6.8 | 2.1 |
+| hobby | 54 | 156.5 | 60.6 | 6.7 | 2.3 |
 
 **Verdict: utility leads.** After 10 per arm, give the best arm 2 of the 3 daily reels; keep 1 rotating so the others keep being measured.
 
@@ -36,9 +36,9 @@ Median skip difference B − A: 95% interval -9.1 to -1.0 pts (negative = B bett
 
 | window | n | median views | median skip % | median watch s | shares+saves /100 views |
 |---|---|---|---|---|---|
-| midday | 44 | 149.0 | 58.5 | 6.5 | 2.7 |
-| evening | 53 | 145 | 63.5 | 6.1 | 1.7 |
-| night | 53 | 155 | 61.6 | 6.9 | 2.1 |
+| midday | 45 | 148 | 58.6 | 6.5 | 2.7 |
+| evening | 54 | 147.5 | 64.1 | 6.0 | 1.8 |
+| night | 54 | 155.5 | 62.2 | 6.8 | 2.1 |
 
 ## Top 5 overall
 
