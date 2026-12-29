@@ -1,0 +1,125 @@
+{
+  "repo": "nimbra-mail/desktop",
+  "name": "Nimbra",
+  "title": "Nimbra: free Superhuman alternative",
+  "slot": 2,
+  "keyword": "INBOX",
+  "paid": {
+    "name": "Superhuman",
+    "price": "$25",
+    "per": "/month",
+    "anchor": "twenty",
+    "source": "https://superhuman.com/plans/mail"
+  },
+  "icon": "https://raw.githubusercontent.com/nimbra-mail/desktop/main/.github/assets/icon-light.png",
+  "job": "Runs your inbox by keyboard",
+  "platforms": [
+    "Mac",
+    "Windows",
+    "Linux"
+  ],
+  "install": "brew install --cask nimbra-mail/tap/nimbra",
+  "install_url": "https://nimbra.me",
+  "caption": "Superhuman charges $25/month for fast, keyboard-first email. Nimbra costs $0 📬\n\n✅ One key to finish, snooze or reply (E, H, R)\n✅ Gmail, Outlook, iCloud and IMAP accounts in one inbox, one search\n✅ Snooze, reminders, undo send and send later\n✅ Mail is stored encrypted on your computer and works offline\n\n💻 Mac · Windows · Linux\nℹ️ It's still in alpha, so expect rough edges. Gmail needs an app password for now. Superhuman's $25/month Starter price is billed yearly\n\nComment \"INBOX\" and I'll DM you the link 🔗\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #email #inboxzero #productivity #freeapps #macapps #techtips",
+  "dm_pitch": "Nimbra, the free open-source Superhuman alternative 📬",
+  "thumb": {
+    "big": "FREE",
+    "line1": "Superhuman",
+    "line2": "alternative"
+  },
+  "topic_arm": "subscription",
+  "format": "story",
+  "demo": {
+    "images": [
+      "assets/inbox.png",
+      "assets/reading.png"
+    ]
+  },
+  "beats": [
+    {
+      "say": "You're paying three hundred dollars a year just to answer email faster.",
+      "scene": "slam",
+      "text": "$300 a year",
+      "sub": "just for email",
+      "accent": "three",
+      "tone": "neg",
+      "mood": "shock"
+    },
+    {
+      "say": "For email. Seriously.",
+      "scene": "character",
+      "text": "For EMAIL?! 😾",
+      "mood": "shock"
+    },
+    {
+      "say": "Superhuman costs twenty five bucks a month. Nimbra costs zero.",
+      "scene": "versus",
+      "mood": "point",
+      "select": "zero"
+    },
+    {
+      "say": "Every action is one key. Done, snooze, reply.",
+      "scene": "app",
+      "image": "assets/reading.png",
+      "text": "One key per action",
+      "mood": "excited",
+      "accent": "one",
+      "select": "snooze"
+    },
+    {
+      "say": "And it gets better.",
+      "scene": "character",
+      "text": "There's more 👀",
+      "mood": "excited"
+    },
+    {
+      "say": "Gmail, Outlook and iCloud, all in one inbox, with one search.",
+      "scene": "list",
+      "text": "Every account, one inbox",
+      "items": [
+        {
+          "label": "Gmail",
+          "anchor": "Gmail"
+        },
+        {
+          "label": "Outlook",
+          "anchor": "Outlook"
+        },
+        {
+          "label": "iCloud",
+          "anchor": "iCloud"
+        }
+      ],
+      "mood": "point",
+      "select": "search"
+    },
+    {
+      "say": "Your mail stays encrypted on your own computer, and it even works offline.",
+      "scene": "app",
+      "image": "assets/inbox.png",
+      "text": "Works offline",
+      "mood": "excited",
+      "accent": "encrypted",
+      "select": "offline"
+    },
+    {
+      "say": "It's Superhuman minus the subscription, on Mac, Windows and Linux.",
+      "scene": "slam",
+      "text": "No subscription",
+      "sub": "Mac · Windows · Linux",
+      "accent": "subscription",
+      "mood": "smug"
+    },
+    {
+      "say": "Comment Inbox, and I'll send you the link.",
+      "scene": "cta",
+      "mood": "point"
+    }
+  ],
+  "hook_style": "story",
+  "window": "night",
+  "publish": {
+    "date": "2026-12-29",
+    "time": "22:03"
+  }
+}

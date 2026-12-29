@@ -1,0 +1,29 @@
+{
+  "title": "Veloren: free Hytale alternative",
+  "video": "FINAL.mp4",
+  "thumbnail": "FINAL_thumbnail.png",
+  "repo_url": "https://github.com/veloren/veloren",
+  "keyword": "WORLD",
+  "caption": "Hytale charges $19.99 to explore a giant blocky fantasy world. Veloren does it for $0 \ud83d\uddfa\ufe0f\n\n\u2705 Huge procedural world with mountains, jungles and deep caves\n\u2705 Bosses, dungeons and lots of weapons\n\u2705 Tame mounts and adventure with friends in multiplayer\n\u2705 Free to play, forever\n\n\ud83d\udcbb Windows \u00b7 Mac \u00b7 Linux\n\u2139\ufe0f It's still in active development, and most multiplayer servers need a free Veloren account\n\nComment \"WORLD\" and I'll DM you the link \ud83d\udd17\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #freegames #voxel #rpg #pcgaming #indiegames #gaming",
+  "dm_pitch": "Veloren, the free open-source voxel RPG you can play with friends \ud83d\uddfa\ufe0f",
+  "install": "Download from veloren.net",
+  "dm_on_any_comment": true,
+  "follow_gate": true,
+  "slot": 1,
+  "price_source": "https://hytale.com/news/2025/12/hytales-1st-faq",
+  "experiment": {
+    "format": "classic",
+    "hook": "price",
+    "topic": "hobby",
+    "window": "evening"
+  },
+  "idempotencyKey": "a1caa3d2-eff0-476c-9d47-8722faee2bea",
+  "zernio": {
+    "postId": "6b33794ac03285f55b5453f0",
+    "status": "scheduled",
+    "scheduledFor": "2026-12-29T17:01:00.000Z",
+    "url": null,
+    "automationId": "6b33794cc4011ed9f510bf2c",
+    "slot": 1
+  }
+}

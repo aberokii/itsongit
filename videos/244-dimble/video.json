@@ -1,0 +1,107 @@
+{
+  "repo": "fif7y/dimble",
+  "name": "Dimble",
+  "title": "Dimble: free Bartender alternative",
+  "slot": 0,
+  "keyword": "MENU",
+  "paid": {
+    "name": "Bartender",
+    "price": "$25",
+    "per": " one-time",
+    "anchor": "twenty",
+    "source": "https://www.macbartender.com/purchase/"
+  },
+  "icon": "https://raw.githubusercontent.com/fif7y/dimble/main/Pelmet/Assets.xcassets/AppIcon.appiconset/icon_1024.png",
+  "job": "Hides your menu bar clutter",
+  "platforms": [
+    "Mac"
+  ],
+  "install": "brew install --cask dimble",
+  "install_url": "https://dimble.fif7y.com",
+  "caption": "Bartender charges $25 to tidy your Mac's menu bar. Dimble does it for $0 🧹\n\n✅ Hides icons until you hover or click\n✅ Opens hidden icons in the bar, a panel or a row\n✅ Press ⌥⌘K and search any menu bar icon\n✅ No account, no analytics\n\n💻 Mac\nℹ️ Needs macOS 27 (Golden Gate) or newer. It won't run on macOS 26 or earlier\n\nComment \"MENU\" and I'll DM you the link 🔗\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #macos #macbook #menubar #productivity #freeapps #techtips",
+  "dm_pitch": "Dimble, the free open-source Bartender alternative for macOS 27 🧹",
+  "thumb": {
+    "big": "FREE",
+    "line1": "Bartender",
+    "line2": "alternative"
+  },
+  "topic_arm": "utility",
+  "format": "story",
+  "demo": {
+    "url": "https://dimble.fif7y.com/assets/panel-loop.mp4",
+    "start": 0
+  },
+  "beats": [
+    {
+      "say": "If you still pay twenty five bucks for Bartender, stop scrolling.",
+      "scene": "slam",
+      "text": "$25 for icons?!",
+      "sub": "just to tidy your menu bar",
+      "accent": "stop",
+      "tone": "neg",
+      "mood": "shock"
+    },
+    {
+      "say": "Way too many icons up there, right?",
+      "scene": "character",
+      "text": "Too many icons 😵",
+      "mood": "worried"
+    },
+    {
+      "say": "Bartender costs twenty five bucks. Dimble costs nothing.",
+      "scene": "versus",
+      "mood": "point",
+      "select": "nothing"
+    },
+    {
+      "say": "It hides the icons you don't need, and brings them back on a hover.",
+      "scene": "app",
+      "image": "assets/panel-open-pad.png",
+      "text": "Hidden until you hover",
+      "mood": "excited",
+      "accent": "hover",
+      "select": "hides"
+    },
+    {
+      "say": "But here's the crazy part.",
+      "scene": "character",
+      "text": "Wait for it 👀",
+      "mood": "excited"
+    },
+    {
+      "say": "Press one shortcut, type two letters, and any hidden icon opens.",
+      "scene": "app",
+      "image": "assets/search-pad.png",
+      "text": "Search any icon",
+      "mood": "point",
+      "select": "shortcut"
+    },
+    {
+      "say": "Drag your icons where you want them, and it keeps that layout.",
+      "scene": "app",
+      "image": "assets/editor-drag-pad.png",
+      "text": "Drag to arrange",
+      "mood": "excited",
+      "select": "Drag"
+    },
+    {
+      "say": "It's Bartender without the price tag. No account, no analytics.",
+      "scene": "slam",
+      "text": "No account",
+      "sub": "no analytics · free forever",
+      "accent": "price",
+      "mood": "smug"
+    },
+    {
+      "say": "Comment Menu, and I'll send you the link.",
+      "scene": "cta",
+      "mood": "point"
+    }
+  ],
+  "hook_style": "story",
+  "window": "midday",
+  "publish": {
+    "date": "2026-12-29",
+    "time": "11:41"
+  }
+}

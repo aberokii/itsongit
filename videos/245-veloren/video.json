@@ -1,0 +1,123 @@
+{
+  "repo": "veloren/veloren",
+  "name": "Veloren",
+  "title": "Veloren: free Hytale alternative",
+  "slot": 1,
+  "keyword": "WORLD",
+  "topic_arm": "hobby",
+  "paid": {
+    "name": "Hytale",
+    "price": "$19.99",
+    "per": " one-time",
+    "anchor": "twenty",
+    "source": "https://hytale.com/news/2025/12/hytales-1st-faq"
+  },
+  "icon": "https://raw.githubusercontent.com/veloren/veloren/master/assets/voxygen/net.veloren.veloren.png",
+  "hook": "Hytale charges you twenty bucks to explore a giant blocky fantasy world with friends. This game does it for free.",
+  "job": "Explore a blocky fantasy world",
+  "platforms": [
+    "Windows",
+    "Mac",
+    "Linux"
+  ],
+  "demo": {
+    "images": [
+      "https://s3.eu-central-2.wasabisys.com/veloren-blog/cdn/240/banner.webp",
+      "https://s3.eu-central-2.wasabisys.com/veloren-blog/cdn/232/SPOILER_forgemaster.png"
+    ]
+  },
+  "features": [
+    {
+      "intro": "You're an adventurer in a huge wild world.",
+      "say": "Roam giant mountains and thick jungles, then dig into deep caves to mine gems.",
+      "images": [
+        "https://s3.eu-central-2.wasabisys.com/veloren-blog/cdn/229/screenshot_1711649903952.png",
+        "https://s3.eu-central-2.wasabisys.com/veloren-blog/cdn/231/screenshot_1713630656735.png"
+      ],
+      "swap_anchor": "caves",
+      "chips": [
+        {
+          "label": "🏔️ Mountains",
+          "anchor": "mountains"
+        },
+        {
+          "label": "🌴 Jungles",
+          "anchor": "jungles"
+        },
+        {
+          "label": "💎 Mine gems",
+          "anchor": "gems"
+        }
+      ]
+    },
+    {
+      "say": "Fight nasty bosses in dungeons, with lots of different weapons.",
+      "images": [
+        "https://s3.eu-central-2.wasabisys.com/veloren-blog/cdn/232/SPOILER_forgemaster.png",
+        "assets/sparks-fly.png"
+      ],
+      "swap_anchor": "dungeons",
+      "chips": [
+        {
+          "label": "💀 Bosses",
+          "anchor": "bosses"
+        },
+        {
+          "label": "🏰 Dungeons",
+          "anchor": "dungeons"
+        },
+        {
+          "label": "🪓 Weapons",
+          "anchor": "weapons"
+        }
+      ]
+    },
+    {
+      "say": "Tame wild beasts to ride, and team up with friends online.",
+      "images": [
+        "https://s3.eu-central-2.wasabisys.com/veloren-blog/cdn/240/banner.webp",
+        "https://s3.eu-central-2.wasabisys.com/veloren-blog/cdn/239/screenshot_1726004111794.png"
+      ],
+      "swap_anchor": "friends",
+      "chips": [
+        {
+          "label": "🐎 Tame mounts",
+          "anchor": "tame"
+        },
+        {
+          "label": "🤝 Multiplayer",
+          "anchor": "friends"
+        }
+      ]
+    }
+  ],
+  "nolist": [
+    {
+      "say": "No price tag.",
+      "label": "Price tag"
+    },
+    {
+      "say": "No subscription.",
+      "label": "Subscription"
+    },
+    {
+      "say": "No paywall.",
+      "label": "Paywall"
+    }
+  ],
+  "install": "Download from veloren.net",
+  "install_url": "https://veloren.net/download/",
+  "caption": "Hytale charges $19.99 to explore a giant blocky fantasy world. Veloren does it for $0 🗺️\n\n✅ Huge procedural world with mountains, jungles and deep caves\n✅ Bosses, dungeons and lots of weapons\n✅ Tame mounts and adventure with friends in multiplayer\n✅ Free to play, forever\n\n💻 Windows · Mac · Linux\nℹ️ It's still in active development, and most multiplayer servers need a free Veloren account\n\nComment \"WORLD\" and I'll DM you the link 🔗\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #freegames #voxel #rpg #pcgaming #indiegames #gaming",
+  "dm_pitch": "Veloren, the free open-source voxel RPG you can play with friends 🗺️",
+  "thumb": {
+    "big": "FREE",
+    "line1": "Hytale",
+    "line2": "alternative"
+  },
+  "hook_style": "price",
+  "window": "evening",
+  "publish": {
+    "date": "2026-12-29",
+    "time": "18:01"
+  }
+}

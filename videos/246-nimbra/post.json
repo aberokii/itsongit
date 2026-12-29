@@ -1,0 +1,29 @@
+{
+  "title": "Nimbra: free Superhuman alternative",
+  "video": "FINAL.mp4",
+  "thumbnail": "FINAL_thumbnail.png",
+  "repo_url": "https://github.com/nimbra-mail/desktop",
+  "keyword": "INBOX",
+  "caption": "Superhuman charges $25/month for fast, keyboard-first email. Nimbra costs $0 \ud83d\udcec\n\n\u2705 One key to finish, snooze or reply (E, H, R)\n\u2705 Gmail, Outlook, iCloud and IMAP accounts in one inbox, one search\n\u2705 Snooze, reminders, undo send and send later\n\u2705 Mail is stored encrypted on your computer and works offline\n\n\ud83d\udcbb Mac \u00b7 Windows \u00b7 Linux\n\u2139\ufe0f It's still in alpha, so expect rough edges. Gmail needs an app password for now. Superhuman's $25/month Starter price is billed yearly\n\nComment \"INBOX\" and I'll DM you the link \ud83d\udd17\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #email #inboxzero #productivity #freeapps #macapps #techtips",
+  "dm_pitch": "Nimbra, the free open-source Superhuman alternative \ud83d\udcec",
+  "install": "brew install --cask nimbra-mail/tap/nimbra",
+  "dm_on_any_comment": true,
+  "follow_gate": true,
+  "slot": 2,
+  "price_source": "https://superhuman.com/plans/mail",
+  "experiment": {
+    "format": "story",
+    "hook": "story",
+    "topic": "subscription",
+    "window": "night"
+  },
+  "idempotencyKey": "aa442b74-ddf1-4c54-bd3b-ab6db78136db",
+  "zernio": {
+    "postId": "6b3379509ddfeeff0ad34d6e",
+    "status": "scheduled",
+    "scheduledFor": "2026-12-29T21:03:00.000Z",
+    "url": null,
+    "automationId": "6b337952152a18608b65983c",
+    "slot": 2
+  }
+}

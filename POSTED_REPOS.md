@@ -240,6 +240,9 @@ The scout (`pipeline/scout.py`) skips these automatically via `data/posted.json`
 | 233 | [andremichelle/openDAW](https://github.com/andremichelle/openDAW) | 238-opendaw | BEATS | published | 2026-12-27T10:25 | https://www.instagram.com/reel/DhctP3lA5qX/ |
 | 234 | [fastrepl/anarlog](https://github.com/fastrepl/anarlog) | 239-anarlog | MEETING | published | 2026-12-27T18:13 | https://www.instagram.com/reel/DhdizM6hPQh/ |
 | 235 | [aliumutidiz/frame-rust](https://github.com/aliumutidiz/frame-rust) | 240-framerust | WALL | published | 2026-12-27T21:34 | https://www.instagram.com/reel/Dhd5zCtNsOn/ |
-| 236 | [alam00000/bentopdf](https://github.com/alam00000/bentopdf) | 241-bentopdf | MERGE | scheduled | 2026-12-28T10:38 |  |
-| 237 | [webadderallorg/Recordly](https://github.com/webadderallorg/Recordly) | 242-recordly | DEMO | scheduled | 2026-12-28T18:08 |  |
-| 238 | [SuperTux/supertux](https://github.com/SuperTux/supertux) | 243-supertux | JUMP | scheduled | 2026-12-28T20:17 |  |
+| 236 | [alam00000/bentopdf](https://github.com/alam00000/bentopdf) | 241-bentopdf | MERGE | published | 2026-12-28T10:39 | https://www.instagram.com/reel/DhfTo5rSr-H/ |
+| 237 | [webadderallorg/Recordly](https://github.com/webadderallorg/Recordly) | 242-recordly | DEMO | published | 2026-12-28T18:10 | https://www.instagram.com/reel/DhgHIRYsJYW/ |
+| 238 | [SuperTux/supertux](https://github.com/SuperTux/supertux) | 243-supertux | JUMP | published | 2026-12-28T20:18 | https://www.instagram.com/reel/DhgV5Jix8L9/ |
+| 239 | [fif7y/dimble](https://github.com/fif7y/dimble) | 244-dimble | MENU | scheduled | 2026-12-29T10:41 |  |
+| 240 | [veloren/veloren](https://github.com/veloren/veloren) | 245-veloren | WORLD | scheduled | 2026-12-29T17:01 |  |
+| 241 | [nimbra-mail/desktop](https://github.com/nimbra-mail/desktop) | 246-nimbra | INBOX | scheduled | 2026-12-29T21:03 |  |

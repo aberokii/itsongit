@@ -1,0 +1,29 @@
+{
+  "title": "Dimble: free Bartender alternative",
+  "video": "FINAL.mp4",
+  "thumbnail": "FINAL_thumbnail.png",
+  "repo_url": "https://github.com/fif7y/dimble",
+  "keyword": "MENU",
+  "caption": "Bartender charges $25 to tidy your Mac's menu bar. Dimble does it for $0 \ud83e\uddf9\n\n\u2705 Hides icons until you hover or click\n\u2705 Opens hidden icons in the bar, a panel or a row\n\u2705 Press \u2325\u2318K and search any menu bar icon\n\u2705 No account, no analytics\n\n\ud83d\udcbb Mac\n\u2139\ufe0f Needs macOS 27 (Golden Gate) or newer. It won't run on macOS 26 or earlier\n\nComment \"MENU\" and I'll DM you the link \ud83d\udd17\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #macos #macbook #menubar #productivity #freeapps #techtips",
+  "dm_pitch": "Dimble, the free open-source Bartender alternative for macOS 27 \ud83e\uddf9",
+  "install": "brew install --cask dimble",
+  "dm_on_any_comment": true,
+  "follow_gate": true,
+  "slot": 0,
+  "price_source": "https://www.macbartender.com/purchase/",
+  "experiment": {
+    "format": "story",
+    "hook": "story",
+    "topic": "utility",
+    "window": "midday"
+  },
+  "idempotencyKey": "d779080b-431f-405b-be6f-679a4c737d99",
+  "zernio": {
+    "postId": "6b337943572dc234ae197766",
+    "status": "scheduled",
+    "scheduledFor": "2026-12-29T10:41:00.000Z",
+    "url": null,
+    "automationId": "6b337945ac0c7f8eee134d94",
+    "slot": 0
+  }
+}
