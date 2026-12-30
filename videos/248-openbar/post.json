@@ -1,0 +1,29 @@
+{
+  "title": "OpenBar: free TradingView alternative",
+  "video": "FINAL.mp4",
+  "thumbnail": "FINAL_thumbnail.png",
+  "repo_url": "https://github.com/margbug01/OpenBar",
+  "keyword": "CHART",
+  "caption": "TradingView Essential is $14.95 a month. OpenBar is a free desktop charting app for $0 \ud83d\udcc8\n\n\u2705 Crypto, stocks, forex and futures, no account or API key\n\u2705 Up to 8 charts on one screen, with unlimited indicators\n\u2705 Bar replay with paper trading, plus desktop price alerts\n\u2705 Paste in Pine Script indicators and backtest strategies\n\n\ud83d\udcbb Windows \u00b7 Mac \u00b7 Linux\n\u2139\ufe0f Crypto is live, but some free feeds are delayed (CME futures by 10 minutes). The app is unsigned, so the first launch needs \"Open anyway\". $14.95 is TradingView's month-to-month price\n\nComment \"CHART\" and I'll DM you the link \ud83d\udd17\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #tradingview #trading #stocks #crypto #freeapps #techtips",
+  "dm_pitch": "OpenBar, the free open-source TradingView alternative \ud83d\udcc8",
+  "install": "Download from GitHub Releases",
+  "dm_on_any_comment": true,
+  "follow_gate": true,
+  "slot": 1,
+  "price_source": "https://www.tradingview.com/pricing/",
+  "experiment": {
+    "format": "story",
+    "hook": "story",
+    "topic": "subscription",
+    "window": "evening"
+  },
+  "idempotencyKey": "41d50018-700e-4c82-bc41-d95e4972fcc0",
+  "zernio": {
+    "postId": "6b34ca5347b5b4ae92e4cdb3",
+    "status": "scheduled",
+    "scheduledFor": "2026-12-30T18:34:00.000Z",
+    "url": null,
+    "automationId": "6b34ca5556daa4c8d5ab5651",
+    "slot": 1
+  }
+}

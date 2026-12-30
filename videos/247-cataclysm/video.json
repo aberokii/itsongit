@@ -1,0 +1,125 @@
+{
+  "repo": "CleverRaven/Cataclysm-DDA",
+  "name": "Cataclysm",
+  "title": "Cataclysm: free Project Zomboid alternative",
+  "slot": 0,
+  "keyword": "ZOMBIE",
+  "topic_arm": "hobby",
+  "paid": {
+    "name": "Project Zomboid",
+    "price": "$24.99",
+    "per": "",
+    "anchor": "twenty",
+    "source": "https://store.steampowered.com/app/108600/"
+  },
+  "icon": "https://raw.githubusercontent.com/CleverRaven/Cataclysm-DDA/master/build-data/osx/AppIcon.iconset/icon_512x512.png",
+  "hook": "Project Zomboid charges you twenty five bucks to survive a zombie apocalypse. This game does it for free.",
+  "job": "Survive a zombie apocalypse",
+  "platforms": [
+    "Windows",
+    "Mac",
+    "Linux",
+    "Android"
+  ],
+  "demo": {
+    "images": [
+      "assets/horde.png",
+      "assets/base.png"
+    ]
+  },
+  "features": [
+    {
+      "intro": "The world has ended, and you're still here.",
+      "say": "Scavenge for food and gear, or find a vehicle and get out of there.",
+      "images": [
+        "assets/loot.png",
+        "assets/base.png"
+      ],
+      "swap_anchor": "vehicle",
+      "chips": [
+        {
+          "label": "🥫 Food",
+          "anchor": "food"
+        },
+        {
+          "label": "🎒 Gear",
+          "anchor": "gear"
+        },
+        {
+          "label": "🚗 Vehicles",
+          "anchor": "vehicle"
+        }
+      ]
+    },
+    {
+      "say": "Fight or run from zombies, giant insects and killer robots.",
+      "images": [
+        "assets/horde.png",
+        "assets/lab.png"
+      ],
+      "swap_anchor": "insects",
+      "chips": [
+        {
+          "label": "🧟 Zombies",
+          "anchor": "zombies"
+        },
+        {
+          "label": "🐜 Giant bugs",
+          "anchor": "insects"
+        },
+        {
+          "label": "🤖 Killer robots",
+          "anchor": "robots"
+        }
+      ]
+    },
+    {
+      "say": "The world is randomly generated, and you learn new skills to stay alive.",
+      "images": [
+        "assets/base.png",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2330750/ss_35a9863a68f34e93ae61c539a70c3c60f2e35684.1920x1080.jpg"
+      ],
+      "swap_anchor": "skills",
+      "chips": [
+        {
+          "label": "🗺️ Random world",
+          "anchor": "generated"
+        },
+        {
+          "label": "🛠️ New skills",
+          "anchor": "skills"
+        }
+      ]
+    }
+  ],
+  "nolist": [
+    {
+      "say": "No price tag.",
+      "label": "Price tag"
+    },
+    {
+      "say": "No subscription.",
+      "label": "Subscription"
+    },
+    {
+      "say": "No paywall.",
+      "label": "Paywall"
+    }
+  ],
+  "install": "Download from GitHub Releases",
+  "install_url": "https://cataclysmdda.org/",
+  "caption": "Project Zomboid charges $24.99 to survive a zombie apocalypse. Cataclysm: Dark Days Ahead does it for $0 🧟\n\n✅ Scavenge food, gear and even vehicles\n✅ Fight or flee zombies, giant insects and killer robots\n✅ Persistent, procedurally generated world\n✅ Skills to learn as you try to stay alive\n\n💻 Windows · Mac · Linux · Android\nℹ️ It's turn-based with 2D graphics, not real-time 3D. The Mac build isn't notarized, so the first launch needs \"Open Anyway\" in Privacy & Security. The GitHub download is free; the Steam edition is paid\n\nComment \"ZOMBIE\" and I'll DM you the link 🔗\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #freegames #zombiegames #survivalgames #roguelike #pcgaming #gaming",
+  "dm_pitch": "Cataclysm: Dark Days Ahead, the free open-source zombie survival game 🧟",
+  "thumb": {
+    "big": "FREE",
+    "line1": "Project Zomboid",
+    "line2": "alternative"
+  },
+  "github_line": "It's a hundred percent free and open source, so anyone can read the code, right here on GitHub. And thousands of people have built it together.",
+  "hook_style": "demo",
+  "window": "midday",
+  "publish": {
+    "date": "2026-12-30",
+    "time": "12:12"
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "repo": "margbug01/OpenBar",
+  "name": "OpenBar",
+  "title": "OpenBar: free TradingView alternative",
+  "slot": 1,
+  "keyword": "CHART",
+  "paid": {
+    "name": "TradingView Essential",
+    "price": "$14.95",
+    "per": "/month",
+    "anchor": "fifteen",
+    "source": "https://www.tradingview.com/pricing/"
+  },
+  "icon": "https://raw.githubusercontent.com/margbug01/OpenBar/main/work/assets/icon.png",
+  "job": "Charts stocks with no login",
+  "platforms": [
+    "Windows",
+    "Mac",
+    "Linux"
+  ],
+  "install": "Download from GitHub Releases",
+  "install_url": "https://margbug01.github.io/OpenBar/",
+  "caption": "TradingView Essential is $14.95 a month. OpenBar is a free desktop charting app for $0 📈\n\n✅ Crypto, stocks, forex and futures, no account or API key\n✅ Up to 8 charts on one screen, with unlimited indicators\n✅ Bar replay with paper trading, plus desktop price alerts\n✅ Paste in Pine Script indicators and backtest strategies\n\n💻 Windows · Mac · Linux\nℹ️ Crypto is live, but some free feeds are delayed (CME futures by 10 minutes). The app is unsigned, so the first launch needs \"Open anyway\". $14.95 is TradingView's month-to-month price\n\nComment \"CHART\" and I'll DM you the link 🔗\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #tradingview #trading #stocks #crypto #freeapps #techtips",
+  "dm_pitch": "OpenBar, the free open-source TradingView alternative 📈",
+  "thumb": {
+    "big": "FREE",
+    "line1": "TradingView",
+    "line2": "alternative"
+  },
+  "topic_arm": "subscription",
+  "format": "story",
+  "demo": {
+    "images": [
+      "assets/indicators.png",
+      "assets/drawings.png"
+    ]
+  },
+  "beats": [
+    {
+      "say": "If you still pay for TradingView, stop scrolling.",
+      "scene": "slam",
+      "text": "$180 a year",
+      "sub": "just to look at charts",
+      "accent": "stop",
+      "tone": "neg",
+      "mood": "shock"
+    },
+    {
+      "say": "That's a hundred and eighty bucks a year. Just for charts.",
+      "scene": "character",
+      "text": "Just for CHARTS?! 😾",
+      "mood": "shock",
+      "accent": "eighty"
+    },
+    {
+      "say": "TradingView wants fifteen bucks a month. OpenBar costs zero.",
+      "scene": "versus",
+      "mood": "point",
+      "select": "zero"
+    },
+    {
+      "say": "Crypto, stocks, forex and futures, with no account and no API key.",
+      "scene": "app",
+      "image": "assets/hero.png",
+      "text": "No login needed",
+      "mood": "excited",
+      "select": "account"
+    },
+    {
+      "say": "And it gets better.",
+      "scene": "character",
+      "text": "Wait, there's more 👀",
+      "mood": "excited"
+    },
+    {
+      "say": "Stack unlimited indicators, and paste in your Pine Script.",
+      "scene": "app",
+      "image": "assets/indicators.png",
+      "text": "Unlimited indicators",
+      "mood": "point",
+      "accent": "unlimited",
+      "select": "Pine"
+    },
+    {
+      "say": "Bar replay, price alerts, even eight charts on one screen.",
+      "scene": "list",
+      "text": "All free",
+      "items": [
+        {
+          "label": "Bar replay",
+          "anchor": "replay"
+        },
+        {
+          "label": "Price alerts",
+          "anchor": "alerts"
+        },
+        {
+          "label": "8 charts",
+          "anchor": "eight"
+        }
+      ]
+    },
+    {
+      "say": "It's TradingView, minus the monthly bill.",
+      "scene": "slam",
+      "text": "Minus the bill",
+      "accent": "bill",
+      "mood": "smug"
+    },
+    {
+      "say": "Comment Chart, and I'll send you the link.",
+      "scene": "cta",
+      "mood": "point"
+    }
+  ],
+  "hook_style": "story",
+  "window": "evening",
+  "publish": {
+    "date": "2026-12-30",
+    "time": "19:34"
+  }
+}

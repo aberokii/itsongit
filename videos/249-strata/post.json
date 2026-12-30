@@ -1,0 +1,29 @@
+{
+  "title": "Strata Files: free ForkLift alternative",
+  "video": "FINAL.mp4",
+  "thumbnail": "FINAL_thumbnail.png",
+  "repo_url": "https://github.com/cristipufu/strata-files",
+  "keyword": "FILES",
+  "caption": "ForkLift charges $19.95 to manage your Mac's files. Strata Files is a free file manager and Finder alternative \ud83d\udcc2\n\n\u2705 Search files in plain English, results in milliseconds once indexed\n\u2705 Disk usage map + duplicate finder\n\u2705 Dual pane with folder compare and sync\n\u2705 No subscription, no account, no tracking\n\n\ud83d\udcbb Mac\n\u2139\ufe0f Needs an Apple silicon Mac on macOS 26 or later\n\nComment \"FILES\" and I'll DM you the link \ud83d\udd17\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #macos #macbook #productivity #freeapps #mactips",
+  "dm_pitch": "Strata Files, the free open-source ForkLift alternative \ud83d\udcc2",
+  "install": "brew install strata-files",
+  "dm_on_any_comment": true,
+  "follow_gate": true,
+  "slot": 2,
+  "price_source": "https://binarynights.com/store",
+  "experiment": {
+    "format": "classic",
+    "hook": "price",
+    "topic": "utility",
+    "window": "night"
+  },
+  "idempotencyKey": "f646897b-6b95-4d73-9020-0c1937d8cd2c",
+  "zernio": {
+    "postId": "6b34ca58eebcd49e8a4dd6df",
+    "status": "scheduled",
+    "scheduledFor": "2026-12-30T20:44:00.000Z",
+    "url": null,
+    "automationId": "6b34ca5a8cab27aa28f67c89",
+    "slot": 2
+  }
+}

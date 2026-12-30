@@ -1,0 +1,109 @@
+{
+  "repo": "cristipufu/strata-files",
+  "name": "Strata Files",
+  "title": "Strata Files: free ForkLift alternative",
+  "slot": 2,
+  "keyword": "FILES",
+  "topic_arm": "utility",
+  "paid": {
+    "name": "ForkLift",
+    "price": "$19.95",
+    "per": " one-time",
+    "anchor": "twenty",
+    "source": "https://binarynights.com/store"
+  },
+  "icon": "https://raw.githubusercontent.com/cristipufu/strata-files/main/docs/icon.png",
+  "hook": "ForkLift charges you twenty bucks to manage files on your Mac. This app does it for free.",
+  "job": "Finds any file in milliseconds",
+  "platforms": [
+    "Mac"
+  ],
+  "demo": {
+    "images": [
+      "assets/search.png",
+      "assets/treemap.png"
+    ]
+  },
+  "features": [
+    {
+      "intro": "Stop digging through folders.",
+      "say": "Type videos bigger than five hundred megabytes, and it understands. One shortcut jumps anywhere.",
+      "images": [
+        "assets/search.png",
+        "assets/palette.png"
+      ],
+      "swap_anchor": "shortcut",
+      "chips": [
+        {
+          "label": "🔍 Plain English",
+          "anchor": "understands"
+        },
+        {
+          "label": "⌘K jump",
+          "anchor": "jumps"
+        }
+      ]
+    },
+    {
+      "say": "A map shows what's eating your storage, and it hunts down duplicates.",
+      "images": [
+        "assets/treemap.png"
+      ],
+      "chips": [
+        {
+          "label": "🗺 Disk map",
+          "anchor": "map"
+        },
+        {
+          "label": "Duplicates",
+          "anchor": "duplicates"
+        }
+      ]
+    },
+    {
+      "say": "Open two folders side by side, then copy or sync between them.",
+      "images": [
+        "assets/dual.png"
+      ],
+      "chips": [
+        {
+          "label": "Dual pane",
+          "anchor": "side"
+        },
+        {
+          "label": "🔄 Sync",
+          "anchor": "sync"
+        }
+      ]
+    }
+  ],
+  "nolist": [
+    {
+      "say": "No subscription.",
+      "label": "Subscription"
+    },
+    {
+      "say": "No account.",
+      "label": "Account"
+    },
+    {
+      "say": "No tracking.",
+      "label": "Tracking"
+    }
+  ],
+  "install": "brew install strata-files",
+  "install_url": "https://stratafiles.app/",
+  "caption": "ForkLift charges $19.95 to manage your Mac's files. Strata Files is a free file manager and Finder alternative 📂\n\n✅ Search files in plain English, results in milliseconds once indexed\n✅ Disk usage map + duplicate finder\n✅ Dual pane with folder compare and sync\n✅ No subscription, no account, no tracking\n\n💻 Mac\nℹ️ Needs an Apple silicon Mac on macOS 26 or later\n\nComment \"FILES\" and I'll DM you the link 🔗\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #macos #macbook #productivity #freeapps #mactips",
+  "dm_pitch": "Strata Files, the free open-source ForkLift alternative 📂",
+  "thumb": {
+    "big": "FREE",
+    "line1": "ForkLift",
+    "line2": "alternative"
+  },
+  "hook_style": "price",
+  "window": "night",
+  "publish": {
+    "date": "2026-12-30",
+    "time": "21:44"
+  }
+}

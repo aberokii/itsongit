@@ -1,0 +1,29 @@
+{
+  "title": "Cataclysm: free Project Zomboid alternative",
+  "video": "FINAL.mp4",
+  "thumbnail": "FINAL_thumbnail.png",
+  "repo_url": "https://github.com/CleverRaven/Cataclysm-DDA",
+  "keyword": "ZOMBIE",
+  "caption": "Project Zomboid charges $24.99 to survive a zombie apocalypse. Cataclysm: Dark Days Ahead does it for $0 \ud83e\udddf\n\n\u2705 Scavenge food, gear and even vehicles\n\u2705 Fight or flee zombies, giant insects and killer robots\n\u2705 Persistent, procedurally generated world\n\u2705 Skills to learn as you try to stay alive\n\n\ud83d\udcbb Windows \u00b7 Mac \u00b7 Linux \u00b7 Android\n\u2139\ufe0f It's turn-based with 2D graphics, not real-time 3D. The Mac build isn't notarized, so the first launch needs \"Open Anyway\" in Privacy & Security. The GitHub download is free; the Steam edition is paid\n\nComment \"ZOMBIE\" and I'll DM you the link \ud83d\udd17\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #freegames #zombiegames #survivalgames #roguelike #pcgaming #gaming",
+  "dm_pitch": "Cataclysm: Dark Days Ahead, the free open-source zombie survival game \ud83e\udddf",
+  "install": "Download from GitHub Releases",
+  "dm_on_any_comment": true,
+  "follow_gate": true,
+  "slot": 0,
+  "price_source": "https://store.steampowered.com/app/108600/",
+  "experiment": {
+    "format": "classic",
+    "hook": "demo",
+    "topic": "hobby",
+    "window": "midday"
+  },
+  "idempotencyKey": "d4c19ddc-e43c-487a-a8bf-936f55c1bcc2",
+  "zernio": {
+    "postId": "6b34ca4e47b5b4ae92e4cd91",
+    "status": "scheduled",
+    "scheduledFor": "2026-12-30T11:12:00.000Z",
+    "url": null,
+    "automationId": "6b34ca509e2b09f14c81a717",
+    "slot": 0
+  }
+}
