@@ -105,7 +105,6 @@
  "TheBoredTeam/boring.notch",
  "Azgaar/Fantasy-Map-Generator",
  "GNOME/gimp",
- "Blinue/Magpie",
  "tasks/tasks",
  "Genymobile/scrcpy",
  "friction2d/friction",
@@ -242,5 +241,8 @@
  "nimbra-mail/desktop",
  "CleverRaven/Cataclysm-DDA",
  "margbug01/OpenBar",
- "cristipufu/strata-files"
+ "cristipufu/strata-files",
+ "logseq/logseq",
+ "rescuezilla/rescuezilla",
+ "Blinue/Magpie"
 ]

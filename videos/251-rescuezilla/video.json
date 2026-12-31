@@ -1,0 +1,106 @@
+{
+  "repo": "rescuezilla/rescuezilla",
+  "name": "Rescuezilla",
+  "title": "Rescuezilla: free Acronis True Image alternative",
+  "slot": 1,
+  "keyword": "CLONE",
+  "topic_arm": "utility",
+  "paid": {
+    "name": "Acronis True Image Essentials",
+    "price": "$34.99",
+    "per": "/year",
+    "anchor": "thirty",
+    "source": "https://www.acronis.com/en/products/true-image/purchasing/"
+  },
+  "icon": "assets/icon.png",
+  "hook": "Acronis charges you thirty five bucks a year to clone your drive. This app does it for free.",
+  "job": "Clones your whole drive",
+  "platforms": [
+    "PCs",
+    "Intel Macs"
+  ],
+  "demo": {
+    "images": [
+      "assets/menu-crop.png",
+      "assets/clone-dest-crop.png"
+    ]
+  },
+  "features": [
+    {
+      "intro": "Upgrading to a new drive?",
+      "say": "Pick the old one, pick the new one, and it clones everything across, point and click.",
+      "images": [
+        "assets/menu-crop.png",
+        "assets/clone-dest-crop.png"
+      ],
+      "swap_anchor": "new",
+      "chips": [
+        {
+          "label": "💽 Disk clone",
+          "anchor": "clones"
+        },
+        {
+          "label": "🖱 Point & click",
+          "anchor": "click"
+        }
+      ]
+    },
+    {
+      "say": "It also backs up your entire computer, and restores it when something breaks.",
+      "images": [
+        "assets/restore-crop.png"
+      ],
+      "chips": [
+        {
+          "label": "💾 Full backup",
+          "anchor": "backs"
+        },
+        {
+          "label": "↩ Restore",
+          "anchor": "restores"
+        }
+      ]
+    },
+    {
+      "say": "Computer won't even start? You can still rescue your files.",
+      "images": [
+        "assets/files.png"
+      ],
+      "chips": [
+        {
+          "label": "📂 Rescue files",
+          "anchor": "files"
+        }
+      ]
+    }
+  ],
+  "nolist": [
+    {
+      "say": "No subscription.",
+      "label": "Subscription"
+    },
+    {
+      "say": "No license keys.",
+      "label": "License keys"
+    },
+    {
+      "say": "No command line.",
+      "label": "Command line"
+    }
+  ],
+  "install": "Download from GitHub Releases",
+  "install_url": "https://rescuezilla.com",
+  "caption": "Acronis True Image charges $34.99 for your first year to clone a drive. Rescuezilla does it for free 💽\n\n✅ Clone one drive straight to another\n✅ Full disk backup and restore, compatible with Clonezilla images\n✅ Copy your files off even when the computer won't boot\n✅ No subscription, no license keys\n\n💻 Backs up Windows, Mac and Linux drives (boots on PCs and Intel Macs)\nℹ️ It boots from a USB stick (you write the ISO to it first). Works on Intel/AMD PCs and Intel Macs, not Apple silicon. Cloning to a smaller drive needs extra steps.\n\nComment \"CLONE\" and I'll DM you the link 🔗\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #windows #pctips #backup #ssd #freesoftware #techtips",
+  "dm_pitch": "Rescuezilla, the free open-source Acronis True Image alternative 💽",
+  "thumb": {
+    "big": "FREE",
+    "line1": "Acronis",
+    "line2": "alternative"
+  },
+  "hook_style": "demo",
+  "window": "evening",
+  "publish": {
+    "date": "2026-12-31",
+    "time": "18:46"
+  }
+}

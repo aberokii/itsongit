@@ -1,0 +1,29 @@
+{
+  "title": "Rescuezilla: free Acronis True Image alternative",
+  "video": "FINAL.mp4",
+  "thumbnail": "FINAL_thumbnail.png",
+  "repo_url": "https://github.com/rescuezilla/rescuezilla",
+  "keyword": "CLONE",
+  "caption": "Acronis True Image charges $34.99 for your first year to clone a drive. Rescuezilla does it for free \ud83d\udcbd\n\n\u2705 Clone one drive straight to another\n\u2705 Full disk backup and restore, compatible with Clonezilla images\n\u2705 Copy your files off even when the computer won't boot\n\u2705 No subscription, no license keys\n\n\ud83d\udcbb Backs up Windows, Mac and Linux drives (boots on PCs and Intel Macs)\n\u2139\ufe0f It boots from a USB stick (you write the ISO to it first). Works on Intel/AMD PCs and Intel Macs, not Apple silicon. Cloning to a smaller drive needs extra steps.\n\nComment \"CLONE\" and I'll DM you the link \ud83d\udd17\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #windows #pctips #backup #ssd #freesoftware #techtips",
+  "dm_pitch": "Rescuezilla, the free open-source Acronis True Image alternative \ud83d\udcbd",
+  "install": "Download from GitHub Releases",
+  "dm_on_any_comment": true,
+  "follow_gate": true,
+  "slot": 1,
+  "price_source": "https://www.acronis.com/en/products/true-image/purchasing/",
+  "experiment": {
+    "format": "classic",
+    "hook": "demo",
+    "topic": "utility",
+    "window": "evening"
+  },
+  "idempotencyKey": "573e1d90-16ca-4b5f-8166-9ba12d24f33b",
+  "zernio": {
+    "postId": "6b361fe73e209756b9765ae3",
+    "status": "scheduled",
+    "scheduledFor": "2026-12-31T17:46:00.000Z",
+    "url": null,
+    "automationId": "6b361fe9e0f4e702eded862a",
+    "slot": 1
+  }
+}

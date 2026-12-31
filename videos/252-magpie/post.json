@@ -1,0 +1,29 @@
+{
+  "title": "Magpie: free Lossless Scaling alternative",
+  "video": "FINAL.mp4",
+  "thumbnail": "FINAL_thumbnail.png",
+  "repo_url": "https://github.com/Blinue/Magpie",
+  "keyword": "GAMES",
+  "caption": "Lossless Scaling is $6.99 on Steam. Magpie upscales your game windows for $0 \ud83c\udfae\n\n\u2705 Stretches a windowed game to fullscreen with Alt+Shift+A\n\u2705 FSR, Anime4K, CRT shaders and more built in\n\u2705 Save a different profile for each game\n\u2705 Works across multiple monitors\n\n\ud83d\udcbb Windows 10 and 11\n\u2139\ufe0f Magpie only upscales. It has no frame generation, which is Lossless Scaling's big extra, so it won't raise your FPS\n\nComment \"GAMES\" and I'll DM you the link \ud83d\udd17\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #pcgaming #gaming #windows #retrogaming #freeapps #techtips",
+  "dm_pitch": "Magpie, the free open-source window upscaler for your games \ud83c\udfae",
+  "install": "winget install Blinue.Magpie",
+  "dm_on_any_comment": true,
+  "follow_gate": true,
+  "slot": 2,
+  "price_source": "https://store.steampowered.com/app/993090/Lossless_Scaling/",
+  "experiment": {
+    "format": "story",
+    "hook": "story",
+    "topic": "hobby",
+    "window": "night"
+  },
+  "idempotencyKey": "ed737c85-0ff5-460e-b6e4-c2a176b64df1",
+  "zernio": {
+    "postId": "6b362088b3b0453348bab72a",
+    "status": "scheduled",
+    "scheduledFor": "2026-12-31T21:31:00.000Z",
+    "url": null,
+    "automationId": "6b36208ade19baf53accad55",
+    "slot": 2
+  }
+}

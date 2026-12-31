@@ -1,0 +1,29 @@
+{
+  "title": "Logseq: free Roam Research alternative",
+  "video": "FINAL.mp4",
+  "thumbnail": "FINAL_thumbnail.png",
+  "repo_url": "https://github.com/logseq/logseq",
+  "keyword": "NOTES",
+  "caption": "Roam Research Pro is $15 a month. Logseq is a free linked-notes app for $0 \ud83e\udde0\n\n\u2705 A daily journal that opens ready to type, in simple bullets\n\u2705 Type [[a name]] to link it, then see every mention on its page\n\u2705 Graph view, flashcards, PDF highlights and tasks built in\n\u2705 Your notes can stay local on your own computer\n\n\ud83d\udcbb Mac \u00b7 Windows \u00b7 Linux \u00b7 web\n\u2139\ufe0f Version 2.0 is still in beta, so keep backups. Syncing between devices is a paid extra (from $5 a month) unless you self-host it. $15 is Roam's month-to-month price\n\nComment \"NOTES\" and I'll DM you the link \ud83d\udd17\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #notetaking #secondbrain #productivity #studytips #freeapps",
+  "dm_pitch": "Logseq, the free open-source Roam Research alternative \ud83e\udde0",
+  "install": "brew install --cask logseq",
+  "dm_on_any_comment": true,
+  "follow_gate": true,
+  "slot": 0,
+  "price_source": "https://roamresearch.com/",
+  "experiment": {
+    "format": "story",
+    "hook": "story",
+    "topic": "subscription",
+    "window": "midday"
+  },
+  "idempotencyKey": "767b47e1-3ee3-4640-8711-4b1ce880856d",
+  "zernio": {
+    "postId": "6b361f0a1ea014c4a1ff44c6",
+    "status": "scheduled",
+    "scheduledFor": "2026-12-31T10:16:00.000Z",
+    "url": null,
+    "automationId": "6b361f0b3bea53f4d4198387",
+    "slot": 0
+  }
+}

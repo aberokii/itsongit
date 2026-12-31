@@ -1,0 +1,121 @@
+{
+  "repo": "Blinue/Magpie",
+  "name": "Magpie",
+  "title": "Magpie: free Lossless Scaling alternative",
+  "slot": 2,
+  "keyword": "GAMES",
+  "paid": {
+    "name": "Lossless Scaling",
+    "price": "$6.99",
+    "per": " one-time",
+    "anchor": "seven",
+    "source": "https://store.steampowered.com/app/993090/Lossless_Scaling/"
+  },
+  "icon": "https://raw.githubusercontent.com/Blinue/Magpie/dev/src/Magpie/Icons/PNG/Magpie%20Icon%20Full%20Enabled/256.png",
+  "job": "Upscales your game windows",
+  "platforms": [
+    "Windows"
+  ],
+  "install": "winget install Blinue.Magpie",
+  "install_url": "https://github.com/Blinue/Magpie/releases",
+  "caption": "Lossless Scaling is $6.99 on Steam. Magpie upscales your game windows for $0 🎮\n\n✅ Stretches a windowed game to fullscreen with Alt+Shift+A\n✅ FSR, Anime4K, CRT shaders and more built in\n✅ Save a different profile for each game\n✅ Works across multiple monitors\n\n💻 Windows 10 and 11\nℹ️ Magpie only upscales. It has no frame generation, which is Lossless Scaling's big extra, so it won't raise your FPS\n\nComment \"GAMES\" and I'll DM you the link 🔗\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #pcgaming #gaming #windows #retrogaming #freeapps #techtips",
+  "dm_pitch": "Magpie, the free open-source window upscaler for your games 🎮",
+  "thumb": {
+    "big": "FREE",
+    "line1": "Lossless Scaling",
+    "line2": "alternative"
+  },
+  "topic_arm": "hobby",
+  "format": "story",
+  "demo": {
+    "images": [
+      "assets/game-scaled.png",
+      "assets/profile-crop.png"
+    ]
+  },
+  "beats": [
+    {
+      "say": "Stop paying for Lossless Scaling just to make old games sharp.",
+      "scene": "slam",
+      "text": "Stop paying",
+      "sub": "just to upscale your games",
+      "accent": "sharp",
+      "tone": "neg",
+      "mood": "shock"
+    },
+    {
+      "say": "Wait, there's a free one?",
+      "scene": "character",
+      "text": "A free one?! 😼",
+      "mood": "excited"
+    },
+    {
+      "say": "Lossless Scaling costs seven bucks. Magpie costs nothing.",
+      "scene": "versus",
+      "mood": "point",
+      "select": "nothing",
+      "price": "$6.99"
+    },
+    {
+      "say": "Press one shortcut, and your windowed game fills the whole screen.",
+      "scene": "app",
+      "image": "assets/game-scaled.png",
+      "text": "Alt + Shift + A",
+      "mood": "excited",
+      "accent": "whole",
+      "select": "shortcut"
+    },
+    {
+      "say": "It's got FSR, Anime four K, even retro CRT filters.",
+      "scene": "list",
+      "text": "Built in",
+      "items": [
+        {
+          "label": "FSR",
+          "anchor": "FSR"
+        },
+        {
+          "label": "Anime4K",
+          "anchor": "Anime"
+        },
+        {
+          "label": "CRT filters",
+          "anchor": "CRT"
+        }
+      ]
+    },
+    {
+      "say": "And it gets better.",
+      "scene": "character",
+      "text": "Wait, there's more 👀",
+      "mood": "excited"
+    },
+    {
+      "say": "Save a profile for every game, and it scales them automatically.",
+      "scene": "app",
+      "image": "assets/profile-crop.png",
+      "text": "A profile per game",
+      "mood": "point",
+      "accent": "every",
+      "select": "profile"
+    },
+    {
+      "say": "Sharper games, for exactly zero dollars.",
+      "scene": "slam",
+      "text": "$0, forever",
+      "accent": "forever",
+      "mood": "smug"
+    },
+    {
+      "say": "Comment Games, and I'll send you the link.",
+      "scene": "cta",
+      "mood": "point"
+    }
+  ],
+  "hook_style": "story",
+  "window": "night",
+  "publish": {
+    "date": "2026-12-31",
+    "time": "22:31"
+  }
+}

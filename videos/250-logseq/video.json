@@ -1,0 +1,124 @@
+{
+  "repo": "logseq/logseq",
+  "name": "Logseq",
+  "title": "Logseq: free Roam Research alternative",
+  "slot": 0,
+  "keyword": "NOTES",
+  "paid": {
+    "name": "Roam Research",
+    "price": "$15",
+    "per": "/month",
+    "anchor": "fifteen",
+    "source": "https://roamresearch.com/"
+  },
+  "icon": "https://raw.githubusercontent.com/logseq/logseq/master/resources/icons/logseq_big_sur.png",
+  "job": "Links your notes together",
+  "platforms": [
+    "Mac",
+    "Windows",
+    "Linux"
+  ],
+  "install": "brew install --cask logseq",
+  "install_url": "https://logseq.com",
+  "caption": "Roam Research Pro is $15 a month. Logseq is a free linked-notes app for $0 🧠\n\n✅ A daily journal that opens ready to type, in simple bullets\n✅ Type [[a name]] to link it, then see every mention on its page\n✅ Graph view, flashcards, PDF highlights and tasks built in\n✅ Your notes can stay local on your own computer\n\n💻 Mac · Windows · Linux · web\nℹ️ Version 2.0 is still in beta, so keep backups. Syncing between devices is a paid extra (from $5 a month) unless you self-host it. $15 is Roam's month-to-month price\n\nComment \"NOTES\" and I'll DM you the link 🔗\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #notetaking #secondbrain #productivity #studytips #freeapps",
+  "dm_pitch": "Logseq, the free open-source Roam Research alternative 🧠",
+  "thumb": {
+    "big": "FREE",
+    "line1": "Roam Research",
+    "line2": "alternative"
+  },
+  "topic_arm": "subscription",
+  "format": "story",
+  "demo": {
+    "images": [
+      "assets/journal.png",
+      "assets/graph.png"
+    ]
+  },
+  "beats": [
+    {
+      "say": "Roam charges fifteen bucks a month to link your notes. Logseq: zero.",
+      "scene": "slam",
+      "text": "$15 a month",
+      "sub": "just to link your notes",
+      "accent": "zero",
+      "tone": "neg",
+      "mood": "shock"
+    },
+    {
+      "say": "That's a hundred and eighty a year. For notes.",
+      "scene": "character",
+      "text": "$180 for NOTES?! 🙀",
+      "mood": "shock",
+      "accent": "eighty"
+    },
+    {
+      "say": "Roam wants fifteen a month. Logseq costs nothing, forever.",
+      "scene": "versus",
+      "mood": "point",
+      "select": "nothing"
+    },
+    {
+      "say": "Every day opens a fresh journal page. Just type in bullets.",
+      "scene": "app",
+      "image": "assets/journal.png",
+      "text": "Daily journal",
+      "mood": "excited",
+      "accent": "fresh",
+      "select": "journal"
+    },
+    {
+      "say": "Put a name in brackets, and its page collects every mention.",
+      "scene": "app",
+      "image": "assets/backlinks.png",
+      "text": "Every mention, linked",
+      "mood": "point",
+      "accent": "every",
+      "select": "brackets"
+    },
+    {
+      "say": "But here's the crazy part.",
+      "scene": "character",
+      "text": "Wait for it 👀",
+      "mood": "excited"
+    },
+    {
+      "say": "It draws a graph of how your ideas connect.",
+      "scene": "app",
+      "image": "assets/graph.png",
+      "text": "Graph view",
+      "mood": "excited",
+      "select": "graph"
+    },
+    {
+      "say": "Flashcards, PDF highlights and tasks are built in.",
+      "scene": "list",
+      "text": "Also free",
+      "items": [
+        {
+          "label": "Flashcards",
+          "anchor": "Flashcards"
+        },
+        {
+          "label": "PDF highlights",
+          "anchor": "PDF"
+        },
+        {
+          "label": "Tasks",
+          "anchor": "tasks"
+        }
+      ]
+    },
+    {
+      "say": "Comment Notes, and I'll send you the link.",
+      "scene": "cta",
+      "mood": "point"
+    }
+  ],
+  "hook_style": "story",
+  "window": "midday",
+  "publish": {
+    "date": "2026-12-31",
+    "time": "11:16"
+  }
+}
