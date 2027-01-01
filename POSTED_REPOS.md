@@ -248,6 +248,9 @@ The scout (`pipeline/scout.py`) skips these automatically via `data/posted.json`
 | 241 | [CleverRaven/Cataclysm-DDA](https://github.com/CleverRaven/Cataclysm-DDA) | 247-cataclysm | ZOMBIE | published | 2026-12-30T11:14 | https://www.instagram.com/reel/DhkhHV0gB__/ |
 | 242 | [margbug01/OpenBar](https://github.com/margbug01/OpenBar) | 248-openbar | CHART | published | 2026-12-30T18:35 | https://www.instagram.com/reel/DhlTs_1B92n/ |
 | 243 | [cristipufu/strata-files](https://github.com/cristipufu/strata-files) | 249-strata | FILES | published | 2026-12-30T20:45 | https://www.instagram.com/reel/DhlimGeIGtq/ |
-| 244 | [logseq/logseq](https://github.com/logseq/logseq) | 250-logseq | NOTES | scheduled | 2026-12-31T10:16 |  |
-| 245 | [rescuezilla/rescuezilla](https://github.com/rescuezilla/rescuezilla) | 251-rescuezilla | CLONE | scheduled | 2026-12-31T17:46 |  |
-| 246 | [Blinue/Magpie](https://github.com/Blinue/Magpie) | 252-magpie | GAMES | published | 2026-11-15T11:05 | https://www.instagram.com/reel/DfwoXb0nIiG/ |
+| 244 | [logseq/logseq](https://github.com/logseq/logseq) | 250-logseq | NOTES | published | 2026-12-31T10:17 | https://www.instagram.com/reel/Dhm_gc3MoNn/ |
+| 245 | [rescuezilla/rescuezilla](https://github.com/rescuezilla/rescuezilla) | 251-rescuezilla | CLONE | published | 2026-12-31T17:47 | https://www.instagram.com/reel/DhnzAtQCF8f/ |
+| 246 | [Blinue/Magpie](https://github.com/Blinue/Magpie) | 252-magpie | GAMES | published | 2026-12-31T21:33 | https://www.instagram.com/reel/DhoM3AiMWw2/ |
+| 247 | [pavlobu/deskreen](https://github.com/pavlobu/deskreen) | 253-deskreen | SCREEN | scheduled | 2027-01-01T10:14 |  |
+| 248 | [beyond-all-reason/Beyond-All-Reason](https://github.com/beyond-all-reason/Beyond-All-Reason) | 254-bar | ARMY | scheduled | 2027-01-01T18:29 |  |
+| 249 | [tw93/Mole](https://github.com/tw93/Mole) | 255-mole | CLEAN | scheduled | 2027-01-01T20:32 |  |

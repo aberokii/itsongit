@@ -1,0 +1,125 @@
+{
+  "repo": "beyond-all-reason/Beyond-All-Reason",
+  "name": "Beyond All Reason",
+  "title": "Beyond All Reason: free Supreme Commander alternative",
+  "slot": 1,
+  "keyword": "ARMY",
+  "paid": {
+    "name": "Supreme Commander: Forged Alliance",
+    "price": "$12.99",
+    "per": " one-time",
+    "anchor": "thirteen",
+    "source": "https://store.steampowered.com/app/9420/Supreme_Commander_Forged_Alliance/"
+  },
+  "icon": "assets/icon.png",
+  "job": "Commands huge robot armies",
+  "platforms": [
+    "Windows",
+    "Linux"
+  ],
+  "install": "Download from beyondallreason.info",
+  "install_url": "https://www.beyondallreason.info/download",
+  "caption": "Supreme Commander: Forged Alliance lists at $12.99 on Steam. Beyond All Reason lets you command thousands of units for $0 🤖\n\n✅ Every unit, projectile and explosion is simulated in real time\n✅ Land, sea and air war with hundreds of units to build\n✅ Team battles go up to 8v8\n✅ Skirmishes, scenarios, co-op and multiplayer\n\n💻 Windows · Linux\nℹ️ It's still in alpha, there's no official Mac version, and it wants 12 GB of RAM. A paid Steam edition with a campaign is planned, but the website version stays free\n\nComment \"ARMY\" and I'll DM you the link 🔗\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #rts #strategygames #supremecommander #pcgaming #freegames #gaming",
+  "dm_pitch": "Beyond All Reason, the free open-source RTS with huge robot armies 🤖",
+  "thumb": {
+    "big": "FREE",
+    "line1": "Supreme Commander",
+    "line2": "alternative"
+  },
+  "topic_arm": "hobby",
+  "format": "story",
+  "demo": {
+    "images": [
+      "assets/army.png",
+      "assets/battle.png"
+    ]
+  },
+  "beats": [
+    {
+      "say": "A hundred and fifty strangers built a war game with thousands of units. For free.",
+      "scene": "slam",
+      "text": "150 strangers",
+      "sub": "built this war game for free",
+      "accent": "free",
+      "select": "thousands",
+      "mood": "shock"
+    },
+    {
+      "say": "Wait, thousands? For free?",
+      "scene": "character",
+      "text": "Thousands?! 🙀",
+      "mood": "shock"
+    },
+    {
+      "say": "Supreme Commander costs thirteen bucks. Beyond All Reason costs nothing.",
+      "scene": "versus",
+      "paid": "Supreme Commander",
+      "price": "$12.99",
+      "mood": "point",
+      "select": "nothing"
+    },
+    {
+      "say": "Every unit, every shot, every explosion is simulated in real time.",
+      "scene": "app",
+      "image": "assets/battle.png",
+      "text": "All simulated",
+      "mood": "excited",
+      "accent": "explosion",
+      "select": "unit"
+    },
+    {
+      "say": "But here's the crazy part.",
+      "scene": "character",
+      "text": "Wait for it 👀",
+      "mood": "excited"
+    },
+    {
+      "say": "Nukes actually change the ground, and mountains block your radar.",
+      "scene": "app",
+      "image": "assets/base.png",
+      "text": "Terrain deforms",
+      "mood": "shock",
+      "accent": "Nukes",
+      "select": "radar"
+    },
+    {
+      "say": "Fight the AI, team up with friends, or go eight versus eight online.",
+      "scene": "list",
+      "text": "Your way",
+      "items": [
+        {
+          "label": "🤖 vs AI",
+          "anchor": "AI"
+        },
+        {
+          "label": "🤝 Co-op",
+          "anchor": "friends"
+        },
+        {
+          "label": "⚔️ 8v8 online",
+          "anchor": "online"
+        }
+      ],
+      "select": "eight"
+    },
+    {
+      "say": "It's Supreme Commander, minus the price tag.",
+      "scene": "slam",
+      "text": "$0",
+      "sub": "on Windows and Linux",
+      "accent": "minus",
+      "mood": "smug"
+    },
+    {
+      "say": "Comment Army, and I'll send you the link.",
+      "scene": "cta",
+      "mood": "point"
+    }
+  ],
+  "hook_style": "story",
+  "window": "evening",
+  "publish": {
+    "date": "2027-01-01",
+    "time": "19:29"
+  }
+}

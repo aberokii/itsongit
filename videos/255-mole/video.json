@@ -1,0 +1,109 @@
+{
+  "repo": "tw93/Mole",
+  "name": "Mole",
+  "title": "Mole: free CleanMyMac alternative",
+  "slot": 2,
+  "keyword": "CLEAN",
+  "paid": {
+    "name": "CleanMyMac",
+    "price": "$40",
+    "per": "/year",
+    "anchor": "forty",
+    "source": "https://macpaw.com/store/cleanmymac"
+  },
+  "icon": "https://raw.githubusercontent.com/tw93/Mole/main/plugins/mole/.claude-plugin/icon.png",
+  "hook": "CleanMyMac charges you forty bucks a year to clean up your Mac. This tool does it for free.",
+  "job": "Frees up space on your Mac",
+  "platforms": [
+    "Mac"
+  ],
+  "demo": {
+    "images": [
+      "assets/demo-freed.png",
+      "assets/status.png"
+    ]
+  },
+  "features": [
+    {
+      "say": "One command clears caches and logs, with a preview first.",
+      "images": [
+        "assets/freed.png",
+        "assets/preview.png"
+      ],
+      "swap_anchor": "preview",
+      "chips": [
+        {
+          "label": "🗂 Caches",
+          "anchor": "caches"
+        },
+        {
+          "label": "📜 Logs",
+          "anchor": "logs"
+        },
+        {
+          "label": "👀 Preview",
+          "anchor": "preview"
+        }
+      ]
+    },
+    {
+      "intro": "But it's not just a cleaner.",
+      "say": "It removes apps with their leftovers, and shows what's hogging your disk.",
+      "images": [
+        "assets/analyze.png"
+      ],
+      "chips": [
+        {
+          "label": "🗑 Uninstaller",
+          "anchor": "leftovers"
+        },
+        {
+          "label": "💾 Disk map",
+          "anchor": "disk"
+        }
+      ]
+    },
+    {
+      "say": "There's also a live CPU and memory dashboard.",
+      "images": [
+        "assets/status.png"
+      ],
+      "chips": [
+        {
+          "label": "📊 Live stats",
+          "anchor": "live"
+        }
+      ]
+    }
+  ],
+  "nolist": [
+    {
+      "say": "No subscription.",
+      "label": "Subscription"
+    },
+    {
+      "say": "No juggling apps.",
+      "label": "Extra apps"
+    },
+    {
+      "say": "No account.",
+      "label": "Account"
+    }
+  ],
+  "install": "brew install mole",
+  "install_url": "https://github.com/tw93/Mole#quick-start",
+  "caption": "CleanMyMac charges $40/year. Mole frees up space on your Mac for free 🧹\n\n✅ Deep cleans caches, logs and app leftovers, with a preview mode\n✅ Uninstalls apps along with the files they leave behind\n✅ Disk analyzer + live system monitor in the same tool\n✅ Free and open source, no subscription\n\n💻 Mac (early Windows and Linux versions are on GitHub too)\nℹ️ It's a terminal tool: you type mo and pick from a menu. The separate paid Mole app is a different thing\n\nComment \"CLEAN\" and I'll DM you the link 🔗\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #macos #macbook #maccleaner #productivity #freeapps #techtips",
+  "dm_pitch": "Mole, the free open-source CleanMyMac alternative 🧹",
+  "thumb": {
+    "big": "FREE",
+    "line1": "CleanMyMac",
+    "line2": "alternative"
+  },
+  "topic_arm": "subscription",
+  "hook_style": "demo",
+  "window": "night",
+  "publish": {
+    "date": "2027-01-01",
+    "time": "21:32"
+  }
+}

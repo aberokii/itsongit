@@ -1,0 +1,29 @@
+{
+  "title": "Beyond All Reason: free Supreme Commander alternative",
+  "video": "FINAL.mp4",
+  "thumbnail": "FINAL_thumbnail.png",
+  "repo_url": "https://github.com/beyond-all-reason/Beyond-All-Reason",
+  "keyword": "ARMY",
+  "caption": "Supreme Commander: Forged Alliance lists at $12.99 on Steam. Beyond All Reason lets you command thousands of units for $0 \ud83e\udd16\n\n\u2705 Every unit, projectile and explosion is simulated in real time\n\u2705 Land, sea and air war with hundreds of units to build\n\u2705 Team battles go up to 8v8\n\u2705 Skirmishes, scenarios, co-op and multiplayer\n\n\ud83d\udcbb Windows \u00b7 Linux\n\u2139\ufe0f It's still in alpha, there's no official Mac version, and it wants 12 GB of RAM. A paid Steam edition with a campaign is planned, but the website version stays free\n\nComment \"ARMY\" and I'll DM you the link \ud83d\udd17\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #rts #strategygames #supremecommander #pcgaming #freegames #gaming",
+  "dm_pitch": "Beyond All Reason, the free open-source RTS with huge robot armies \ud83e\udd16",
+  "install": "Download from beyondallreason.info",
+  "dm_on_any_comment": true,
+  "follow_gate": true,
+  "slot": 1,
+  "price_source": "https://store.steampowered.com/app/9420/Supreme_Commander_Forged_Alliance/",
+  "experiment": {
+    "format": "story",
+    "hook": "story",
+    "topic": "hobby",
+    "window": "evening"
+  },
+  "idempotencyKey": "ad8af473-582a-4934-848f-96d9f16f95cf",
+  "zernio": {
+    "postId": "6b376cc2b1089258a0c2851a",
+    "status": "scheduled",
+    "scheduledFor": "2027-01-01T18:29:00.000Z",
+    "url": null,
+    "automationId": "6b376cc33d96ab41b22077b8",
+    "slot": 1
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "repo": "pavlobu/deskreen",
+  "name": "Deskreen",
+  "title": "Deskreen: free Duet Display alternative",
+  "slot": 0,
+  "keyword": "SCREEN",
+  "topic_arm": "utility",
+  "paid": {
+    "name": "Duet Air",
+    "price": "$48",
+    "per": "/year",
+    "anchor": "forty",
+    "source": "https://www.duetdisplay.com/#pricing"
+  },
+  "icon": "https://raw.githubusercontent.com/pavlobu/deskreen/master/build/icons/512x512.png",
+  "hook": "Duet charges you forty eight bucks a year to make your tablet a second screen. This app does it for free.",
+  "job": "Makes any tablet a 2nd screen",
+  "platforms": [
+    "Mac",
+    "Windows",
+    "Linux"
+  ],
+  "demo": {
+    "images": [
+      "assets/tablet.png",
+      "assets/qr.png"
+    ]
+  },
+  "features": [
+    {
+      "intro": "Got an old tablet lying around?",
+      "say": "Scan a code, and your computer screen shows up right in its browser.",
+      "images": [
+        "assets/qr.png",
+        "assets/tablet.png"
+      ],
+      "swap_anchor": "browser",
+      "chips": [
+        {
+          "label": "📷 Scan QR",
+          "anchor": "scan"
+        },
+        {
+          "label": "🌐 Any browser",
+          "anchor": "browser"
+        }
+      ]
+    },
+    {
+      "say": "Share your entire screen or just one app window, encrypted over your own Wi-Fi.",
+      "images": [
+        "assets/app.png"
+      ],
+      "chips": [
+        {
+          "label": "🖥 Entire screen",
+          "anchor": "entire"
+        },
+        {
+          "label": "🪟 One window",
+          "anchor": "window"
+        },
+        {
+          "label": "🔒 Encrypted",
+          "anchor": "encrypted"
+        }
+      ]
+    }
+  ],
+  "nolist": [
+    {
+      "say": "No subscription.",
+      "label": "Subscription"
+    },
+    {
+      "say": "No cables.",
+      "label": "Cables"
+    },
+    {
+      "say": "No tablet app.",
+      "label": "Tablet app"
+    }
+  ],
+  "install": "brew install --cask deskreen",
+  "caption": "Duet Air charges $48/year to make your tablet a second screen. Deskreen does it for free 🖥\n\n✅ Works in the web browser on your tablet, phone or old laptop\n✅ Scan a QR code to connect over Wi-Fi\n✅ Share your entire screen or a single app window\n✅ End-to-end encrypted, no subscription\n\n💻 Mac · Windows · Linux\nℹ️ The free version mirrors your screen or a window to one device. For a true extra desktop you need a cheap dummy display plug (built-in virtual displays are in the paid Pro version).\n\nComment \"SCREEN\" and I'll DM you the link 🔗\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #secondscreen #ipad #productivity #desksetup #techtips #freesoftware",
+  "dm_pitch": "Deskreen, the free open-source Duet Display alternative 🖥",
+  "thumb": {
+    "big": "FREE",
+    "line1": "Duet Air",
+    "line2": "alternative"
+  },
+  "hook_style": "price",
+  "window": "midday",
+  "publish": {
+    "date": "2027-01-01",
+    "time": "11:14"
+  }
+}

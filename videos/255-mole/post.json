@@ -1,0 +1,29 @@
+{
+  "title": "Mole: free CleanMyMac alternative",
+  "video": "FINAL.mp4",
+  "thumbnail": "FINAL_thumbnail.png",
+  "repo_url": "https://github.com/tw93/Mole",
+  "keyword": "CLEAN",
+  "caption": "CleanMyMac charges $40/year. Mole frees up space on your Mac for free \ud83e\uddf9\n\n\u2705 Deep cleans caches, logs and app leftovers, with a preview mode\n\u2705 Uninstalls apps along with the files they leave behind\n\u2705 Disk analyzer + live system monitor in the same tool\n\u2705 Free and open source, no subscription\n\n\ud83d\udcbb Mac (early Windows and Linux versions are on GitHub too)\n\u2139\ufe0f It's a terminal tool: you type mo and pick from a menu. The separate paid Mole app is a different thing\n\nComment \"CLEAN\" and I'll DM you the link \ud83d\udd17\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #macos #macbook #maccleaner #productivity #freeapps #techtips",
+  "dm_pitch": "Mole, the free open-source CleanMyMac alternative \ud83e\uddf9",
+  "install": "brew install mole",
+  "dm_on_any_comment": true,
+  "follow_gate": true,
+  "slot": 2,
+  "price_source": "https://macpaw.com/store/cleanmymac",
+  "experiment": {
+    "format": "classic",
+    "hook": "demo",
+    "topic": "subscription",
+    "window": "night"
+  },
+  "idempotencyKey": "4b06a1ee-ca33-4ded-b7d2-5e33b2bef808",
+  "zernio": {
+    "postId": "6b37748f24d640a90ac8e265",
+    "status": "scheduled",
+    "scheduledFor": "2027-01-01T20:32:00.000Z",
+    "url": null,
+    "automationId": "6b377492d02326fede3f96e4",
+    "slot": 2
+  }
+}
