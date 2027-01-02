@@ -1,0 +1,29 @@
+{
+  "title": "PeaZip: free WinRAR alternative",
+  "video": "FINAL.mp4",
+  "thumbnail": "FINAL_thumbnail.png",
+  "repo_url": "https://github.com/peazip/PeaZip",
+  "keyword": "ZIP",
+  "caption": "A WinRAR licence is $29. PeaZip opens your zip and RAR files for $0 \ud83d\udddc\ufe0f\n\n\u2705 Opens 200+ archive types, including ZIP, RAR, 7Z and ISO\n\u2705 Lock your archives with a password, plus an optional keyfile\n\u2705 Convert, split and join archives\n\u2705 No ads and no product key, so no trial window asking you to buy\n\n\ud83d\udcbb Windows \u00b7 Mac \u00b7 Linux\n\u2139\ufe0f It opens RAR files, but making new RAR files still needs WinRAR installed. The Mac app is unsigned, so the first launch needs one Terminal command (it's on the download page)\n\nComment \"ZIP\" and I'll DM you the link \ud83d\udd17\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #winrar #windows #macos #linux #freeapps #techtips",
+  "dm_pitch": "PeaZip, the free open-source WinRAR alternative \ud83d\udddc\ufe0f",
+  "install": "Download from peazip.github.io",
+  "dm_on_any_comment": true,
+  "follow_gate": true,
+  "slot": 2,
+  "price_source": "https://www.win-rar.com/buy/index_shop.php?AffID=200001006",
+  "experiment": {
+    "format": "story",
+    "hook": "story",
+    "topic": "utility",
+    "window": "night"
+  },
+  "idempotencyKey": "067ad28d-80e4-484e-aef2-5af3de417efa",
+  "zernio": {
+    "postId": "6b38bef8313308cc0269a6b1",
+    "status": "scheduled",
+    "scheduledFor": "2027-01-02T21:27:00.000Z",
+    "url": null,
+    "automationId": "6b38bef99ee7b1d6c5517a9a",
+    "slot": 2
+  }
+}

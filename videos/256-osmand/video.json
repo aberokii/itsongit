@@ -1,0 +1,125 @@
+{
+  "repo": "osmandapp/OsmAnd",
+  "name": "OsmAnd",
+  "title": "OsmAnd: free AllTrails+ alternative",
+  "slot": 0,
+  "keyword": "HIKE",
+  "paid": {
+    "name": "AllTrails+",
+    "price": "$35.99",
+    "per": "/year",
+    "anchor": "thirty",
+    "source": "https://apps.apple.com/us/app/alltrails-hike-bike-run/id405075943"
+  },
+  "icon": "assets/icon.png",
+  "job": "Maps your hikes offline",
+  "platforms": [
+    "Android",
+    "iPhone"
+  ],
+  "install": "Download from the App Store or Google Play",
+  "install_url": "https://osmand.net",
+  "caption": "AllTrails+ charges $35.99/year for offline trail maps. OsmAnd does it free for a whole country or US state 🥾\n\n✅ Offline maps with hiking, foot and bike paths\n✅ Turn-by-turn voice navigation, no signal needed\n✅ Records your hike as a GPX track, and imports GPX routes\n✅ No ads\n\n📱 Android · iPhone\nℹ️ Free covers maps for one region (a country, or a state in the US and a few other big countries). More regions and contour lines are paid\n\nComment \"HIKE\" and I'll DM you the link 🔗\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #hiking #hikingtrails #offlinemaps #outdoors #trailrunning #freeapps",
+  "dm_pitch": "OsmAnd, the free open-source offline hiking map app 🥾",
+  "thumb": {
+    "big": "FREE",
+    "line1": "AllTrails",
+    "line2": "alternative"
+  },
+  "topic_arm": "hobby",
+  "format": "story",
+  "demo": {
+    "images": [
+      "assets/navigation.png",
+      "assets/recording.png"
+    ]
+  },
+  "beats": [
+    {
+      "say": "You're paying thirty six bucks a year for hiking maps you could get for free.",
+      "scene": "slam",
+      "text": "$36 a year",
+      "sub": "for hiking maps",
+      "accent": "free",
+      "tone": "neg",
+      "mood": "shock"
+    },
+    {
+      "say": "Wait, thirty six bucks for maps?",
+      "scene": "character",
+      "text": "For MAPS?! 🙀",
+      "mood": "shock"
+    },
+    {
+      "say": "AllTrails Plus charges thirty six a year. OsmAnd costs nothing.",
+      "scene": "versus",
+      "paid": "AllTrails+",
+      "price": "$35.99",
+      "mood": "point",
+      "select": "nothing"
+    },
+    {
+      "say": "Plan any route, and it shows the distance, the climb, and when you'll arrive.",
+      "scene": "app",
+      "image": "assets/navigation.png",
+      "text": "Distance · climb · ETA",
+      "mood": "excited",
+      "accent": "climb",
+      "select": "route"
+    },
+    {
+      "say": "But here's the crazy part.",
+      "scene": "character",
+      "text": "Wait for it 👀",
+      "mood": "excited"
+    },
+    {
+      "say": "No signal? It still talks you through every turn, fully offline.",
+      "scene": "app",
+      "image": "assets/recording.png",
+      "text": "Offline voice nav",
+      "mood": "shock",
+      "accent": "offline",
+      "select": "turn"
+    },
+    {
+      "say": "Hiking paths, bike trails, and it records your whole hike.",
+      "scene": "list",
+      "text": "Built for trails",
+      "items": [
+        {
+          "label": "🥾 Hiking paths",
+          "anchor": "hiking"
+        },
+        {
+          "label": "🚲 Bike trails",
+          "anchor": "bike"
+        },
+        {
+          "label": "⏺ Records your hike",
+          "anchor": "records"
+        }
+      ],
+      "select": "whole"
+    },
+    {
+      "say": "It's AllTrails, minus the subscription.",
+      "scene": "slam",
+      "text": "$0",
+      "sub": "a whole country, offline",
+      "accent": "minus",
+      "mood": "smug"
+    },
+    {
+      "say": "Comment Hike, and I'll send you the link.",
+      "scene": "cta",
+      "mood": "point"
+    }
+  ],
+  "hook_style": "story",
+  "window": "midday",
+  "publish": {
+    "date": "2027-01-02",
+    "time": "11:52"
+  }
+}

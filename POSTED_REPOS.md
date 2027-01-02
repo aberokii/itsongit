@@ -251,6 +251,9 @@ The scout (`pipeline/scout.py`) skips these automatically via `data/posted.json`
 | 244 | [logseq/logseq](https://github.com/logseq/logseq) | 250-logseq | NOTES | published | 2026-12-31T10:17 | https://www.instagram.com/reel/Dhm_gc3MoNn/ |
 | 245 | [rescuezilla/rescuezilla](https://github.com/rescuezilla/rescuezilla) | 251-rescuezilla | CLONE | published | 2026-12-31T17:47 | https://www.instagram.com/reel/DhnzAtQCF8f/ |
 | 246 | [Blinue/Magpie](https://github.com/Blinue/Magpie) | 252-magpie | GAMES | published | 2026-12-31T21:33 | https://www.instagram.com/reel/DhoM3AiMWw2/ |
-| 247 | [pavlobu/deskreen](https://github.com/pavlobu/deskreen) | 253-deskreen | SCREEN | scheduled | 2027-01-01T10:14 |  |
-| 248 | [beyond-all-reason/Beyond-All-Reason](https://github.com/beyond-all-reason/Beyond-All-Reason) | 254-bar | ARMY | scheduled | 2027-01-01T18:29 |  |
-| 249 | [tw93/Mole](https://github.com/tw93/Mole) | 255-mole | CLEAN | scheduled | 2027-01-01T20:32 |  |
+| 247 | [pavlobu/deskreen](https://github.com/pavlobu/deskreen) | 253-deskreen | SCREEN | published | 2027-01-01T10:15 | https://www.instagram.com/reel/DhpkF3nhDcI/ |
+| 248 | [beyond-all-reason/Beyond-All-Reason](https://github.com/beyond-all-reason/Beyond-All-Reason) | 254-bar | ARMY | published | 2027-01-01T18:30 | https://www.instagram.com/reel/DhqcxjtBAtR/ |
+| 249 | [tw93/Mole](https://github.com/tw93/Mole) | 255-mole | CLEAN | published | 2027-01-01T20:33 | https://www.instagram.com/reel/DhqqzIdBXzs/ |
+| 250 | [osmandapp/OsmAnd](https://github.com/osmandapp/OsmAnd) | 256-osmand | HIKE | scheduled | 2027-01-02T10:52 |  |
+| 251 | [pch/rawmakase](https://github.com/pch/rawmakase) | 257-rawmakase | RAW | scheduled | 2027-01-02T17:59 |  |
+| 252 | [peazip/PeaZip](https://github.com/peazip/PeaZip) | 258-peazip | ZIP | scheduled | 2027-01-02T21:27 |  |

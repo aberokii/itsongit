@@ -1,0 +1,120 @@
+{
+  "repo": "pch/rawmakase",
+  "name": "RAWmakase",
+  "name_line": "It's called Rawmakase.",
+  "title": "RAWmakase: free Lightroom alternative",
+  "slot": 1,
+  "keyword": "RAW",
+  "paid": {
+    "name": "Lightroom",
+    "price": "$11.99",
+    "per": "/month",
+    "anchor": "twelve",
+    "source": "https://www.adobe.com/products/photoshop-lightroom/plans.html"
+  },
+  "icon": "assets/icon.png",
+  "hook": "Lightroom charges you twelve bucks a month to edit your photos. This app does it for free.",
+  "job": "Edits your RAW photos, free",
+  "platforms": [
+    "Mac",
+    "Windows",
+    "Linux"
+  ],
+  "features": [
+    {
+      "intro": "A darkroom for your camera.",
+      "say": "Fix exposure, shadows and color, then export.",
+      "images": [
+        "https://raw.githubusercontent.com/pch/rawmakase/main/docs/images/screenshot-2026-11-27-1441.png"
+      ],
+      "chips": [
+        {
+          "label": "☀️ Exposure",
+          "anchor": "exposure"
+        },
+        {
+          "label": "Shadows",
+          "anchor": "shadows"
+        },
+        {
+          "label": "🎨 Color",
+          "anchor": "color"
+        },
+        {
+          "label": "Export",
+          "anchor": "export"
+        }
+      ]
+    },
+    {
+      "say": "One click selects your subject or the sky, using AI on your computer.",
+      "images": [
+        "assets/ai-mask.png"
+      ],
+      "chips": [
+        {
+          "label": "Subject",
+          "anchor": "subject"
+        },
+        {
+          "label": "☁️ Sky",
+          "anchor": "sky"
+        },
+        {
+          "label": "On your computer",
+          "anchor": "computer"
+        }
+      ]
+    },
+    {
+      "say": "It even imports your Lightroom presets and catalog.",
+      "images": [
+        "assets/presets-export.png"
+      ],
+      "chips": [
+        {
+          "label": "✨ Presets",
+          "anchor": "presets"
+        },
+        {
+          "label": "🗂 Catalog",
+          "anchor": "catalog"
+        }
+      ]
+    }
+  ],
+  "nolist": [
+    {
+      "say": "No subscription.",
+      "label": "Subscription"
+    },
+    {
+      "say": "No lock-in.",
+      "label": "Lock-in"
+    },
+    {
+      "say": "No cloud needed.",
+      "label": "Cloud"
+    }
+  ],
+  "install": "brew install --cask pch/tap/rawmakase",
+  "install_url": "https://rawmakase.com",
+  "caption": "Lightroom charges $11.99/month to edit your photos. RAWmakase does it for free 📸\n\n✅ Exposure, shadows, curves, HSL and color grading for RAW files\n✅ One-click subject and sky masks, with AI that runs on your computer\n✅ Imports your Lightroom presets and Lightroom Classic catalog\n✅ No subscription, no lock-in, 100% free\n\n💻 Mac · Windows · Linux\nℹ️ It's early software and won't match Lightroom exactly. Mac needs Apple Silicon and macOS 15+, and Windows may warn you on install (More info → Run anyway)\n\nComment \"RAW\" and I'll DM you the link 🔗\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #photography #photoediting #lightroom #rawphotography #freeapps #techtips",
+  "dm_pitch": "RAWmakase, the free open-source Lightroom alternative 📸",
+  "thumb": {
+    "big": "FREE",
+    "line1": "Lightroom",
+    "line2": "alternative"
+  },
+  "topic_arm": "subscription",
+  "demo": {
+    "url": "https://github.com/user-attachments/assets/fa43d195-8442-499f-9c1a-ecfcf1b166c9#demo.mp4",
+    "start": 6
+  },
+  "hook_style": "price",
+  "window": "evening",
+  "publish": {
+    "date": "2027-01-02",
+    "time": "18:59"
+  }
+}

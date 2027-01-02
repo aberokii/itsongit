@@ -1,0 +1,29 @@
+{
+  "title": "OsmAnd: free AllTrails+ alternative",
+  "video": "FINAL.mp4",
+  "thumbnail": "FINAL_thumbnail.png",
+  "repo_url": "https://github.com/osmandapp/OsmAnd",
+  "keyword": "HIKE",
+  "caption": "AllTrails+ charges $35.99/year for offline trail maps. OsmAnd does it free for a whole country or US state \ud83e\udd7e\n\n\u2705 Offline maps with hiking, foot and bike paths\n\u2705 Turn-by-turn voice navigation, no signal needed\n\u2705 Records your hike as a GPX track, and imports GPX routes\n\u2705 No ads\n\n\ud83d\udcf1 Android \u00b7 iPhone\n\u2139\ufe0f Free covers maps for one region (a country, or a state in the US and a few other big countries). More regions and contour lines are paid\n\nComment \"HIKE\" and I'll DM you the link \ud83d\udd17\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #hiking #hikingtrails #offlinemaps #outdoors #trailrunning #freeapps",
+  "dm_pitch": "OsmAnd, the free open-source offline hiking map app \ud83e\udd7e",
+  "install": "Download from the App Store or Google Play",
+  "dm_on_any_comment": true,
+  "follow_gate": true,
+  "slot": 0,
+  "price_source": "https://apps.apple.com/us/app/alltrails-hike-bike-run/id405075943",
+  "experiment": {
+    "format": "story",
+    "hook": "story",
+    "topic": "hobby",
+    "window": null
+  },
+  "idempotencyKey": "da1473dd-ba4e-4fec-b947-f66a2a01af52",
+  "zernio": {
+    "postId": "6b38bcaf18a94af22897a8e1",
+    "status": "scheduled",
+    "scheduledFor": "2027-01-02T10:52:00.000Z",
+    "url": null,
+    "automationId": "6b38bcb09b5948a8df477618",
+    "slot": 0
+  }
+}

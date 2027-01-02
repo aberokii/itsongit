@@ -1,0 +1,125 @@
+{
+ "repo": "peazip/PeaZip",
+ "name": "PeaZip",
+ "title": "PeaZip: free WinRAR alternative",
+ "slot": 2,
+ "keyword": "ZIP",
+ "paid": {
+  "name": "WinRAR",
+  "price": "$29",
+  "per": " one-time",
+  "anchor": "twenty",
+  "source": "https://www.win-rar.com/buy/index_shop.php?AffID=200001006"
+ },
+ "icon": "assets/icon.png",
+ "job": "Opens zip, RAR and 200+ more",
+ "platforms": [
+  "Windows",
+  "Mac",
+  "Linux"
+ ],
+ "install": "Download from peazip.github.io",
+ "install_url": "https://peazip.github.io/",
+ "caption": "A WinRAR licence is $29. PeaZip opens your zip and RAR files for $0 🗜️\n\n✅ Opens 200+ archive types, including ZIP, RAR, 7Z and ISO\n✅ Lock your archives with a password, plus an optional keyfile\n✅ Convert, split and join archives\n✅ No ads and no product key, so no trial window asking you to buy\n\n💻 Windows · Mac · Linux\nℹ️ It opens RAR files, but making new RAR files still needs WinRAR installed. The Mac app is unsigned, so the first launch needs one Terminal command (it's on the download page)\n\nComment \"ZIP\" and I'll DM you the link 🔗\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #winrar #windows #macos #linux #freeapps #techtips",
+ "dm_pitch": "PeaZip, the free open-source WinRAR alternative 🗜️",
+ "thumb": {
+  "big": "FREE",
+  "line1": "WinRAR",
+  "line2": "alternative"
+ },
+ "topic_arm": "utility",
+ "format": "story",
+ "demo": {
+  "images": [
+   "assets/extract.png",
+   "assets/drag-extract.png"
+  ]
+ },
+ "beats": [
+  {
+   "say": "Why is anyone still paying twenty nine bucks to open zip files?",
+   "scene": "slam",
+   "text": "$29 to unzip?!",
+   "accent": "paying",
+   "tone": "neg",
+   "mood": "shock"
+  },
+  {
+   "say": "Wait, people actually pay for that?",
+   "scene": "character",
+   "text": "People PAY?! 😹",
+   "mood": "shock"
+  },
+  {
+   "say": "WinRAR wants twenty nine dollars. PeaZip opens them for nothing.",
+   "scene": "versus",
+   "paid": "WinRAR",
+   "price": "$29",
+   "mood": "point",
+   "select": "nothing"
+  },
+  {
+   "say": "It opens zip, RAR, seven zip, and over two hundred other file types.",
+   "scene": "app",
+   "image": "assets/extract.png",
+   "text": "200+ file types",
+   "mood": "excited",
+   "accent": "hundred",
+   "select": "RAR"
+  },
+  {
+   "say": "And it gets better.",
+   "scene": "character",
+   "text": "Oh, it gets better 👀",
+   "mood": "excited"
+  },
+  {
+   "say": "Drag your files onto any folder, and hit extract here.",
+   "scene": "app",
+   "image": "assets/drag-extract.png",
+   "text": "Drag, drop, done",
+   "mood": "point",
+   "accent": "any",
+   "select": "extract"
+  },
+  {
+   "say": "Lock archives with strong encryption, a password, even a key file.",
+   "scene": "list",
+   "text": "Lock it down",
+   "items": [
+    {
+     "label": "🔐 AES-256",
+     "anchor": "encryption"
+    },
+    {
+     "label": "🔑 Password",
+     "anchor": "password"
+    },
+    {
+     "label": "🗝 Key file",
+     "anchor": "key"
+    }
+   ],
+   "select": "strong"
+  },
+  {
+   "say": "It's WinRAR, minus the trial nagging you forever.",
+   "scene": "slam",
+   "text": "$0",
+   "sub": "Windows · Mac · Linux",
+   "accent": "forever",
+   "mood": "smug"
+  },
+  {
+   "say": "Comment Zip, and I'll send you the link.",
+   "scene": "cta",
+   "mood": "point"
+  }
+ ],
+ "hook_style": "story",
+ "window": "night",
+ "publish": {
+  "date": "2027-01-02",
+  "time": "22:27"
+ }
+}

@@ -1,0 +1,29 @@
+{
+  "title": "RAWmakase: free Lightroom alternative",
+  "video": "FINAL.mp4",
+  "thumbnail": "FINAL_thumbnail.png",
+  "repo_url": "https://github.com/pch/rawmakase",
+  "keyword": "RAW",
+  "caption": "Lightroom charges $11.99/month to edit your photos. RAWmakase does it for free \ud83d\udcf8\n\n\u2705 Exposure, shadows, curves, HSL and color grading for RAW files\n\u2705 One-click subject and sky masks, with AI that runs on your computer\n\u2705 Imports your Lightroom presets and Lightroom Classic catalog\n\u2705 No subscription, no lock-in, 100% free\n\n\ud83d\udcbb Mac \u00b7 Windows \u00b7 Linux\n\u2139\ufe0f It's early software and won't match Lightroom exactly. Mac needs Apple Silicon and macOS 15+, and Windows may warn you on install (More info \u2192 Run anyway)\n\nComment \"RAW\" and I'll DM you the link \ud83d\udd17\n\nFollow @itsongit for a new free open-source find every day\n\n#opensource #github #photography #photoediting #lightroom #rawphotography #freeapps #techtips",
+  "dm_pitch": "RAWmakase, the free open-source Lightroom alternative \ud83d\udcf8",
+  "install": "brew install --cask pch/tap/rawmakase",
+  "dm_on_any_comment": true,
+  "follow_gate": true,
+  "slot": 1,
+  "price_source": "https://www.adobe.com/products/photoshop-lightroom/plans.html",
+  "experiment": {
+    "format": "classic",
+    "hook": "price",
+    "topic": "subscription",
+    "window": "evening"
+  },
+  "idempotencyKey": "2b05d98e-f4ca-45ed-92c3-45891ec17b66",
+  "zernio": {
+    "postId": "6b38be164bf2936aa7164425",
+    "status": "scheduled",
+    "scheduledFor": "2027-01-02T17:59:00.000Z",
+    "url": null,
+    "automationId": "6b38be184fb7455b87284f7f",
+    "slot": 1
+  }
+}
